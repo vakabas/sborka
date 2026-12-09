@@ -14,6 +14,12 @@
     // "class-10-slides": [["Название презентации", "files/presentation.pptx"]],
     // Следующий материал добавляется через запятую внутри тех же квадратных скобок.
     const materials = {
+      "class-7-slides": [],
+      "class-7-homework": [],
+      "class-8-slides": [],
+      "class-8-homework": [],
+      "class-9-slides": [],
+      "class-9-homework": [],
       "class-10-slides": [
         ["Устройство компьютера", "files/class-10/01-computer-hardware.ppt"],
         ["Программное обеспечение (ПО)", "files/class-10/02-software.ppt"],
@@ -75,12 +81,15 @@ nav{display:flex;align-items:center;gap:6px}nav a{font-size:.94rem;font-weight:5
 main{padding-block:52px 72px}h1,h2,p{margin:0}h1{font-size:clamp(2.35rem,4.35vw,4.15rem);font-weight:620;letter-spacing:-.069em;line-height:1.08;margin-bottom:32px;text-wrap:balance}h2{font-size:clamp(1.5rem,2.4vw,2rem);font-weight:590;letter-spacing:-.045em;line-height:1.2}
 .posters,.portals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .poster{position:relative;overflow:hidden;isolation:isolate;border-radius:16px;aspect-ratio:1.68;color:#203128;background:#b8d2a6;display:block}
+.tone-7{color:#243746;background:#adcfe0;--open-bg:#293f50}
+.tone-8{color:#453420;background:#eed199;--open-bg:#493820}
+.tone-9{color:#492e36;background:#e6b5b8;--open-bg:#4a3039}
 .tone-11{color:#30283b;background:#bdb0d8}
 .poster-grid{position:absolute;inset:0;background-image:linear-gradient(to right,currentColor 1px,transparent 1px),linear-gradient(to bottom,currentColor 1px,transparent 1px);background-size:27px 27px;opacity:.11;mask-image:linear-gradient(105deg,transparent 13%,#000 85%)}
 .orbit{position:absolute;border:1px solid currentColor;width:70%;height:43%;top:48%;right:-6%;border-radius:50%;transform:rotate(-26deg);opacity:.2}.orbit:after{content:'';position:absolute;inset:-10% 3%;border:1px dashed currentColor;border-radius:50%;transform:rotate(12deg)}
 .grade-label{position:absolute;z-index:2;left:6.4%;top:9%;display:flex;flex-direction:column;align-items:flex-start}.grade-label strong{font-size:clamp(5rem,8.35vw,8.25rem);font-weight:630;line-height:.96;letter-spacing:-.105em;margin-left:-.07em;font-variant-numeric:lining-nums}.grade-label>span{font-size:clamp(1.35rem,2.1vw,2.12rem);line-height:1.2;font-weight:520;letter-spacing:-.055em;margin-top:3px}
 .object{position:absolute;width:60%;height:auto;right:1%;bottom:1%;filter:drop-shadow(5px 17px 9px #19311d2e);transform:rotate(-6deg);transition:transform .28s ease}.tone-11 .object{width:64%;right:0;bottom:-1%;transform:rotate(-10deg);filter:drop-shadow(4px 17px 8px #2b1d452f)}
-.open{position:absolute;left:6.4%;bottom:10%;display:flex;align-items:center;gap:8px;background:#1f3229;color:#f5f8ee;border-radius:9px;padding:10px 16px;font-size:.92rem;font-weight:570}.tone-11 .open{background:#332c42;color:#faf5ff}.icon{width:24px;height:24px;flex-shrink:0}.open .icon{width:17px;height:17px}
+.open{position:absolute;left:6.4%;bottom:10%;display:flex;align-items:center;gap:8px;background:var(--open-bg,#1f3229);color:#f5f8ee;border-radius:9px;padding:10px 16px;font-size:.92rem;font-weight:570}.tone-11 .open{background:#332c42;color:#faf5ff}.icon{width:24px;height:24px;flex-shrink:0}.open .icon{width:17px;height:17px}
 .general{margin-top:42px}.general h2{margin-bottom:20px}
 .portal{display:flex;gap:19px;align-items:center;padding:24px 26px;min-height:108px;border:1px solid var(--line);border-radius:13px;background:var(--panel);transition:background .15s,border .15s}
 .portal strong{display:block;font-size:1.42rem;letter-spacing:-.045em;line-height:1.3;font-weight:620}.portal small,.file small{display:block;color:var(--muted);font-size:.94rem;line-height:1.45;margin-top:3px}
@@ -262,14 +271,21 @@ const icons = {
 };
 function icon(name){return '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">'+icons[name]+'</svg>';}
 function crumb(items){return '<div class="crumb"><a href="#/">Главная</a>'+items.map(([name,url])=>' <span aria-hidden="true">/</span> '+(url?'<a href="'+url+'">'+name+'</a>':name)).join('')+'</div>';}
-function gradeCard(n,art){return `<a class="poster tone-${n}" href="#/class/${n}" aria-label="${n} класс, открыть материалы">
+const gradeArt = {
+  7: 'class-art/mouse.webp',
+  8: 'class-art/keyboard.webp',
+  9: 'class-art/joystick.webp',
+  10: artwork.computer,
+  11: artwork.disks
+};
+function gradeCard([n,src]){return `<a class="poster tone-${n}" href="#/class/${n}" aria-label="${n} класс, открыть материалы">
   <span class="poster-grid" aria-hidden="true"></span><span class="orbit" aria-hidden="true"></span>
   <span class="grade-label"><strong>${n}</strong><span>класс</span></span>
-  <img class="object" src="${artwork[art]}" width="720" height="720" alt="">
+  <img class="object" src="${src}" width="720" height="720" alt="">
   <span class="open">${icon('folder')}Открыть</span>
   </a>`;}
 function home(){return `<h1>Выберите класс</h1>
-  <div class="posters">${gradeCard(10,'computer')}${gradeCard(11,'disks')}</div>
+  <div class="posters">${Object.entries(gradeArt).map(gradeCard).join('')}</div>
   <section class="general"><h2>Общие разделы</h2><div class="portals">
   <a href="#/ege" class="portal"><span class="tile peach">${icon('book')}</span><span><strong>ЕГЭ</strong><small>Подготовка по заданиям</small></span></a>
   <a href="#/train" class="portal"><span class="tile blue">${icon('pad')}</span><span><strong>Тренажёры</strong><small>Практика по темам</small></span></a></div></section>`;}
@@ -400,8 +416,9 @@ function trainerPage(){return `${crumb([['Тренажёры']])}<h1>Трена�
   ${materials.train.length ? `<div class="subjects">${shelf('train','')}</div>` : ''}`;}
 function render(focus=false){
   const route=location.hash.slice(1)||'/';let html,tab='home',title='Главная';
+  const grade = /^\/class\/(\d+)$/.exec(route)?.[1];
   if(route==='/')html=home();
-  else if(/^\/class\/(10|11)$/.test(route)){const n=route.split('/')[2];html=classPage(n);title=n+' класс';}
+  else if(grade && Object.hasOwn(gradeArt,grade)){html=classPage(grade);title=grade+' класс';}
   else if(route==='/ege'){html=ege();tab='ege';title='Задания ЕГЭ';}
   else if(/^\/ege\/([1-9]|1\d|2[0-7])(?:\/[1-9]\d?)?$/.test(route)){const [, , topic, index]=route.split('/');const n=Number(topic);html=task(n,index ? Number(index) : 1);tab='ege';title='Задание '+n+' — '+topics[n-1];}
   else if(route==='/train'){html=trainerPage();tab='train';title='Тренажёры';}
