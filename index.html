@@ -33,6 +33,7 @@
       ],
       "class-11-homework": [],
       "train": [],
+      "ege-demo": [["Демоверсия ЕГЭ 2027", "ege-assets/ege-2027-demo-informatics.pdf"]],
       "ege-1": [],
       "ege-2": [],
       "ege-3": [],
@@ -128,6 +129,7 @@ main{padding-block:52px 72px}h1,h2,p{margin:0}h1{font-size:clamp(2.35rem,4.35vw,
   color: #ffc09f;
 }
 .exam-heading .exam-intro { margin-top: 13px; color: #ead4c9; line-height: 1.55; }
+.exam-heading + .shelf { margin: 0 0 24px; }
 .exam-grid { gap: 12px; }
 .exam {
   min-height: 103px;
@@ -319,6 +321,7 @@ function ege() {
   }).join('');
   return `${crumb([['ЕГЭ']])}
     <div class="exam-heading"><p class="exam-subject">Информатика</p><h1>Задания ЕГЭ</h1><p class="exam-intro">Выберите номер, чтобы открыть задачи, файлы и ответы.</p></div>
+    ${shelf('ege-demo', '')}
     <div class="exam-grid">${cards}</div>`;
 }
 
