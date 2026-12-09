@@ -193,8 +193,6 @@ main{padding-block:52px 72px}h1,h2,p{margin:0}h1{font-size:clamp(2.35rem,4.35vw,
 .exercise-answer { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
 .exercise-answer summary { width: fit-content; color: #ffc09f; cursor: pointer; font-weight: 580; }
 .answer-value { margin-top: 10px; font-size: 1.15rem; font-variant-numeric: tabular-nums; white-space: pre-wrap; overflow-wrap: anywhere; }
-.exam-credit { margin-top: 22px; color: var(--muted); font-size: .84rem; }
-.exam-credit a { color: #ffc09f; text-decoration: underline; text-underline-offset: .15em; }
 .exercise-content .tex { font-family: Cambria, 'Times New Roman', serif; font-size: 1.12em; }
 .exercise-card .exercise-meta { margin: -7px 0 21px; color: var(--muted); font-size: .87rem; line-height: 1.5; }
 .exercise-controls { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
@@ -319,8 +317,7 @@ function ege() {
   }).join('');
   return `${crumb([['ЕГЭ']])}
     <div class="exam-heading"><p class="exam-subject">Информатика</p><h1>Задания ЕГЭ</h1><p class="exam-intro">Выберите номер, чтобы открыть задачи, файлы и ответы.</p></div>
-    <div class="exam-grid">${cards}</div>
-    <p class="exam-credit">Источник заданий — <a href="https://t.me/kegeinf_bot" target="_blank" rel="noopener noreferrer">@kegeinf_bot</a></p>`;
+    <div class="exam-grid">${cards}</div>`;
 }
 
 function exerciseUrl(number, index) {
