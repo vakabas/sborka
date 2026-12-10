@@ -110,10 +110,6 @@ const informationBank = (() => {
       encoding: {title: 'Кодирование', tasks: encoding},
       decoding: {title: 'Декодирование', tasks: decoding},
       alphabet: {title: 'Алфавитный подход к измерению количества информации', tasks: alphabet, iconName: 'grid'}
-    },
-    source: {
-      label: 'К. Ю. Поляков, Е. А. Ерёмин. Информатика, 10 класс, углублённый уровень',
-      url: 'https://kpolyakov.spb.ru/school/probook.htm'
     }
   });
 })();

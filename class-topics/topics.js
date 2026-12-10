@@ -32,6 +32,10 @@ const classTopics = (() => {
     </section>`;
   }
 
+  function entryList(entries, tag) {
+    return `<${tag} class="topic-entries">${entries.map(entry => `<li>${safe(entry)}</li>`).join('')}</${tag}>`;
+  }
+
   function page(route) {
     const match = /^\/class\/(7|8|9|10|11)\/(practice|questions|reports)\/([a-z0-9-]+)$/.exec(route);
     if (!match) return null;
@@ -42,10 +46,14 @@ const classTopics = (() => {
 
     const {label, empty, iconName = section, field = section} = sections[section];
     const entries = topic[field] ?? [];
+    const groups = topic.groups?.[section];
     const tag = section === 'reports' ? 'ul' : 'ol';
-    const content = entries.length
-      ? `<${tag} class="topic-entries">${entries.map(entry => `<li>${safe(entry)}</li>`).join('')}</${tag}>`
-      : `<p class="empty">${empty}</p>`;
+    let content = entries.length ? entryList(entries, tag) : `<p class="empty">${empty}</p>`;
+    if (groups?.length) {
+      content = `<div class="topic-entry-groups">${groups.map(({title, items}) =>
+        `<section><h3>${safe(title)}</h3>${entryList(items, tag)}</section>`
+      ).join('')}</div>`;
+    }
     return {
       title: `${label} — ${topic.title}, ${grade} класс`,
       html: `${crumb([[`${grade} класс`, `#/class/${grade}`], [label]])}
