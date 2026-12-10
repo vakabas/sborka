@@ -511,7 +511,7 @@ function exerciseCard(exercise, number, index) {
   const game = isGame(number);
   const answer = game ? exercise.answers[number] : exercise.answer;
   const heading = exercise.archiveTopic || (game ? `Условие № ${number}` : 'Условие задачи');
-  const meta = [exercise.source, exercise.archiveTopic ? 'Архив тренажёра' : ''].filter(Boolean).join(' · ');
+  const meta = [exercise.source, exercise.archiveTopic ? 'архив тренажёра' : ''].filter(Boolean).join(', ');
   const gameLinks = game ? `<nav class="game-links" aria-label="Задания комплекта">${[19, 20, 21].map(part =>
     `<a href="${exerciseUrl(part, index)}"${part === number ? ' aria-current="page"' : ''}>№ ${part}</a>`
   ).join('')}</nav>` : '';

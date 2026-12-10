@@ -80,7 +80,7 @@ const egeVariant = (() => {
       aria-label="Задание ${i + 1}. ${safe(topic)}${attempt.answers[i].trim() ? '. Ответ введён' : ''}"
       class="${attempt.answers[i].trim() ? 'filled' : ''}" ${n === i + 1 ? 'aria-current="page"' : ''}>${i + 1}</a>`).join('');
     return `<section class="variant-wrap">
-      <p class="exam-subject">Тренировочный вариант · Задание ${n} из ${topics.length}</p><h1>${safe(title)}</h1>
+      <p class="exam-subject">Задание ${n} из ${topics.length}</p><h1>${safe(title)}</h1>
       <details class="exercise-selector variant-selector"><summary>Перейти к заданию <span data-progress>Заполнено ${answeredCount()} из ${topics.length}</span></summary>
         <div class="exercise-index">${choices}</div></details>
       <article class="exercise-card"><h2>Условие задачи</h2><p class="exercise-meta">${safe(item.source)}</p>
@@ -113,7 +113,7 @@ const egeVariant = (() => {
     return `<section class="variant-wrap"><p class="exam-subject">Тренировочный вариант</p><h1>Результат варианта</h1>
       <div class="variant-score">
         <div class="variant-ring" style="--score:${percent}%"><b>${percent}%</b></div>
-        <div><h2>Верно ${counts.right} из ${topics.length}</h2><p>С ошибкой — ${counts.wrong} · Пропущено — ${counts.skip}</p></div>
+        <div><h2>Верно ${counts.right} из ${topics.length}</h2><p>С ошибкой — ${counts.wrong}, пропущено — ${counts.skip}</p></div>
       </div>
       <div class="variant-review-head"><h2>Проверка ответов</h2><button class="variant-secondary" type="button" data-new>Новый вариант</button></div>
       <p class="variant-note">Откройте задание, чтобы сверить свой ответ с правильным.</p>
