@@ -4,6 +4,13 @@ const egeVariant = (() => {
   const base = '/ege/variant';
   const storageKey = 'sborka.ege.variant.v1';
   const routePattern = /^\/ege\/variant(?:\/(result|[1-9]|1\d|2[0-7]))?$/;
+  const testScores = [
+    0, 7, 14, 20, 27, 34, 40, 43, 46, 48,
+    51, 54, 56, 59, 62, 64, 67, 70, 72, 75,
+    78, 80, 83, 85, 88, 90, 93, 95, 98, 100
+  ];
+  const passingScore = 40;
+  const maxPrimaryScore = testScores.length - 1;
   let attempt;
 
   function createAttempt() {
@@ -69,6 +76,26 @@ const egeVariant = (() => {
     return !input ? 'skip' : input === normalize(key(n)) ? 'right' : 'wrong';
   }
 
+  function primaryPoints(n, state) {
+    if (n < 26) return Number(state === 'right');
+    if (state === 'right') return 2;
+    if (state === 'skip') return 0;
+
+    // Archived task 27 answers can contain two pairs instead of two single values.
+    const expected = normalize(key(n)).split(' ');
+    const actual = normalize(attempt.answers[n - 1]).split(' ');
+    if (actual.length > expected.length) return 0;
+
+    const partSize = expected.length / 2;
+    const first = expected.slice(0, partSize).join(' ');
+    const second = expected.slice(partSize).join(' ');
+    const actualFirst = actual.slice(0, partSize).join(' ');
+    const actualSecond = actual.slice(partSize).join(' ');
+    const onePartCorrect = actualFirst === first || actualSecond === second;
+    const swappedParts = actualFirst === second && actualSecond === first;
+    return Number(onePartCorrect || swappedParts);
+  }
+
   const labels = { right: 'Верно', wrong: 'Ошибка', skip: 'Пропущено' };
   const answeredCount = () => attempt.answers.filter(value => value.trim()).length;
   const url = part => '#' + base + '/' + part;
@@ -98,22 +125,32 @@ const egeVariant = (() => {
 
   function result() {
     const counts = { right: 0, wrong: 0, skip: 0 };
+    let primaryScore = 0;
     const rows = topics.map((topic, i) => {
       const n = i + 1;
       const state = status(n);
       counts[state]++;
+      const points = primaryPoints(n, state);
+      primaryScore += points;
       return `<details class="variant-row"><summary><span class="variant-number">${String(n).padStart(2, '0')}</span>
-        <span>${safe(topic)}</span><span class="variant-state ${state}">${labels[state]}</span></summary>
+        <span>${safe(topic)}</span><span class="variant-state ${state}">${points === 1 && n >= 26 ? 'Частично верно' : labels[state]}</span></summary>
         <div class="variant-review"><div class="variant-pair">
           <div><small>Ваш ответ</small><p class="answer-value">${safe(attempt.answers[i].trim() || '—')}</p></div>
           <div><small>Правильный ответ</small><p class="answer-value">${safe(key(n))}</p></div></div>
           ${exerciseMaterial(exercise(n), n)}</div></details>`;
     }).join('');
+    const testScore = testScores[primaryScore];
+    const passingStatus = testScore >= passingScore ? 'Порог достигнут' : 'Порог не достигнут';
     const percent = Math.round(counts.right * 100 / topics.length);
     return `<section class="variant-wrap"><p class="exam-subject">Тренировочный вариант</p><h1>Результат варианта</h1>
       <div class="variant-score">
         <div class="variant-ring" style="--score:${percent}%"><b>${percent}%</b></div>
-        <div><h2>Верно ${counts.right} из ${topics.length}</h2><p>С ошибкой — ${counts.wrong}, пропущено — ${counts.skip}</p></div>
+        <div>
+          <h2>Тестовые баллы — ${testScore} из 100</h2>
+          <p>Первичные баллы — ${primaryScore} из ${maxPrimaryScore}</p>
+          <p>${passingStatus} (минимум — ${passingScore} из 100)</p>
+          <p>Верно ${counts.right} из ${topics.length}, с ошибкой — ${counts.wrong}, пропущено — ${counts.skip}</p>
+        </div>
       </div>
       <div class="variant-review-head"><h2>Проверка ответов</h2><button class="variant-secondary" type="button" data-new>Новый вариант</button></div>
       <p class="variant-note">Откройте задание, чтобы сверить свой ответ с правильным.</p>
