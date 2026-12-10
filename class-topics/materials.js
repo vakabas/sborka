@@ -39,7 +39,7 @@ const classMaterials = {
       id: 'information',
       title: 'Информация',
       slides: 'files/class-10/05a-information.ppt',
-      practiceTasks: [],
+      practice: '#/class/10/practice/information',
       questions: [],
       reports: []
     },
