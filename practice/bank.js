@@ -7,14 +7,19 @@ function createPracticeBank({route, topic, grade, sections}) {
   const trail = [[gradeLabel, `#/class/${grade}`]];
 
   function page(path) {
-    if (path === route) {
+    const overview = path === route;
+    const navigation = classTopics.practiceNavigation(grade, `#${route}`, overview ? 'page' : 'location');
+    if (overview) {
       const cards = Object.entries(sections).map(([key, {title, tasks, iconName = 'book'}]) =>
         `<a class="portal" href="#${route}/${key}/1"><span class="tile blue">${icon(iconName)}</span>
           <span><strong>${safe(title)}</strong><small>${exerciseCountLabel(Object.keys(tasks).length, false)}</small></span></a>`
       ).join('');
       return {
         title: `Практика — ${topic}`,
-        html: `${crumb([...trail, ['Практика']])}<h1>${safe(topic)}</h1><div class="portals bank-sections">${cards}</div>`
+        html: `${crumb([...trail, ['Практика']])}
+          <div class="bank-page bank-overview"><h1>${safe(topic)}</h1>
+            ${navigation}<div class="portals bank-sections">${cards}</div>
+          </div>`
       };
     }
 
@@ -27,6 +32,7 @@ function createPracticeBank({route, topic, grade, sections}) {
     return {title: `${title} — ${label}`, html: `
       ${crumb([...trail, [safe(topic), '#' + route], [safe(title)]])}
       <div class="bank-page"><h1>${safe(title)}</h1>
+        ${navigation}
         <nav class="exercise-index bank-index" aria-label="Номера задач">${choices}</nav>
         <article class="exercise-card"><h2>${label}</h2><div class="exercise-content">${tasks[number]}</div></article>
       </div>`};

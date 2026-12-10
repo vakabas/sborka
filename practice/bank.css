@@ -1,4 +1,6 @@
 .bank-page { max-width: 1040px; }
+.bank-page.bank-overview { max-width: 860px; }
+.bank-page > .topic-links { margin-bottom: 20px; }
 .bank-index {
   padding: 0;
   margin-bottom: 20px;
