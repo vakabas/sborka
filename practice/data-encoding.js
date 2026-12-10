@@ -1,6 +1,4 @@
 const dataEncodingBank = (() => {
-  const route = '/class/10/practice/data-encoding';
-  const topic = 'Кодирование данных';
   const textTitle = 'Кодирование текстовой информации';
   const rasterTitle = 'Кодирование растровой графики';
   const soundTitle = 'Кодирование звуковой информации';
@@ -118,41 +116,14 @@ const dataEncodingBank = (() => {
     ])
   };
 
-  const sections = {
-    text: {title: textTitle, tasks: textTasks},
-    raster: {title: rasterTitle, tasks: raster},
-    sound: {title: soundTitle, tasks: sound}
-  };
-
-  function page(path) {
-    const trail = [['10 класс', '#/class/10']];
-    if (path === route) {
-      const cards = Object.entries(sections).map(([key, {title, tasks}]) =>
-        `<a class="portal" href="#${route}/${key}/1"><span class="tile blue">${icon(key === 'raster' ? 'grid' : 'book')}</span>
-          <span><strong>${title}</strong><small>${exerciseCountLabel(Object.keys(tasks).length, false)}</small></span></a>`
-      ).join('');
-      return {title: 'Практика — ' + topic, html: `${crumb([...trail, ['Практика']])}<h1>${topic}</h1><div class="portals bank-sections">${cards}</div>`};
+  return createPracticeBank({
+    route: '/class/10/practice/data-encoding',
+    topic: 'Кодирование данных',
+    grade: 10,
+    sections: {
+      text: {title: textTitle, tasks: textTasks},
+      raster: {title: rasterTitle, tasks: raster, iconName: 'grid'},
+      sound: {title: soundTitle, tasks: sound}
     }
-    const [key, number] = path.slice(route.length + 1).split('/');
-    const {title, tasks} = sections[key];
-    const choices = Object.keys(tasks).map(id =>
-      `<a href="#${route}/${key}/${id}" aria-label="Задача № ${id}"${number === id ? ' aria-current="page"' : ''}>${id}</a>`
-    ).join('');
-    const label = `Задача № ${number}`;
-    return {title: `${title} — ${label}`, html: `
-      ${crumb([...trail, [topic, '#' + route], [title]])}
-      <div class="bank-page"><h1>${title}</h1>
-        <nav class="exercise-index bank-index" aria-label="Номера задач">${choices}</nav>
-        <article class="exercise-card"><h2>${label}</h2><div class="exercise-content">${tasks[number]}</div></article>
-      </div>`};
-  }
-
-  function matches(path) {
-    if (path === route) return true;
-    if (!path.startsWith(route + '/')) return false;
-    const parts = path.slice(route.length + 1).split('/');
-    return parts.length === 2 && Object.hasOwn(sections, parts[0]) && Object.hasOwn(sections[parts[0]].tasks, parts[1]);
-  }
-
-  return {matches, page};
+  });
 })();
