@@ -17,7 +17,7 @@ const classTopics = (() => {
     return items.map(({id, label, iconName, href}) =>
       `<a class="topic-link topic-link--${id}" href="${safe(href)}"
         aria-label="${safe(`${label} — ${topic.title}`)}"${id === current ? ' aria-current="page"' : ''}${id === 'slides' ? ' target="_blank" rel="noopener noreferrer"' : ''}>
-        ${icon(iconName)}<span>${label}</span>
+        <span class="topic-icon">${icon(iconName)}</span><span>${label}</span>
       </a>`
     ).join('');
   }
@@ -54,7 +54,7 @@ const classTopics = (() => {
         <div class="topic-page">
           <h1>${safe(topic.title)}</h1>
           <nav class="topic-links" aria-label="Материалы по теме">${links(grade, topic, section)}</nav>
-          <section class="shelf"><h2>${icon(section)}${label}</h2>${content}</section>
+          <section class="shelf"><h2><span class="topic-icon topic-link--${section}">${icon(section)}</span>${label}</h2>${content}</section>
         </div>`
     };
   }
