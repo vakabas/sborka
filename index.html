@@ -10,33 +10,13 @@
     // МАТЕРИАЛЫ САЙТА
     // Загрузите файл в репозиторий и укажите здесь его название и путь от index.html.
     // Для внешнего ресурса или тренажёра можно указать полную ссылку.
-    // Пример заполненной строки:
-    // "class-10-slides": [["Название презентации", "files/presentation.pptx"]],
+    // Темы классов и презентации к ним находятся в class-topics/materials.js.
     // Следующий материал добавляется через запятую внутри тех же квадратных скобок.
     const materials = {
-      "class-7-slides": [],
       "class-7-homework": [],
-      "class-8-slides": [],
       "class-8-homework": [],
-      "class-9-slides": [],
       "class-9-homework": [],
-      "class-10-slides": [
-        ["Устройство компьютера", "files/class-10/01-computer-hardware.ppt"],
-        ["Программное обеспечение (ПО)", "files/class-10/02-software.ppt"],
-        ["Компьютерные сети", "files/class-10/03-1-computer-networks.ppt"],
-        ["Информационная безопасность", "files/class-10/04-information-security.ppt"],
-        ["Информация", "files/class-10/05a-information.ppt"],
-        ["Системы счисления", "files/class-10/05b-number-systems.ppt"],
-        ["Кодирование данных", "files/class-10/05c-data-encoding.ppt", "#/class/10/practice/data-encoding"],
-        ["Логика", "files/class-10/06-logic.ppt"],
-      ],
       "class-10-homework": [],
-      "class-11-slides": [
-        ["Информация", "files/class-11/11ux-1-information.ppt"],
-        ["Моделирование", "files/class-11/11ux-2-modeling.ppt"],
-        ["Теория алгоритмов (Python)", "files/class-11/11ux-3-algorithm-theory-python.ppt"],
-        ["Python", "files/class-11/11ux-4-python.ppt"],
-      ],
       "class-11-homework": [],
       "train": [],
       "ege-demo": [["Демоверсия ЕГЭ 2027", "ege-assets/ege-2027-demo-informatics.pdf"]],
@@ -244,6 +224,7 @@ main{padding-block:52px 72px}h1,h2,p{margin:0}h1{font-size:clamp(2.35rem,4.35vw,
 }
   </style>
   <link rel="stylesheet" href="practice/bank.css">
+  <link rel="stylesheet" href="class-topics/topics.css">
   <link rel="stylesheet" href="trainers/turtle.css">
   <link rel="stylesheet" href="trainers/ege-variant.css">
 </head>
@@ -254,6 +235,8 @@ main{padding-block:52px 72px}h1,h2,p{margin:0}h1{font-size:clamp(2.35rem,4.35vw,
     <nav aria-label="Основное меню"><a href="#/" data-nav="home">Главная</a><a href="#/ege" data-nav="ege">ЕГЭ</a><a href="#/train" data-nav="train">Тренажёры</a></nav>
   </div></header>
   <main class="shell" id="main" tabindex="-1"><noscript>Включите JavaScript, чтобы открыть каталог материалов.</noscript></main>
+<script src="class-topics/materials.js"></script>
+<script src="class-topics/topics.js"></script>
 <script src="practice/data-encoding.js"></script>
 <script src="trainers/turtle.js"></script>
 <script src="trainers/ege-variant.js"></script>
@@ -393,6 +376,8 @@ const icons = {
   file:'<path d="M5 3h9l5 5v13H5z"/><path d="M14 3v6h5M8 13h8M8 16h6"/>',
   download:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>',
   presentation:'<rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M12 17v4m-4 0 4-3 4 3"/>',
+  questions:'<circle cx="12" cy="12" r="9"/><path d="M9.3 9a2.8 2.8 0 1 1 4.2 2.4c-1 .6-1.5 1-1.5 2.6m0 2.8h.01"/>',
+  reports:'<path d="m3 10 9-7 9 7M5 8.5V20h14V8.5M10 20v-6h4v6"/>',
   grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>'
 };
 function icon(name){return '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">'+icons[name]+'</svg>';}
@@ -419,20 +404,18 @@ const topics=['Графы и таблицы','Таблицы истинност�
 const safe=text=>String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 function shelf(section, heading) {
-  const links = (materials[section] || []).map(([title, path, practice]) => {
+  const links = (materials[section] || []).map(([title, path]) => {
     if (!title || !path) return '';
     const target = new URL(path, document.baseURI);
     if (!['https:', 'http:', 'file:'].includes(target.protocol)) return '';
     const file = /\.(pdf|docx?|pptx?|xlsx?|ods|odt|odp|txt|csv|zip|py)$/i.exec(target.pathname);
     const action = file ? file[1].toUpperCase() : 'Открыть';
-    const resource = `<a class="file" href="${safe(target.href)}" target="_blank" rel="noopener noreferrer"><span class="file-icon">${icon(file ? 'file' : 'folder')}</span><span class="file-title">${safe(title)}</span><span class="download">${safe(action)}</span></a>`;
-    if (!practice) return resource;
-    return `<div class="row practice-row">${resource}<a class="practice-link" href="${safe(practice)}" aria-label="Практика по теме «${safe(title)}»">${icon('book')}Практика</a></div>`;
+    return `<a class="file" href="${safe(target.href)}" target="_blank" rel="noopener noreferrer"><span class="file-icon">${icon(file ? 'file' : 'folder')}</span><span class="file-title">${safe(title)}</span><span class="download">${safe(action)}</span></a>`;
   }).join('');
   const empty = section === 'train' ? 'Тренажёров пока нет.' : 'Материалов пока нет.';
   return `<section class="shelf">${heading ? '<h2>' + heading + '</h2>' : ''}<div class="entries">${links || '<p class="empty">' + empty + '</p>'}</div></section>`;
 }
-function classPage(n){return `${crumb([[`${n} класс`]])}<h1>${n} класс</h1><div class="subjects grade-${n}">${shelf('class-'+n+'-slides','Презентации')}${shelf('class-'+n+'-homework','Домашние задания')}</div>`;}
+function classPage(n){return `${crumb([[`${n} класс`]])}<h1>${n} класс</h1><div class="subjects grade-${n}">${classTopics.catalog(n)}${shelf('class-'+n+'-homework','Домашние задания')}</div>`;}
 const examExercises = {
   ...JSON.parse(document.querySelector('#practice-exercises').textContent),
   ...JSON.parse(document.querySelector('#exam-exercises').textContent)
@@ -553,9 +536,11 @@ function trainerPage(){return `${crumb([['Тренажёры']])}<h1>Трена�
 function render(focus=false){
   const route=location.hash.slice(1)||'/';let html,tab='home',title='Главная';
   const grade = /^\/class\/(\d+)$/.exec(route)?.[1];
+  const topicPage = classTopics.page(route);
   if(route==='/')html=home();
   else if(grade && Object.hasOwn(gradeArt,grade)){html=classPage(grade);title=grade+' класс';}
   else if(dataEncodingBank.matches(route)){({html,title}=dataEncodingBank.page(route));}
+  else if(topicPage){({html,title}=topicPage);}
   else if(route==='/ege'){html=ege();tab='ege';title='Задания ЕГЭ';}
   else if(/^\/ege\/([1-9]|1\d|2[0-7])(?:\/[1-9]\d?)?$/.test(route)){const [, , topic, index]=route.split('/');const n=Number(topic);html=task(n,index ? Number(index) : 1);tab='ege';title='Задание '+n+' — '+topics[n-1];}
   else if(egeVariant.matches(route)){({html,title}=egeVariant.page(route));tab='ege';}
