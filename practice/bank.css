@@ -1,0 +1,71 @@
+.practice-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border: 1px solid #53634d;
+  border-radius: 10px;
+  background: #2b382c;
+  color: #d1e6c6;
+  font-weight: 560;
+}
+.practice-link:hover { background: #364738; }
+.practice-link .icon { width: 18px; height: 18px; }
+.bank-page { max-width: 1040px; }
+.bank-index {
+  padding: 0;
+  margin-bottom: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+}
+.bank-index a { min-height: 42px; }
+.bank-index a[aria-current] { background: #bed6ad; color: #1c3023; }
+.bank-sections { max-width: 860px; grid-template-columns: 1fr; gap: 12px; }
+.bank-sections strong { font-size: clamp(1.08rem, 2vw, 1.4rem); }
+.pixel-pictures { display: flex; flex-wrap: wrap; align-items: end; gap: 20px; }
+.pixel-pictures figure { margin: 0; }
+.pixel-pictures figcaption { margin-top: 5px; font-size: .86rem; color: var(--muted); }
+.pixel-picture {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 18px);
+  grid-auto-rows: 18px;
+  width: max-content;
+  padding: 1px;
+  gap: 1px;
+  background: #818181;
+}
+.pixel-picture .ink { background: #131313; }
+.pixel-picture .paper { background: #fff; }
+.variant-table { max-width: 100%; overflow-x: auto; }
+.variant-table table {
+  width: 100%;
+  border-spacing: 0;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: normal;
+}
+.variant-table :is(th, td) {
+  padding: 8px 10px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
+.variant-table thead th { background: #303832; color: #d4e4cb; border-top: 1px solid var(--line); }
+.variant-table tr > :first-child {
+  position: sticky;
+  left: 0;
+  min-width: 8.5rem;
+  max-width: 11rem;
+  border-left: 1px solid var(--line);
+  background: #2b3035;
+  text-align: left;
+}
+@media (max-width: 540px) {
+  .practice-row { flex-direction: column; align-items: stretch; gap: 0; }
+  .practice-row .file { border-radius: 12px 12px 0 0; }
+  .practice-link { justify-content: flex-start; border-radius: 0 0 12px 12px; }
+  .variant-table tr > :first-child { width: 8.5rem; }
+}
+@media print {
+  .pixel-picture { print-color-adjust: exact; }
+}
