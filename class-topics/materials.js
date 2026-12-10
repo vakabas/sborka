@@ -47,7 +47,7 @@ const classMaterials = {
       id: 'number-systems',
       title: 'Системы счисления',
       slides: 'files/class-10/05b-number-systems.ppt',
-      practiceTasks: [],
+      practice: '#/class/10/practice/number-systems',
       questions: [],
       reports: []
     },

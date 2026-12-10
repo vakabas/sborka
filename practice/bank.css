@@ -10,6 +10,14 @@
 .bank-sections strong { font-size: clamp(1.08rem, 2vw, 1.4rem); }
 .bank-source { margin-top: 18px; color: var(--muted); font-size: .875rem; line-height: 1.5; }
 .bank-source a { text-decoration: underline; text-underline-offset: .18em; }
+.radix-number { white-space: nowrap; }
+@counter-style exercise-letters {
+  system: fixed;
+  symbols: 'а' 'б' 'в' 'г' 'д' 'е' 'ж' 'з' 'и' 'к';
+  suffix: ') ';
+}
+.bank-parts { list-style-type: exercise-letters; padding-inline-start: 1.65em; }
+.bank-parts li + li { margin-top: .3em; }
 .bank-code-table { border-collapse: collapse; text-align: center; }
 .bank-code-table :is(th, td) { padding: 6px clamp(4px, 2vw, 14px); border: 1px solid var(--line); }
 .bank-code-table th { background: #30353b; font-weight: 600; }
