@@ -13,7 +13,7 @@
 .radix-number { white-space: nowrap; }
 @counter-style exercise-letters {
   system: fixed;
-  symbols: 'а' 'б' 'в' 'г' 'д' 'е' 'ж' 'з' 'и' 'к' 'л';
+  symbols: 'а' 'б' 'в' 'г' 'д' 'е' 'ж' 'з' 'и' 'к' 'л' 'м' 'н';
   suffix: ') ';
 }
 .bank-parts { list-style-type: exercise-letters; padding-inline-start: 1.65em; }
@@ -34,6 +34,24 @@
   .logic-formula { font-size: 1em; }
 }
 .logic-negation { border-top: 1px solid currentColor; padding-top: .13em; }
+.logic-truth-tables .bank-parts,
+.logic-regions .bank-parts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 16px 2em;
+}
+.logic-regions .bank-parts {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+.logic-truth-tables .bank-parts li,
+.logic-regions .bank-parts li { margin: 0; }
+.logic-diagram { display: block; max-width: 100%; height: auto; }
+@counter-style logic-conditions {
+  system: extends decimal;
+  prefix: '(';
+  suffix: ') ';
+}
+.logic-conditions { list-style-type: logic-conditions; padding-inline-start: 2em; }
 .venn-diagram {
   position: relative;
   width: min(100%, 360px);

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 190">
+  <defs>
+    <rect id="paper" width="288" height="190" rx="8" fill="#f7faf8"/>
+    <g id="axes" fill="#273634" font-family="system-ui, sans-serif" font-size="14" font-style="italic">
+      <path d="M16 104H274l-7-3v6l7-3M136 178V13l-3 7h6l-3-7" stroke="#273634" stroke-width="1.25"/>
+      <text x="266" y="121">x</text>
+      <text x="146" y="23">y</text>
+    </g>
+  </defs>
+
+  <symbol id="region-a" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M16 54H263V176H16Z" fill="#aed3c4"/>
+    <use href="#axes"/>
+    <path d="M16 54H263" stroke="#19594d" stroke-width="2"/>
+    <text x="146" y="46" fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">1</text>
+  </symbol>
+
+  <symbol id="region-b" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M49 17L208 176H49Z" fill="#aed3c4"/>
+    <use href="#axes"/>
+    <path d="M49 17L208 176" stroke="#19594d" stroke-width="2"/>
+    <text x="211" y="163" fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">y = −x</text>
+  </symbol>
+
+  <symbol id="region-c" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <circle cx="136" cy="104" r="52" fill="#aed3c4" stroke="#19594d" stroke-width="2"/>
+    <use href="#axes"/>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="63" y="121">−1</text>
+      <text x="193" y="121">1</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-d" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <circle cx="188" cy="104" r="52" fill="#aed3c4" stroke="#19594d" stroke-width="2"/>
+    <use href="#axes"/>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="122" y="121">0</text>
+      <text x="245" y="121">2</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-e" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M172.77 67.23L188 52V104A52 52 0 0 0 172.77 67.23Z" fill="#aed3c4"/>
+    <use href="#axes"/>
+    <g fill="none" stroke="#19594d" stroke-width="2">
+      <circle cx="136" cy="104" r="52"/>
+      <path d="M70 170L213 27M188 16V174"/>
+    </g>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="22" y="49">x² + y² = 4</text>
+      <text x="216" y="31">y = x</text>
+      <text x="194" y="174">x = 2</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-f" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M56 133C64.33 121.83 72.67 110.67 81 101H181C189.33 110.67 197.67 121.83 206 133Z" fill="#aed3c4"/>
+    <path d="M13 133H274l-7-3v6l7-3M56 175V16l-3 7h6l-3-7" fill="#273634" stroke="#273634" stroke-width="1.25"/>
+    <g fill="none" stroke="#19594d" stroke-width="2">
+      <path d="M28 168.42C37.33 158 46.67 145.51 56 133C64.33 121.83 72.67 110.67 81 101C97.67 81.65 114.33 69 131 69C147.67 69 164.33 81.65 181 101C189.33 110.67 197.67 121.83 206 133C218 149.08 230 164.55 242 176.81"/>
+      <path d="M24 101H255"/>
+    </g>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="129" y="57">y = sin(x)</text>
+      <text x="210" y="93">y = 0,5</text>
+      <text x="266" y="151">x</text>
+      <text x="66" y="26">y</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-g" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M76 164L166 74Q121 -16 76 164Z" fill="#aed3c4"/>
+    <use href="#axes"/>
+    <g fill="none" stroke="#19594d" stroke-width="2">
+      <path d="M71 186Q136 -98 201 186M57 183L220 20"/>
+    </g>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="23" y="68">y = 2 − x²</text>
+      <text x="223" y="24">y = x</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-h" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M84 52L136 104L188 52Q136 260 84 52Z" fill="#aed3c4"/>
+    <use href="#axes"/>
+    <g fill="none" stroke="#19594d" stroke-width="2">
+      <path d="M76 17.54Q136 294.46 196 17.54M65 175L221 19M51 19L207 175"/>
+    </g>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="15" y="80">y = x² − 2</text>
+      <text x="28" y="185">y = x</text>
+      <text x="210" y="184">y = −x</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-i" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M99.23 140.77A52 52 0 0 1 172.77 67.23Z" fill="#aed3c4"/>
+    <use href="#axes"/>
+    <g fill="none" stroke="#19594d" stroke-width="2">
+      <circle cx="136" cy="104" r="52"/>
+      <path d="M66 174L212 28"/>
+    </g>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="22" y="50">x² + y² = 1</text>
+      <text x="216" y="32">y = x</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-j" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M99.23 67.23L136 104L99.23 140.77A52 52 0 1 0 99.23 67.23Z" fill="#aed3c4"/>
+    <use href="#axes"/>
+    <g fill="none" stroke="#19594d" stroke-width="2">
+      <circle cx="136" cy="104" r="52"/>
+      <path d="M66 174L212 28M60 28L206 174"/>
+    </g>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="18" y="68">x² + y² = 1</text>
+      <text x="216" y="32">y = x</text>
+      <text x="212" y="177">y = −x</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-k" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M82 19H166V75Q157 111 148 129L94 75Q88 51 82 19Z" fill="#aed3c4"/>
+    <path d="M16 147H274l-7-3v6l7-3M130 178V13l-3 7h6l-3-7" fill="#273634" stroke="#273634" stroke-width="1.25"/>
+    <g fill="none" stroke="#19594d" stroke-width="2">
+      <path d="M82 19Q130 275 178 19M44 25L199 180M166 15V177"/>
+    </g>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="23" y="71">y = 1 − x</text>
+      <text x="182" y="54">y = 2x²</text>
+      <text x="173" y="134">x = 1</text>
+      <text x="116" y="164">0</text>
+      <text x="265" y="164">x</text>
+      <text x="139" y="24">y</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-l" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <path d="M136 52H240L188 104A52 52 0 0 1 136 156Z" fill="#aed3c4"/>
+    <use href="#axes"/>
+    <g fill="none" stroke="#19594d" stroke-width="2">
+      <circle cx="136" cy="104" r="52"/>
+      <path d="M38 52H260M114 178L252 40"/>
+    </g>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="40" y="45">y = 1</text>
+      <text x="213" y="96">y = x − 1</text>
+      <text x="164" y="172">x² + y² = 1</text>
+    </g>
+  </symbol>
+
+  <symbol id="region-m" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <circle cx="136" cy="104" r="52" fill="#aed3c4" stroke="#19594d" stroke-width="2"/>
+    <use href="#axes"/>
+    <path d="M24 52H236M188 17V177" fill="none" stroke="#19594d" stroke-width="2"/>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="14">
+      <text x="25" y="44">y = 1</text>
+      <text x="199" y="177">x = 1</text>
+      <text x="27" y="172">x² + y² = 1</text>
+    </g>
+  </symbol>
+
+  <symbol id="d-latch" viewBox="0 0 288 190">
+    <use href="#paper"/>
+    <g fill="none" stroke="#19594d" stroke-width="2">
+      <path d="M29 70H92M29 121H92M196 70H259M196 121H259M92 46H196V145H92Z"/>
+      <path d="M133 46V145M217 101H233"/>
+    </g>
+    <g fill="#1e3430" font-family="system-ui, sans-serif" font-size="21" font-style="italic">
+      <text x="103" y="77">D</text>
+      <text x="103" y="128">C</text>
+      <text x="159" y="77">T</text>
+      <text x="217" y="64">Q</text>
+      <text x="217" y="117">Q</text>
+    </g>
+  </symbol>
+</svg>
