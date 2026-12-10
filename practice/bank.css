@@ -8,12 +8,10 @@
 .bank-index a[aria-current] { background: #bed6ad; color: #1c3023; }
 .bank-sections { max-width: 860px; grid-template-columns: 1fr; gap: 12px; }
 .bank-sections strong { font-size: clamp(1.08rem, 2vw, 1.4rem); }
-.bank-source { margin-top: 18px; color: var(--muted); font-size: .875rem; line-height: 1.5; }
-.bank-source a { text-decoration: underline; text-underline-offset: .18em; }
 .radix-number { white-space: nowrap; }
 @counter-style exercise-letters {
   system: fixed;
-  symbols: 'а' 'б' 'в' 'г' 'д' 'е' 'ж' 'з' 'и' 'к';
+  symbols: 'а' 'б' 'в' 'г' 'д' 'е' 'ж' 'з' 'и' 'к' 'л';
   suffix: ') ';
 }
 .bank-parts { list-style-type: exercise-letters; padding-inline-start: 1.65em; }
@@ -22,6 +20,39 @@
 .bank-code-table :is(th, td) { padding: 6px clamp(4px, 2vw, 14px); border: 1px solid var(--line); }
 .bank-code-table th { background: #30353b; font-weight: 600; }
 .bank-code-table th[scope="row"] { text-align: left; }
+.logic-table { max-width: 100%; }
+.logic-formula {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  vertical-align: middle;
+  font-size: 1.08em;
+}
+@media (max-width: 430px) {
+  .logic-formula { font-size: 1em; }
+}
+.logic-negation { border-top: 1px solid currentColor; padding-top: .13em; }
+.venn-diagram {
+  position: relative;
+  width: min(100%, 360px);
+  aspect-ratio: 6 / 5;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+.venn-diagram > span { position: absolute; transform: translate(-50%, -50%); }
+.venn-circle {
+  width: 44%;
+  aspect-ratio: 1;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+.venn-a { color: #a9d2ee; }
+.venn-b { color: #f0cd91; }
+.venn-c { color: #bdd8ad; }
+.venn-label { font-weight: 700; }
+.venn-region { font-variant-numeric: tabular-nums; }
 .braille-cell { display: inline-grid; grid-template-columns: repeat(2, 8px); gap: 4px; vertical-align: middle; }
 .braille-dot { width: 8px; height: 8px; border: 1px solid var(--muted); border-radius: 50%; }
 .braille-dot.raised { background: var(--text); border-color: var(--text); }

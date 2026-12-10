@@ -63,9 +63,8 @@ const classMaterials = {
       id: 'logic',
       title: 'Логика',
       slides: 'files/class-10/06-logic.ppt',
-      practiceTasks: [],
-      questions: [],
-      reports: []
+      practice: '#/class/10/practice/logic',
+      groups: logicTopicGroups
     }
   ],
   11: [

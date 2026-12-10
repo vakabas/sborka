@@ -1,4 +1,8 @@
-function createPracticeBank({route, topic, grade, sections, source}) {
+function practiceParts(items) {
+  return `<ol class="bank-parts">${items.map(item => `<li>${item}</li>`).join('')}</ol>`;
+}
+
+function createPracticeBank({route, topic, grade, sections}) {
   const gradeLabel = `${grade} класс`;
   const trail = [[gradeLabel, `#/class/${grade}`]];
 
@@ -8,12 +12,9 @@ function createPracticeBank({route, topic, grade, sections, source}) {
         `<a class="portal" href="#${route}/${key}/1"><span class="tile blue">${icon(iconName)}</span>
           <span><strong>${safe(title)}</strong><small>${exerciseCountLabel(Object.keys(tasks).length, false)}</small></span></a>`
       ).join('');
-      const attribution = source
-        ? `<p class="bank-source"><a href="${safe(source.url)}">${safe(source.label)}</a></p>`
-        : '';
       return {
         title: `Практика — ${topic}`,
-        html: `${crumb([...trail, ['Практика']])}<h1>${safe(topic)}</h1><div class="portals bank-sections">${cards}</div>${attribution}`
+        html: `${crumb([...trail, ['Практика']])}<h1>${safe(topic)}</h1><div class="portals bank-sections">${cards}</div>`
       };
     }
 
