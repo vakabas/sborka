@@ -5,19 +5,32 @@ const classTopics = (() => {
     reports: {label: 'Сообщения', empty: 'Темы для коротких сообщений пока не добавлены.'}
   };
 
-  function links(grade, topic, current) {
+  function sectionHref(grade, topic, section) {
+    return (section === 'practice' && topic.practice) || `#/class/${grade}/${section}/${topic.id}`;
+  }
+
+  function links(grade, topic, current, currentValue) {
     const items = Object.entries(sections).map(([id, {label, iconName = id}]) => ({
-      id, label, iconName, href: (id === 'practice' && topic.practice) || `#/class/${grade}/${id}/${topic.id}`
+      id, label, iconName, href: sectionHref(grade, topic, id)
     }));
     if (topic.slides) {
       items.unshift({id: 'slides', label: 'Презентация', iconName: 'presentation', href: topic.slides});
     }
     return items.map(({id, label, iconName, href}) =>
       `<a class="topic-link topic-link--${id}" href="${safe(href)}"
-        aria-label="${safe(`${label} — ${topic.title}`)}"${id === current ? ' aria-current="page"' : ''}${id === 'slides' ? ' target="_blank" rel="noopener noreferrer"' : ''}>
+        aria-label="${safe(`${label} — ${topic.title}`)}"${id === current ? ` aria-current="${currentValue}"` : ''}${id === 'slides' ? ' target="_blank" rel="noopener noreferrer"' : ''}>
         <span class="topic-icon">${icon(iconName)}</span><span>${label}</span>
       </a>`
     ).join('');
+  }
+
+  function navigation(grade, topic, current, currentValue = 'page') {
+    return `<nav class="topic-links" aria-label="Материалы по теме">${links(grade, topic, current, currentValue)}</nav>`;
+  }
+
+  function practiceNavigation(grade, href, currentValue) {
+    const topic = classMaterials[grade]?.find(topic => sectionHref(grade, topic, 'practice') === href);
+    return topic ? navigation(grade, topic, 'practice', currentValue) : '';
   }
 
   function catalog(grade) {
@@ -59,11 +72,11 @@ const classTopics = (() => {
       html: `${crumb([[`${grade} класс`, `#/class/${grade}`], [label]])}
         <div class="topic-page">
           <h1>${safe(topic.title)}</h1>
-          <nav class="topic-links" aria-label="Материалы по теме">${links(grade, topic, section)}</nav>
+          ${navigation(grade, topic, section)}
           <section class="shelf"><h2><span class="topic-icon topic-link--${section}">${icon(iconName)}</span>${label}</h2>${content}</section>
         </div>`
     };
   }
 
-  return {catalog, page};
+  return {catalog, page, practiceNavigation};
 })();
