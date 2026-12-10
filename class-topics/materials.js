@@ -7,6 +7,7 @@ const classMaterials = {
       id: 'computer-hardware',
       title: 'Устройство компьютера',
       slides: 'files/class-10/01-computer-hardware.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     },
@@ -14,6 +15,7 @@ const classMaterials = {
       id: 'software',
       title: 'Программное обеспечение (ПО)',
       slides: 'files/class-10/02-software.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     },
@@ -21,6 +23,7 @@ const classMaterials = {
       id: 'computer-networks',
       title: 'Компьютерные сети',
       slides: 'files/class-10/03-1-computer-networks.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     },
@@ -28,6 +31,7 @@ const classMaterials = {
       id: 'information-security',
       title: 'Информационная безопасность',
       slides: 'files/class-10/04-information-security.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     },
@@ -35,6 +39,7 @@ const classMaterials = {
       id: 'information',
       title: 'Информация',
       slides: 'files/class-10/05a-information.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     },
@@ -42,6 +47,7 @@ const classMaterials = {
       id: 'number-systems',
       title: 'Системы счисления',
       slides: 'files/class-10/05b-number-systems.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     },
@@ -57,6 +63,7 @@ const classMaterials = {
       id: 'logic',
       title: 'Логика',
       slides: 'files/class-10/06-logic.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     }
@@ -66,6 +73,7 @@ const classMaterials = {
       id: 'information',
       title: 'Информация',
       slides: 'files/class-11/11ux-1-information.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     },
@@ -73,6 +81,7 @@ const classMaterials = {
       id: 'modeling',
       title: 'Моделирование',
       slides: 'files/class-11/11ux-2-modeling.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     },
@@ -80,6 +89,7 @@ const classMaterials = {
       id: 'algorithm-theory',
       title: 'Теория алгоритмов (Python)',
       slides: 'files/class-11/11ux-3-algorithm-theory-python.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     },
@@ -87,6 +97,7 @@ const classMaterials = {
       id: 'python',
       title: 'Python',
       slides: 'files/class-11/11ux-4-python.ppt',
+      practiceTasks: [],
       questions: [],
       reports: []
     }
