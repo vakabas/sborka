@@ -546,6 +546,7 @@ function trainerPage(){return `${crumb([['Тренажёры']])}<h1>Трена�
   ${materials.train.length ? `<div class="subjects">${shelf('train','')}</div>` : ''}`;}
 const practiceBanks = [dataEncodingBank, informationBank, numberSystemsBank, logicBank];
 function render(focus=false){
+  egeVariant.unmount();
   const route=location.hash.slice(1)||'/';let html,tab='home',title='Главная';
   const grade = /^\/class\/(\d+)$/.exec(route)?.[1];
   const practiceBank = practiceBanks.find(bank => bank.matches(route));
@@ -565,7 +566,7 @@ function render(focus=false){
   classTopics.mount(main);
   if(preparation.matches(route)) preparation.mount(main, route);
   if(route==='/train/turtle') turtleTrainer.mount(main);
-  if(egeVariant.matches(route)) egeVariant.mount(main);
+  if(egeVariant.matches(route)) egeVariant.mount(main, render);
   document.querySelectorAll('header nav a[data-nav]').forEach(el=>{if(el.dataset.nav===tab)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
   if(focus)main.focus({preventScroll:true});
 }
