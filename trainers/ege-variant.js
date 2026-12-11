@@ -2,199 +2,555 @@
 
 const egeVariant = (() => {
   const base = '/ege/variant';
-  const storageKey = 'sborka.ege.variant.v1';
-  const routePattern = /^\/ege\/variant(?:\/(result|[1-9]|1\d|2[0-7]))?$/;
+  const routePattern = /^\/ege\/variant(?:\/setup(?:\/(?<setupCode>[\w.-]+))?|\/group\/(?<code>[\w.-]+)(?:\/(?<groupPart>result|[1-9]|1\d|2[0-7]))?|\/(?<part>result|[1-9]|1\d|2[0-7]))?$/;
+  const legacyKey = 'sborka.ege.variant.v1';
+  const storagePrefix = 'sborka.kege.v2.';
+  const duration = 235;
+  const minute = 60_000;
   const testScores = [
     0, 7, 14, 20, 27, 34, 40, 43, 46, 48,
     51, 54, 56, 59, 62, 64, 67, 70, 72, 75,
     78, 80, 83, 85, 88, 90, 93, 95, 98, 100
   ];
-  const passingScore = 40;
   const maxPrimaryScore = testScores.length - 1;
-  let attempt;
+  const passingScore = 40;
+  const labels = { right: 'Верно', partial: 'Частично верно', wrong: 'Ошибка', skip: 'Пропущено' };
+  const normalize = value => value.trim().replace(/\s+/gu, ' ').toLowerCase();
+  const url = (group, part) => '#' + base + (group ? '/group/' + group.code : '') + (part ? '/' + part : '');
+  const setupUrl = code => '#' + base + '/setup' + (code ? '/' + code : '');
+  const taskNumbers = () => topics.map((_, i) => i + 1);
+  const numberOfTasks = () => topics.length;
+  const recordId = () => Array.from(crypto.getRandomValues(new Uint8Array(6)), byte => byte.toString(16).padStart(2, '0')).join('');
 
-  function createAttempt() {
+  const volatileStorage = new Map();
+  let activeTimer;
+  let bankReferences;
+
+  function readLocal(key) {
+    if (volatileStorage.has(key)) return volatileStorage.get(key);
+    try { return JSON.parse(localStorage.getItem(key)); } catch { return null; }
+  }
+
+  function writeLocal(key, value) {
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+      volatileStorage.delete(key);
+      return true;
+    } catch {
+      volatileStorage.set(key, value);
+      return false;
+    }
+  }
+
+  function fingerprint(item) {
+    // Identify each published exercise across additions and reordering in the bank.
+    let hash = 2166136261;
+    const text = JSON.stringify(item);
+    for (let i = 0; i < text.length; i++) {
+      hash = Math.imul(hash ^ text.charCodeAt(i), 16777619);
+    }
+    return (hash >>> 0).toString(36);
+  }
+
+  function references() {
+    bankReferences ??= taskNumbers().map(n => topicExercises(n).map(fingerprint));
+    return bankReferences;
+  }
+
+  function randomPicks() {
     const picks = [];
-    for (let n = 1; n <= topics.length; n++) {
-      // The three game questions must come from the same set of rules.
+    for (const n of taskNumbers()) {
+      // The three game questions use one set of rules.
       picks.push(n === 20 || n === 21 ? picks[18] : Math.floor(Math.random() * topicExercises(n).length));
     }
-    return { picks, answers: topics.map(() => ''), current: 1, finished: false };
+    return picks;
   }
 
-  function save() {
-    try { sessionStorage.setItem(storageKey, JSON.stringify(attempt)); } catch { /* Keep the attempt in memory. */ }
+  function groupCode(minutes, picks) {
+    const ids = picks.map((pick, i) => references()[i][pick]);
+    return [1, minutes, recordId(), ...ids].join('.');
   }
 
-  function restore() {
-    if (attempt) return attempt;
+  function readGroup(code) {
+    const [version, time, id, ...refs] = code.split('.');
+    const minutes = Number(time);
+    if (version !== '1' || !/^[1-9]\d{0,2}$/.test(time) || !/^[0-9a-f]{12}$/.test(id) || refs.length !== numberOfTasks()) return null;
+    const picks = refs.map((ref, i) => references()[i].indexOf(ref));
+    return picks.includes(-1) || picks[18] !== picks[19] || picks[18] !== picks[20] ? null : { code, minutes, picks };
+  }
+
+  const attemptKey = group => storagePrefix + 'attempt.' + (group?.code ?? 'solo');
+  const reportsKey = group => storagePrefix + 'reports.' + group.code;
+  const exercise = (picks, n) => topicExercises(n)[picks[n - 1]];
+
+  function answerLayout(picks, n) {
+    const item = exercise(picks, n);
+    const key = isGame(n) ? item.answers[n] : item.answer;
+    return key.trim().split(/\r?\n/u).map(row => row.trim().split(/\s+/u));
+  }
+
+  function createAttempt(group, participant = '') {
+    const picks = group?.picks ?? randomPicks();
+    const startedAt = Date.now();
+    return {
+      id: recordId(), picks, participant, startedAt, deadline: startedAt + (group?.minutes ?? duration) * minute,
+      current: 1, endedAt: null, answers: taskNumbers().map(n => answerLayout(picks, n).flat().map(() => ''))
+    };
+  }
+
+  function validAnswers(answers, picks) {
+    return Array.isArray(answers) && answers.length === numberOfTasks() &&
+      answers.every((cells, i) => Array.isArray(cells) && cells.length === answerLayout(picks, i + 1).flat().length &&
+        cells.every(cell => typeof cell === 'string'));
+  }
+
+  function validPicks(picks) {
+    return Array.isArray(picks) && picks.length === numberOfTasks() &&
+      picks.every((pick, i) => Number.isInteger(pick) && topicExercises(i + 1)[pick]) &&
+      picks[18] === picks[19] && picks[18] === picks[20];
+  }
+
+  function legacyAttempt() {
     try {
-      const data = JSON.parse(sessionStorage.getItem(storageKey));
-      if (data && Array.isArray(data.picks) && data.picks.length === topics.length &&
-          data.picks.every((i, n) => Number.isInteger(i) && topicExercises(n + 1)[i]) &&
-          data.picks[18] === data.picks[19] && data.picks[18] === data.picks[20] &&
-          Array.isArray(data.answers) && data.answers.length === topics.length &&
-          data.answers.every(answer => typeof answer === 'string') &&
-          Number.isInteger(data.current) && data.current >= 1 && data.current <= topics.length &&
-          typeof data.finished === 'boolean') attempt = data;
-    } catch { /* Missing or unusable storage starts a fresh session. */ }
-    return attempt;
+      const old = JSON.parse(sessionStorage.getItem(legacyKey));
+      if (!old || !validPicks(old.picks) || !Array.isArray(old.answers) || old.answers.length !== numberOfTasks() ||
+          !old.answers.every(value => typeof value === 'string') || !taskNumbers().includes(old.current)) return null;
+      const attempt = createAttempt({ picks: old.picks, minutes: duration });
+      attempt.current = old.current;
+      attempt.endedAt = old.finished ? attempt.startedAt : null;
+      attempt.answers = old.answers.map((answer, i) => {
+        const words = answer.trim().split(/\s+/u);
+        const length = answerLayout(old.picks, i + 1).flat().length;
+        return Array.from({ length }, (_, cell) => cell === length - 1 ? words.slice(cell).join(' ') : words[cell] ?? '');
+      });
+      return attempt;
+    } catch { return null; }
+  }
+
+  function saveAttempt(group, attempt) {
+    return writeLocal(attemptKey(group), { ...attempt, picks: attempt.picks.map((pick, i) => references()[i][pick]) });
+  }
+
+  function loadAttempt(group) {
+    const saved = readLocal(attemptKey(group));
+    if (saved && Array.isArray(saved.picks)) {
+      const picks = saved.picks.map((ref, i) => references()[i]?.indexOf(ref));
+      if (validPicks(picks) && validAnswers(saved.answers, picks) && taskNumbers().includes(saved.current) &&
+          (!group || picks.every((pick, i) => pick === group.picks[i]))) return { ...saved, picks };
+    }
+    if (group || saved) return null;
+    const previous = legacyAttempt();
+    if (previous) saveAttempt(null, previous);
+    return previous;
   }
 
   function launcher() {
-    const saved = restore();
-    const label = !saved ? 'Сгенерировать вариант' : saved.finished ? 'Открыть результат' : 'Продолжить вариант';
-    return `<a class="variant-launch" href="#${base}">
-      <svg viewBox="0 0 64 60" width="60" height="56" fill="none" aria-hidden="true">
-        <g stroke="#493029" stroke-width="2.1" stroke-linejoin="round">
-          <rect x="11" y="12" width="29" height="37" rx="4" fill="#d78a70" transform="rotate(-13 25 30)"/>
-          <rect x="18" y="8" width="30" height="39" rx="4" fill="#fff3db" transform="rotate(5 33 28)"/>
-          <path d="m25 18 14 1m-15 6 10 .8m-11 5.2 7 .5" stroke-linecap="round"/>
-          <path d="m33 35 12-6 13 6-1 14-12 6-12-7z" fill="#bd6553"/>
-          <path d="m33 35 12 6 13-6-13-6z" fill="#ffe1aa"/>
-          <path d="m33 35 12 6v14l-12-7z" fill="#eea284"/>
-        </g>
-        <g fill="#4a302b"><ellipse cx="45" cy="35" rx="2" ry="1.2"/><circle cx="36.8" cy="40.6" r="1.35"/><circle cx="41" cy="47.7" r="1.35"/><circle cx="49" cy="47.5" r="1.35"/><circle cx="54" cy="40.8" r="1.35"/></g>
-      </svg><span><strong>${label}</strong><small>27 заданий с проверкой ответов</small></span>${icon('arrow')}</a>`;
+    const saved = loadAttempt(null);
+    const label = !saved ? 'Открыть станцию' : saved.endedAt || saved.deadline <= Date.now() ? 'Открыть результат' : 'Продолжить пробник';
+    return `<div class="variant-launchers">
+      <a class="variant-launch" href="#${base}"><span class="variant-launch-icon">${icon('grid')}</span>
+        <span><strong>${label}</strong><small>27 заданий из банка «Сборки»</small></span>${icon('arrow')}</a>
+      <a class="variant-secondary" href="${setupUrl()}">Провести пробник для группы</a>
+    </div>`;
   }
 
-  function exercise(n) {
-    return topicExercises(n)[attempt.picks[n - 1]];
+  function answeredCount(attempt) {
+    return attempt.answers.filter(cells => cells.some(value => value.trim())).length;
   }
 
-  function key(n) {
-    const item = exercise(n);
-    return isGame(n) ? item.answers[n] : item.answer;
+  function mark(picks, n, cells) {
+    const actual = cells.map(normalize);
+    if (actual.every(value => !value)) return { state: 'skip', points: 0 };
+    const expected = answerLayout(picks, n).flat().map(normalize);
+    if (actual.every((value, i) => value === expected[i])) return { state: 'right', points: n < 26 ? 1 : 2 };
+    if (n >= 26 && actual.every(value => !value.includes(' '))) {
+      const half = expected.length / 2;
+      const first = expected.slice(0, half).join(' ');
+      const second = expected.slice(half).join(' ');
+      const givenFirst = actual.slice(0, half).join(' ');
+      const givenSecond = actual.slice(half).join(' ');
+      if (givenFirst === first || givenSecond === second || (givenFirst === second && givenSecond === first)) {
+        return { state: 'partial', points: 1 };
+      }
+    }
+    return { state: 'wrong', points: 0 };
   }
 
-  function normalize(value) {
-    return value.trim().replace(/\s+/gu, ' ').toLowerCase();
+  function grade(picks, answers) {
+    const marks = answers.map((cells, i) => mark(picks, i + 1, cells));
+    const primary = marks.reduce((score, item) => score + item.points, 0);
+    return { marks, primary, test: testScores[primary] };
   }
 
-  function status(n) {
-    const input = normalize(attempt.answers[n - 1]);
-    return !input ? 'skip' : input === normalize(key(n)) ? 'right' : 'wrong';
+  function startPage(group) {
+    return `<section class="variant-wrap variant-intro">
+      <p class="exam-subject">Информатика</p><h1>${group ? 'Групповой пробник КЕГЭ' : 'Станция КЕГЭ'}</h1>
+      <div class="variant-facts"><span><strong>${numberOfTasks()}</strong> заданий</span><span><strong>${group?.minutes ?? duration}</strong> минут</span></div>
+      <p class="variant-note">Вы сможете переходить между заданиями, скачивать файлы и менять ответы до сдачи. Таймер начнётся после запуска и продолжит идти при закрытии страницы.</p>
+      <form class="variant-form" data-start>
+        ${group ? '<label>Имя или код участника <input name="participant" autocomplete="off" maxlength="80" required></label>' : ''}
+        <button class="variant-primary" type="submit">Начать пробник ${icon('arrow')}</button>
+      </form>
+    </section>`;
   }
 
-  function primaryPoints(n, state) {
-    if (n < 26) return Number(state === 'right');
-    if (state === 'right') return 2;
-    if (state === 'skip') return 0;
-
-    // Archived task 27 answers can contain two pairs instead of two single values.
-    const expected = normalize(key(n)).split(' ');
-    const actual = normalize(attempt.answers[n - 1]).split(' ');
-    if (actual.length > expected.length) return 0;
-
-    const partSize = expected.length / 2;
-    const first = expected.slice(0, partSize).join(' ');
-    const second = expected.slice(partSize).join(' ');
-    const actualFirst = actual.slice(0, partSize).join(' ');
-    const actualSecond = actual.slice(partSize).join(' ');
-    const onePartCorrect = actualFirst === first || actualSecond === second;
-    const swappedParts = actualFirst === second && actualSecond === first;
-    return Number(onePartCorrect || swappedParts);
+  function answerFields(group, picks, n, cells) {
+    let index = 0;
+    const layout = answerLayout(picks, n);
+    const field = (label, i) => `<input type="text" data-cell="${i}" value="${safe(cells[i])}"
+      aria-label="${label}" autocomplete="off" spellcheck="false">`;
+    const content = cells.length === 1 ? field('Ответ', 0) : `<div class="variant-answer-grid" aria-label="Таблица ответа">${layout.map((row, r) =>
+      `<div class="variant-answer-row" style="--columns:${row.length}">${row.map((_, c) =>
+        field(`Строка ${r + 1}, столбец ${c + 1}`, index++)).join('')}</div>`).join('')}</div>`;
+    return `<fieldset class="variant-field"><legend>Ваш ответ</legend>${content}
+      <small data-save-status role="status">${volatileStorage.has(attemptKey(group)) ? 'Хранилище браузера недоступно.' : 'Ответы сохраняются автоматически.'}</small></fieldset>`;
   }
 
-  const labels = { right: 'Верно', wrong: 'Ошибка', skip: 'Пропущено' };
-  const answeredCount = () => attempt.answers.filter(value => value.trim()).length;
-  const url = part => '#' + base + '/' + part;
-
-  function question(n) {
-    const item = exercise(n);
-    const title = topics[n - 1];
-    const choices = topics.map((topic, i) => `<a href="${url(i + 1)}"
-      aria-label="Задание ${i + 1}. ${safe(topic)}${attempt.answers[i].trim() ? '. Ответ введён' : ''}"
-      class="${attempt.answers[i].trim() ? 'filled' : ''}" ${n === i + 1 ? 'aria-current="page"' : ''}>${i + 1}</a>`).join('');
-    return `<section class="variant-wrap">
-      <p class="exam-subject">Задание ${n} из ${topics.length}</p><h1>${safe(title)}</h1>
-      <details class="exercise-selector variant-selector"><summary>Перейти к заданию <span data-progress>Заполнено ${answeredCount()} из ${topics.length}</span></summary>
-        <div class="exercise-index">${choices}</div></details>
-      <article class="exercise-card"><h2>Условие задачи</h2><p class="exercise-meta">${safe(item.source)}</p>
-        ${exerciseMaterial(item, n)}
-        <div class="variant-field"><label for="variant-answer">Ваш ответ</label>
-          <textarea id="variant-answer" rows="${Math.max(2, key(n).split('\n').length)}" spellcheck="false" aria-describedby="variant-hint">${safe(attempt.answers[n - 1])}</textarea>
-          <small id="variant-hint">Если значений несколько, разделяйте их пробелами или переносами строк.</small></div>
-      </article>
-      <div class="variant-actions">
-        ${n > 1 ? `<a class="variant-secondary" href="${url(n - 1)}">Назад</a>` : ''}
-        ${n < topics.length ? `<a class="variant-primary" href="${url(n + 1)}">Дальше ${icon('arrow')}</a>` : ''}
-        <button type="button" class="${n === topics.length ? 'variant-primary' : 'variant-finish'}" data-finish>Завершить вариант</button>
-      </div></section>`;
+  function timeText(ms) {
+    const seconds = Math.max(0, Math.ceil(ms / 1000));
+    return [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60]
+      .map(value => String(value).padStart(2, '0')).join(':');
   }
 
-  function result() {
-    const counts = { right: 0, wrong: 0, skip: 0 };
-    let primaryScore = 0;
-    const rows = topics.map((topic, i) => {
-      const n = i + 1;
-      const state = status(n);
-      counts[state]++;
-      const points = primaryPoints(n, state);
-      primaryScore += points;
-      return `<details class="variant-row"><summary><span class="variant-number">${String(n).padStart(2, '0')}</span>
-        <span>${safe(topic)}</span><span class="variant-state ${state}">${points === 1 && n >= 26 ? 'Частично верно' : labels[state]}</span></summary>
-        <div class="variant-review"><div class="variant-pair">
-          <div><small>Ваш ответ</small><p class="answer-value">${safe(attempt.answers[i].trim() || '—')}</p></div>
-          <div><small>Правильный ответ</small><p class="answer-value">${safe(key(n))}</p></div></div>
-          ${exerciseMaterial(exercise(n), n)}</div></details>`;
-    }).join('');
-    const testScore = testScores[primaryScore];
-    const passingStatus = testScore >= passingScore ? 'Порог достигнут' : 'Порог не достигнут';
-    const percent = Math.round(counts.right * 100 / topics.length);
-    return `<section class="variant-wrap"><p class="exam-subject">Тренировочный вариант</p><h1>Результат варианта</h1>
-      <div class="variant-score">
-        <div class="variant-ring" style="--score:${percent}%"><b>${percent}%</b></div>
-        <div>
-          <h2>Тестовые баллы — ${testScore} из 100</h2>
-          <p>Первичные баллы — ${primaryScore} из ${maxPrimaryScore}</p>
-          <p>${passingStatus} (минимум — ${passingScore} из 100)</p>
-          <p>Верно ${counts.right} из ${topics.length}, с ошибкой — ${counts.wrong}, пропущено — ${counts.skip}</p>
+  function question(group, attempt) {
+    const n = attempt.current;
+    const item = exercise(attempt.picks, n);
+    const choices = topics.map((topic, i) => `<a href="${url(group, i + 1)}" data-number="${i + 1}"
+      aria-label="Задание ${i + 1}. ${safe(topic)}"
+      class="${attempt.answers[i].some(value => value.trim()) ? 'filled' : ''}" ${n === i + 1 ? 'aria-current="page"' : ''}>${i + 1}</a>`).join('');
+    return `<section class="variant-station">
+      <div class="variant-toolbar">
+        <div><h1>Пробник КЕГЭ</h1><p data-progress aria-live="polite">Заполнено ${answeredCount(attempt)} из ${numberOfTasks()}</p></div>
+        <div class="variant-clock"><span>Осталось времени</span><time data-time role="timer">${timeText(attempt.deadline - Date.now())}</time></div>
+        <button type="button" class="variant-secondary" data-finish>Сдать работу</button>
+      </div>
+      <div class="variant-workspace">
+        <nav class="variant-navigator" aria-label="Задания пробника"><h2>Задания</h2><div class="exercise-index">${choices}</div></nav>
+        <div class="variant-task">
+          <article class="exercise-card">
+            <p class="exam-subject">Задание № ${n}</p><h2>${safe(topics[n - 1])}</h2>
+            <p class="exercise-meta">${safe(item.source)}</p>${exerciseMaterial(item, n)}
+            ${answerFields(group, attempt.picks, n, attempt.answers[n - 1])}
+          </article>
+          <div class="variant-actions">
+            ${n > 1 ? `<a class="variant-secondary" href="${url(group, n - 1)}">Назад</a>` : ''}
+            ${n < numberOfTasks() ? `<a class="variant-primary" href="${url(group, n + 1)}">Дальше ${icon('arrow')}</a>` : ''}
+          </div>
         </div>
       </div>
-      <div class="variant-review-head"><h2>Проверка ответов</h2><button class="variant-secondary" type="button" data-new>Новый вариант</button></div>
-      <p class="variant-note">Откройте задание, чтобы сверить свой ответ с правильным.</p>
-      ${rows}</section>`;
+    </section>`;
+  }
+
+  function result(group, attempt) {
+    const { marks, primary, test } = grade(attempt.picks, attempt.answers);
+    const counts = { right: 0, partial: 0, wrong: 0, skip: 0 };
+    const rows = marks.map(({ state, points }, i) => {
+      const n = i + 1;
+      counts[state]++;
+      const content = `<span class="variant-number">${n}</span><span>${safe(topics[i])}</span>
+        <span class="variant-state ${state}">${labels[state]} · ${points}/${n < 26 ? 1 : 2}</span>`;
+      return group ? `<li class="variant-row variant-mark">${content}</li>` : `<details class="variant-row"><summary>${content}</summary>
+        <div class="variant-review"><div class="variant-pair">
+          <div><small>Ваш ответ</small><p class="answer-value">${safe(attempt.answers[i].join(' ').trim() || '—')}</p></div>
+          <div><small>Правильный ответ</small><p class="answer-value">${safe(answerLayout(attempt.picks, n).map(row => row.join(' ')).join('\n'))}</p></div>
+        </div>${exerciseMaterial(exercise(attempt.picks, n), n)}</div></details>`;
+    }).join('');
+    return `<section class="variant-wrap">
+      <p class="exam-subject">${group ? safe(attempt.participant) : 'Самостоятельный пробник'}</p><h1>Результат пробника</h1>
+      <div class="variant-score">
+        <div class="variant-ring" style="--score:${test}%"><b>${test}<small>/100</small></b></div>
+        <div><h2>Тестовые баллы — ${test} из 100</h2>
+          <p>Первичные баллы — ${primary} из ${maxPrimaryScore}</p>
+          <p>${test >= passingScore ? 'Порог достигнут' : 'Порог не достигнут'} (минимум — ${passingScore} из 100)</p>
+          <p>Верно — ${counts.right}, частично — ${counts.partial}, с ошибкой — ${counts.wrong}, пропущено — ${counts.skip}</p>
+        </div>
+      </div>
+      <div class="variant-review-head"><h2>Проверка ответов</h2>
+        ${group ? '<button class="variant-primary" type="button" data-report>Скачать результат для преподавателя</button>' :
+          '<button class="variant-secondary" type="button" data-new>Новый пробник</button>'}
+      </div>
+      ${group ? `<p class="variant-note">Передайте скачанный файл преподавателю.</p><ul class="variant-marks">${rows}</ul>` : rows}
+    </section>`;
+  }
+
+  function setup() {
+    const picks = randomPicks();
+    const options = taskNumbers().filter(n => n !== 20 && n !== 21).map(n =>
+      `<label class="variant-choice"><span>№ ${n === 19 ? '19–21' : n}</span><select name="task-${n}" aria-label="Задание № ${n === 19 ? '19–21' : n}">
+        ${topicExercises(n).map((item, i) => `<option value="${i}" ${picks[n - 1] === i ? 'selected' : ''}>
+          ${i + 1}. ${safe(item.source)}${item.archiveTopic ? ' · ' + safe(item.archiveTopic) : ''}</option>`).join('')}
+      </select></label>`
+    ).join('');
+    return `<section class="variant-wrap variant-intro">
+      <p class="exam-subject">Для преподавателя</p><h1>Пробник для группы</h1>
+      <p class="variant-note">Все участники по одной ссылке получат одинаковый вариант из банка «Сборки».</p>
+      <form class="variant-form" data-setup>
+        <label>Длительность, минут <input type="number" name="minutes" min="1" max="999" value="${duration}" required></label>
+        <details class="variant-config"><summary>Выбрать задания варианта</summary><div>${options}</div></details>
+        <button class="variant-primary" type="submit">Создать ссылку ${icon('arrow')}</button>
+      </form></section>`;
+  }
+
+  function collected(group) {
+    return readLocal(reportsKey(group)) ?? [];
+  }
+
+  function groupPanel(group) {
+    const rows = collected(group).map(report => {
+      const { primary, test } = grade(group.picks, report.answers);
+      return `<tr><th scope="row">${safe(report.participant)}</th><td>${primary} / ${maxPrimaryScore}</td><td>${test} / 100</td></tr>`;
+    }).join('');
+    const link = new URL(url(group), location.href).href;
+    return `<section class="variant-wrap variant-intro">
+      <p class="exam-subject">Для преподавателя</p><h1>Пробник для группы</h1>
+      <div class="variant-facts"><span><strong>${numberOfTasks()}</strong> заданий</span><span><strong>${group.minutes}</strong> минут</span></div>
+      <div class="variant-share">
+        <label for="variant-link">Ссылка для учеников</label>
+        <input id="variant-link" value="${safe(link)}" readonly>
+        <button class="variant-primary" type="button" data-copy>Скопировать ссылку</button>
+        <p data-copy-status class="variant-note" role="status"></p>
+        <p class="variant-note">Сохраните адрес этой страницы, чтобы позже открыть результаты группы.</p>
+      </div>
+      <div class="variant-review-head"><h2>Результаты группы</h2>
+        ${rows ? '<button class="variant-secondary" type="button" data-csv>Скачать таблицу CSV</button>' : ''}
+      </div>
+      <p class="variant-note">После сдачи ученики могут скачать файлы результатов. Загрузите эти файлы сюда. Таблица сохраняется в этом браузере.</p>
+      <form class="variant-form" data-import><label>Файлы результатов (.json) <input name="reports" type="file" accept=".json,application/json" multiple required></label>
+        <button class="variant-secondary" type="submit">Импортировать</button></form>
+      <p class="variant-note" data-import-status role="status"></p>
+      ${rows ? `<div class="variant-table"><table><thead><tr><th scope="col">Участник</th><th scope="col">Первичные</th><th scope="col">Тестовые</th></tr></thead><tbody>${rows}</tbody></table></div>` : ''}
+      <div class="variant-actions"><a class="variant-secondary" href="${setupUrl()}">Создать другой пробник</a></div>
+    </section>`;
+  }
+
+  function resultFile(group, attempt) {
+    const { id, participant, answers } = attempt;
+    return { version: 1, code: group.code, id, participant, answers };
+  }
+
+  function validReport(report, group) {
+    return report?.version === 1 && report.code === group.code && typeof report.id === 'string' &&
+      /^[0-9a-f]{12}$/.test(report.id) && typeof report.participant === 'string' &&
+      Boolean(report.participant.trim()) && report.participant.length <= 80 && validAnswers(report.answers, group.picks);
+  }
+
+  function download(name, type, text) {
+    const objectUrl = URL.createObjectURL(new Blob([text], { type }));
+    const anchor = Object.assign(document.createElement('a'), { href: objectUrl, download: name });
+    anchor.click();
+    setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
+  }
+
+  function exportCsv(group) {
+    const cell = value => {
+      const text = String(value);
+      const escaped = /^[\s]*[=+@-]|^[\t\r\n]/u.test(text) ? "'" + text : text;
+      return `"${escaped.replaceAll('"', '""')}"`;
+    };
+    const header = ['Участник', 'Первичные баллы', 'Тестовые баллы', ...taskNumbers().map(n => `№ ${n}`)];
+    const rows = collected(group).map(report => {
+      const { marks, primary, test } = grade(group.picks, report.answers);
+      return [report.participant, primary, test, ...marks.map(mark => mark.points)];
+    });
+    download('kege-group.csv', 'text/csv;charset=utf-8', '\ufeff' + [header, ...rows].map(row => row.map(cell).join(';')).join('\r\n'));
+  }
+
+  function finish(group, attempt, now = Date.now()) {
+    if (!attempt.endedAt) {
+      attempt.endedAt = Math.min(now, attempt.deadline);
+      saveAttempt(group, attempt);
+    }
+  }
+
+  function routeData(route) {
+    const { setupCode, code, groupPart, part } = routePattern.exec(route).groups;
+    const organizer = route === base + '/setup' || Boolean(setupCode);
+    const group = code || setupCode ? readGroup(code ?? setupCode) : null;
+    return { organizer, group, invalid: Boolean((code || setupCode) && !group), part: groupPart ?? part };
   }
 
   function page(route) {
-    if (!restore()) attempt = createAttempt();
-    const part = routePattern.exec(route)[1];
-    if (!attempt.finished && part && part !== 'result') attempt.current = Number(part);
-    const canonical = url(attempt.finished ? 'result' : attempt.current);
+    const { organizer, group, invalid, part } = routeData(route);
+    const title = organizer ? 'Пробник для группы' : 'Станция КЕГЭ';
+    const breadcrumbs = crumb([['ЕГЭ', '#/ege'], [title]]);
+    if (invalid) {
+      return { title, html: breadcrumbs + '<h1>Вариант недоступен</h1><p>Проверьте ссылку или попросите преподавателя прислать новую.</p>' };
+    }
+    if (organizer) return { title, html: breadcrumbs + (group ? groupPanel(group) : setup()) };
+
+    const attempt = loadAttempt(group);
+    if (!attempt) return { title, html: breadcrumbs + startPage(group) };
+    if (attempt.deadline <= Date.now()) finish(group, attempt);
+    if (!attempt.endedAt && part && part !== 'result') {
+      attempt.current = Number(part);
+      saveAttempt(group, attempt);
+    }
+    const canonical = url(group, attempt.endedAt ? 'result' : attempt.current);
     if (canonical !== location.hash) history.replaceState(null, '', canonical);
-    save();
-    const title = attempt.finished ? 'Результат варианта' : 'Тренировочный вариант';
-    return { title, html: crumb([['ЕГЭ', '#/ege'], [title]]) + (attempt.finished ? result() : question(attempt.current)) };
+    return { title, html: breadcrumbs + (attempt.endedAt ? result(group, attempt) : question(group, attempt)) };
   }
 
-  function mount(root) {
-    const field = root.querySelector('#variant-answer');
-    if (field) {
-      field.addEventListener('input', () => {
-        attempt.answers[attempt.current - 1] = field.value;
-        save();
-        root.querySelector('[data-progress]').textContent = `Заполнено ${answeredCount()} из ${topics.length}`;
-        const current = root.querySelector('.exercise-index [aria-current]');
-        const filled = Boolean(field.value.trim());
-        current.classList.toggle('filled', filled);
-        current.setAttribute('aria-label', `Задание ${attempt.current}. ${topics[attempt.current - 1]}${filled ? '. Ответ введён' : ''}`);
+  function bindGroupPanel(root, group, rerender) {
+    const link = root.querySelector('#variant-link');
+    root.querySelector('[data-copy]').addEventListener('click', async () => {
+      const status = root.querySelector('[data-copy-status]');
+      try {
+        await navigator.clipboard.writeText(link.value);
+        status.textContent = 'Ссылка скопирована.';
+      } catch {
+        link.select();
+        status.textContent = 'Ссылка выделена. Скопируйте её вручную.';
+      }
+    });
+    root.querySelector('[data-import]').addEventListener('submit', async event => {
+      event.preventDefault();
+      const files = Array.from(event.currentTarget.elements.reports.files);
+      const incoming = [];
+      for (const file of files) {
+        try {
+          if (file.size > 256_000) continue;
+          const report = JSON.parse(await file.text());
+          if (validReport(report, group)) incoming.push(report);
+        } catch { /* An unreadable file is counted as rejected. */ }
+      }
+      const reports = new Map(collected(group).map(report => [report.id, report]));
+      incoming.forEach(report => reports.set(report.id, report));
+      const saved = writeLocal(reportsKey(group), Array.from(reports.values()));
+      if (location.hash !== setupUrl(group.code)) return;
+      rerender();
+      root.querySelector('[data-import-status]').textContent =
+        `Принято файлов: ${incoming.length} из ${files.length}. Участников в таблице: ${reports.size}.` +
+        (saved ? '' : ' Хранилище браузера недоступно. Скачайте таблицу перед закрытием страницы.');
+    });
+    root.querySelector('[data-csv]')?.addEventListener('click', () => exportCsv(group));
+  }
+
+  function bindStation(root, group, rerender) {
+    const clock = root.querySelector('[data-time]');
+    const step = Number(root.querySelector('.variant-navigator [aria-current]').dataset.number);
+    const inputs = Array.from(root.querySelectorAll('[data-cell]'));
+    const progress = root.querySelector('[data-progress]');
+    const saveStatus = root.querySelector('[data-save-status]');
+    const gotoResult = () => { location.hash = url(group, 'result'); };
+    const latest = () => {
+      const attempt = loadAttempt(group);
+      if (!attempt) { rerender(); return null; }
+      if (!attempt.endedAt && attempt.deadline <= Date.now()) finish(group, attempt);
+      if (attempt.endedAt) { gotoResult(); return null; }
+      return attempt;
+    };
+
+    function syncProgress(attempt) {
+      progress.textContent = `Заполнено ${answeredCount(attempt)} из ${numberOfTasks()}`;
+      root.querySelectorAll('[data-number]').forEach((link, i) => {
+        const filled = attempt.answers[i].some(value => value.trim());
+        link.classList.toggle('filled', filled);
+        link.setAttribute('aria-label', `Задание ${i + 1}. ${topics[i]}${filled ? '. Есть ответ' : ''}`);
       });
-      root.querySelector('[data-finish]').addEventListener('click', () => {
-        const skipped = topics.length - answeredCount();
-        if (skipped && !window.confirm(`Осталось без ответа: ${skipped} из ${topics.length}. Завершить вариант?`)) return;
-        attempt.finished = true;
-        save();
-        location.hash = url('result');
+    }
+
+    function saveFields(changes) {
+      const attempt = latest();
+      if (!attempt) return;
+      attempt.current = step;
+      for (const [index, value] of changes) attempt.answers[step - 1][index] = value;
+      const saved = saveAttempt(group, attempt);
+      saveStatus.textContent = saved ? 'Ответ сохранён.' : 'Хранилище браузера недоступно. Ответ сохранён до закрытия страницы.';
+      syncProgress(attempt);
+    }
+
+    inputs.forEach((input, i) => {
+      input.addEventListener('input', () => saveFields([[i, input.value]]));
+      input.addEventListener('paste', event => {
+        const text = event.clipboardData.getData('text/plain').trim();
+        const words = text.split(/\s+/u);
+        if (inputs.length === 1 || words.length < 2 || words.length > inputs.length - i) return;
+        event.preventDefault();
+        const changes = words.map((word, offset) => {
+          inputs[i + offset].value = word;
+          return [i + offset, word];
+        });
+        saveFields(changes);
+      });
+    });
+
+    root.querySelector('[data-finish]').addEventListener('click', () => {
+      const attempt = latest();
+      if (!attempt) return;
+      const skipped = numberOfTasks() - answeredCount(attempt);
+      const message = skipped ? `Без ответа: ${skipped} из ${numberOfTasks()}. Сдать работу?` : 'Сдать работу?';
+      if (window.confirm(message)) {
+        const current = loadAttempt(group);
+        if (current) finish(group, current);
+        gotoResult();
+      }
+    });
+    const tick = () => {
+      const attempt = latest();
+      if (!attempt) { unmount(); return; }
+      const remaining = attempt.deadline - Date.now();
+      clock.textContent = timeText(remaining);
+      clock.dateTime = `PT${Math.max(0, Math.ceil(remaining / 1000))}S`;
+      clock.classList.toggle('variant-clock-low', remaining <= 5 * minute);
+    };
+    const attempt = latest();
+    if (attempt) {
+      syncProgress(attempt);
+      activeTimer = setInterval(tick, 1000);
+      tick();
+    }
+  }
+
+  function mount(root, rerender) {
+    const { organizer, group, invalid } = routeData(location.hash.slice(1));
+    if (invalid) return;
+    if (organizer) {
+      if (group) {
+        bindGroupPanel(root, group, rerender);
+      } else {
+        root.querySelector('[data-setup]').addEventListener('submit', event => {
+          event.preventDefault();
+          const fields = new FormData(event.currentTarget);
+          const picks = taskNumbers().map(n => Number(fields.get('task-' + (isGame(n) ? 19 : n))));
+          location.hash = setupUrl(groupCode(Number(fields.get('minutes')), picks));
+        });
+      }
+      return;
+    }
+
+    const start = root.querySelector('[data-start]');
+    if (start) {
+      start.addEventListener('submit', event => {
+        event.preventDefault();
+        const participant = group ? start.elements.participant.value.trim() : '';
+        if (group && !participant) { start.elements.participant.focus(); return; }
+        if (!loadAttempt(group)) saveAttempt(group, createAttempt(group, participant));
+        if (location.hash === url(group, 1)) rerender();
+        else location.hash = url(group, 1);
+      });
+    } else if (root.querySelector('[data-time]')) {
+      bindStation(root, group, rerender);
+    } else if (group) {
+      root.querySelector('[data-report]').addEventListener('click', () => {
+        const attempt = loadAttempt(group);
+        if (attempt?.endedAt) download(`kege-${attempt.id}.json`, 'application/json', JSON.stringify(resultFile(group, attempt)));
       });
     } else {
       root.querySelector('[data-new]').addEventListener('click', () => {
-        attempt = createAttempt();
-        save();
-        location.hash = url(1);
+        volatileStorage.delete(attemptKey(null));
+        try {
+          localStorage.removeItem(attemptKey(null));
+          sessionStorage.removeItem(legacyKey);
+        } catch { /* Storage is optional for the current page. */ }
+        location.hash = url(null);
       });
     }
   }
 
-  return { matches: route => routePattern.test(route), launcher, page, mount };
+  function unmount() {
+    clearInterval(activeTimer);
+    activeTimer = undefined;
+  }
+
+  return { matches: route => routePattern.test(route), launcher, page, mount, unmount };
 })();
