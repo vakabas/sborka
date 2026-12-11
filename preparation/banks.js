@@ -93,6 +93,7 @@ const preparation = (() => {
       return `<details class="exercise-answer"${hide ? ' hidden' : ''}>
         <summary>Показать ответ</summary><p class="answer-value">${safe(answer.accepted[0])}</p></details>`;
     }
+    if (answer.type !== 'manual') return '';
     return `<details class="exercise-answer"${hide ? ' hidden' : ''}>
       <summary>Критерии самопроверки</summary><div class="exercise-content">${answer.criteria}</div></details>`;
   }
@@ -118,9 +119,11 @@ const preparation = (() => {
     const url = taskId => `#${bank.path}/tasks/${taskId}`;
     const step = (taskId, direction, label) => taskId ?
       `<a class="exercise-step ${direction}" href="${url(taskId)}" aria-label="${label}">${icon('arrow')}</a>` : '';
-    const choices = section.taskIds.map((taskId, position) =>
-      `<a href="${url(taskId)}" aria-label="Задача ${position + 1}"${position === index ? ' aria-current="page"' : ''}>${position + 1}</a>`
-    ).join('');
+    const choices = section.taskIds.map((taskId, position) => {
+      const { source } = data.tasks[taskId];
+      const label = safe(source ? `Задача ${position + 1} — ${source}` : `Задача ${position + 1}`);
+      return `<a href="${url(taskId)}" aria-label="${label}"${source ? ` title="${safe(source)}"` : ''}${position === index ? ' aria-current="page"' : ''}>${position + 1}</a>`;
+    }).join('');
     const controls = `<div class="exercise-controls">
       <details class="exercise-selector"><summary>Задача ${index + 1} из ${section.taskIds.length}</summary>
       <div class="exercise-index" aria-label="Выбор задачи">${choices}</div></details>
