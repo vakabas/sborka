@@ -1,5 +1,2192 @@
 {
-  "sections": [],
-  "tasks": {},
+  "sections": [
+    {
+      "id": "1",
+      "title": "Кодирование текста и объём данных",
+      "taskIds": [
+        "1-task-1",
+        "1-task-2",
+        "1-task-3",
+        "1-task-4",
+        "1-task-5",
+        "1-task-6",
+        "1-task-7",
+        "1-task-8",
+        "1-task-9",
+        "1-task-10"
+      ],
+      "number": "1"
+    },
+    {
+      "id": "2",
+      "title": "Шифрование и декодирование",
+      "taskIds": [
+        "2-task-1",
+        "2-task-2",
+        "2-task-3",
+        "2-task-4",
+        "2-task-5",
+        "2-task-6",
+        "2-task-7",
+        "2-task-8",
+        "2-task-9",
+        "2-task-10"
+      ],
+      "number": "2"
+    },
+    {
+      "id": "3",
+      "title": "Логические выражения",
+      "taskIds": [
+        "3-task-1",
+        "3-task-2",
+        "3-task-3",
+        "3-task-4",
+        "3-task-5",
+        "3-task-6",
+        "3-task-7",
+        "3-task-8",
+        "3-task-9",
+        "3-task-10"
+      ],
+      "number": "3"
+    },
+    {
+      "id": "4",
+      "title": "Кратчайший путь",
+      "taskIds": [
+        "4-task-1",
+        "4-task-2",
+        "4-task-3",
+        "4-task-4",
+        "4-task-5",
+        "4-task-6",
+        "4-task-7",
+        "4-task-8",
+        "4-task-9",
+        "4-task-10"
+      ],
+      "number": "4"
+    },
+    {
+      "id": "5",
+      "title": "Команды исполнителя",
+      "taskIds": [
+        "5-task-1",
+        "5-task-2",
+        "5-task-3",
+        "5-task-4",
+        "5-task-5",
+        "5-task-6",
+        "5-task-7",
+        "5-task-8",
+        "5-task-9",
+        "5-task-10"
+      ],
+      "number": "5"
+    },
+    {
+      "id": "6",
+      "title": "Анализ программы",
+      "taskIds": [
+        "6-task-1",
+        "6-task-2",
+        "6-task-3",
+        "6-task-4",
+        "6-task-5",
+        "6-task-6",
+        "6-task-7",
+        "6-task-8",
+        "6-task-9",
+        "6-task-10"
+      ],
+      "number": "6"
+    },
+    {
+      "id": "7",
+      "title": "Адрес файла в интернете",
+      "taskIds": [
+        "7-task-1",
+        "7-task-2",
+        "7-task-3",
+        "7-task-4",
+        "7-task-5",
+        "7-task-6",
+        "7-task-7",
+        "7-task-8",
+        "7-task-9",
+        "7-task-10"
+      ],
+      "number": "7"
+    },
+    {
+      "id": "8",
+      "title": "Поисковые запросы",
+      "taskIds": [
+        "8-task-1",
+        "8-task-2",
+        "8-task-3",
+        "8-task-4",
+        "8-task-5",
+        "8-task-6",
+        "8-task-7",
+        "8-task-8",
+        "8-task-9",
+        "8-task-10"
+      ],
+      "number": "8"
+    },
+    {
+      "id": "9",
+      "title": "Подсчёт путей",
+      "taskIds": [
+        "9-task-1",
+        "9-task-2",
+        "9-task-3",
+        "9-task-4",
+        "9-task-5",
+        "9-task-6",
+        "9-task-7",
+        "9-task-8",
+        "9-task-9",
+        "9-task-10"
+      ],
+      "number": "9"
+    },
+    {
+      "id": "10",
+      "title": "Системы счисления",
+      "taskIds": [
+        "10-task-1",
+        "10-task-2",
+        "10-task-3",
+        "10-task-4",
+        "10-task-5",
+        "10-task-6",
+        "10-task-7",
+        "10-task-8",
+        "10-task-9",
+        "10-task-10"
+      ],
+      "number": "10"
+    },
+    {
+      "id": "11",
+      "title": "Поиск по содержимому файлов",
+      "taskIds": [
+        "11-task-1",
+        "11-task-2",
+        "11-task-3",
+        "11-task-4",
+        "11-task-5",
+        "11-task-6",
+        "11-task-7",
+        "11-task-8",
+        "11-task-9",
+        "11-task-10"
+      ],
+      "number": "11"
+    },
+    {
+      "id": "12",
+      "title": "Поиск файлов по свойствам",
+      "taskIds": [
+        "12-task-1",
+        "12-task-2",
+        "12-task-3",
+        "12-task-4",
+        "12-task-5",
+        "12-task-6",
+        "12-task-7",
+        "12-task-8",
+        "12-task-9",
+        "12-task-10"
+      ],
+      "number": "12"
+    },
+    {
+      "id": "13-1",
+      "title": "Презентация",
+      "taskIds": [
+        "13-1-task-1",
+        "13-1-task-2",
+        "13-1-task-3",
+        "13-1-task-4",
+        "13-1-task-5",
+        "13-1-task-6",
+        "13-1-task-7",
+        "13-1-task-8",
+        "13-1-task-9",
+        "13-1-task-10"
+      ],
+      "number": "13.1"
+    },
+    {
+      "id": "13-2",
+      "title": "Текстовый документ",
+      "taskIds": [
+        "13-2-task-1",
+        "13-2-task-2",
+        "13-2-task-3",
+        "13-2-task-4",
+        "13-2-task-5",
+        "13-2-task-6",
+        "13-2-task-7",
+        "13-2-task-8",
+        "13-2-task-9",
+        "13-2-task-10"
+      ],
+      "number": "13.2"
+    },
+    {
+      "id": "14",
+      "title": "Электронные таблицы",
+      "taskIds": [
+        "14-task-1",
+        "14-task-2",
+        "14-task-3",
+        "14-task-4",
+        "14-task-5",
+        "14-task-6",
+        "14-task-7",
+        "14-task-8",
+        "14-task-9",
+        "14-task-10"
+      ],
+      "number": "14"
+    },
+    {
+      "id": "15",
+      "title": "Исполнитель Робот",
+      "taskIds": [
+        "15-task-1",
+        "15-task-2",
+        "15-task-3",
+        "15-task-4",
+        "15-task-5",
+        "15-task-6",
+        "15-task-7",
+        "15-task-8",
+        "15-task-9",
+        "15-task-10"
+      ],
+      "number": "15"
+    },
+    {
+      "id": "16",
+      "title": "Программирование",
+      "taskIds": [
+        "16-task-1",
+        "16-task-2",
+        "16-task-3",
+        "16-task-4",
+        "16-task-5",
+        "16-task-6",
+        "16-task-7",
+        "16-task-8",
+        "16-task-9",
+        "16-task-10"
+      ],
+      "number": "16"
+    }
+  ],
+  "tasks": {
+    "1-task-1": {
+      "title": "Задание № 1 — задача 1",
+      "body": "<p>В кодировке ЮниКот каждый символ кодируется 16 битами. При подготовке поста Артём написал текст без лишних пробелов:</p><p>«Мне нравятся жанры игр: инди, рогалик, квест, стратегия, песочница».</p><p>Через время он решил удалить одно из названий жанров, а также лишние запятую и пробел — два пробела не должны идти подряд. При этом размер нового предложения в данной кодировке оказался на 14 байт меньше, чем размер исходного предложения. Напишите в ответе удалённое название жанра.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "квест"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "1-task-2": {
+      "title": "Задание № 1 — задача 2",
+      "body": "<p>В кодировке ALT-52 русские буквы кодируются 8 битами, а все остальные символы — 16 битами. Лена выучила новый язык программирования и добавила его название в своё резюме, вставив также необходимые запятую и пробел. В итоге у неё получился список:</p><p>«Я знаю такие языки программирования, как Python, Java, Бейсик, Scala, Scratch, Алгол».</p><p>При этом размер нового предложения в данной кодировке оказался на 10 байт больше, чем размер исходного предложения. Напишите в ответе добавленный Леной язык программирования.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "Бейсик"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "1-task-3": {
+      "title": "Задание № 1 — задача 3",
+      "body": "<p>В кодировке ЮниКот каждый символ кодируется 16 битами. Флорист Евгений записал список цветов, которые растут у него в саду (в тексте нет лишних пробелов):</p><p>«Мак, роза, лилия, тюльпан, мать-и-мачеха, подсолнечник, хамелациум растут в моём саду».</p><p>Затем он подарил один цветок и убрал его название из списка, а также лишние запятую и пробел — два пробела не должны идти подряд. При этом размер нового предложения в данной кодировке оказался на 30 байт меньше, чем размер исходного предложения. Напишите в ответе удалённое название цветка.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "Мать-и-мачеха"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "1-task-4": {
+      "title": "Задание № 1 — задача 4",
+      "body": "<p>В одной из кодировок ЮниКот каждый символ кодируется 16 битами. Мария написала текст без лишних пробелов:</p><p>«ОБЖ, химия, физика, биология, география, литература, математика, информатика — школьные предметы».</p><p>Затем ученица вычеркнула из списка название одного предмета. Заодно она вычеркнула ставшие лишними запятую и пробел — два пробела не должны идти подряд.</p><p>При этом размер нового предложения в данной кодировке оказался на 24 байта меньше, чем размер исходного предложения. Напишите в ответе слово, вычеркнутое Марией. Известно, что из слов с одинаковым количеством букв Мария вычеркнула последнее слово из текста.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "математика"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "1-task-5": {
+      "title": "Задание № 1 — задача 5",
+      "body": "<p>В одной из кодировок UmiCode каждый символ кодируется 1 байтом. В ходе выполнения домашнего задания по окружающему миру Кира написала следующий текст (без лишних пробелов):</p><p>«Животный мир тайги богат и разнообразен. В город часто залетают сычи, дятлы, клесты, болотные кулики. В крупных лесах можно встретить сов, глухарей, куропаток».</p><p>Затем Кира вычеркнула из списка названия двух птиц. Заодно она вычеркнула ставшие лишними запятые и пробелы — два пробела не должны идти подряд.</p><p>При этом размер нового предложения в данной кодировке оказался на 144 бита меньше, чем размер исходного предложения. Напишите в ответе самое короткое вычеркнутое название птицы.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "дятлы"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "1-task-6": {
+      "title": "Задание № 1 — задача 6",
+      "body": "<p>Вова записал текст в документе, где используется шестнадцатибитная кодировка (1 символ = 16 бит). В тексте нет лишних пробелов. У него получилось:</p><p>«Устройства ввода информации: клавиатура, мышь, сканер, тачпад, планшет, шар, джойстик».</p><p>Затем он добавил в текст название ещё одного устройства – микрофон, а также знаки, а именно пробел и запятую. Вычислите на сколько байт увеличился получившийся текст в данной кодировке. Напишите в ответе количество байт (единицы измерения писать не нужно).</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "20"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "1-task-7": {
+      "title": "Задание № 1 — задача 7",
+      "body": "<p>В кодировке ЮниКот каждый символ кодируется 16 битами. Юля написала следующий текст (без лишних пробелов):</p><p>«Тетрадки в клеточку, в линеечку, в кружок и в пирожок Десять общих, полуобщих, три блокнота, мой дружок».</p><p>Затем Юля вычеркнула из текста одно слово с пробелом. При этом размер нового предложения в данной кодировке оказался на 16 байт меньше, чем размер исходного предложения. Напишите в ответе удалённое слово.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "пирожок"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "1-task-8": {
+      "title": "Задание № 1 — задача 8",
+      "body": "<p>В кодировке ЮниКот каждый символ кодируется 16 битами. Сергей написал текст (в нём нет лишних пробелов):</p><p>«Белая берёза<br>Под моим окном<br>Принакрылась снегом,<br>Точно серебром».</p><p>Одно из слов Сергей случайно написал два раза подряд, поставив между одинаковыми словами один пробел. При этом размер написанного предложения в данной кодировке оказался на 10 байт больше, чем размер нужного предложения. Напишите в ответе лишнее слово.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "моим"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "1-task-9": {
+      "title": "Задание № 1 — задача 9",
+      "body": "<p>В кодировке ЮниКот каждый символ кодируется 16 битами. Миша написал текст с именами героев мультфильмов. Затем он добавил в текст имя ещё одного персонажа, вставив необходимые запятую и пробел, после чего текст стал таким:</p><p>«Мои любимые персонажи: Гарри Поттер, Д. Луффи, Уэнздей, Винни-Пух, Эркюль Пуаро».</p><p>При этом размер нового предложения в данной кодировке оказался на 20 байт больше, чем размер исходного предложения. Напишите в ответе добавленное Мишей имя персонажа.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "Д. Луффи"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "1-task-10": {
+      "title": "Задание № 1* — задача 10",
+      "body": "<p>Доклад, набранный на компьютере, содержит 8 страниц, на каждой странице по 32 строки, в каждой строке по 40 символов. Определите информационный объём доклада в Кбайтах, если каждый символ кодируется 16 битами.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "20"
+        ],
+        "ignoreCase": true
+      },
+      "starred": true
+    },
+    "2-task-1": {
+      "title": "Задание № 2 — задача 1",
+      "body": "<p>Вахтёрша Людмила придумала специальный шифр для домофона. Фрагмент кодовой таблицы представлен ниже:</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">А</th><th scope=\"col\">И</th><th scope=\"col\">К</th><th scope=\"col\">С</th><th scope=\"col\">Т</th><th scope=\"col\">У</th></tr></thead><tbody><tr><td>#*</td><td>###</td><td>*#*</td><td>*##</td><td>**</td><td>##**</td></tr></tbody></table></div><p>Девушка передала жильцам следующий зашифрованный пароль:</p><p>*####*****#*###</p><p>Расшифруйте данный код. В ответ запишите слово, закодированное Людмилой.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "сутки"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "2-task-2": {
+      "title": "Задание № 2 — задача 2",
+      "body": "<p>Сообщение было зашифровано кодом. Использовались только буквы, приведённые в таблице.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">З</th><th scope=\"col\">Т</th><th scope=\"col\">У</th><th scope=\"col\">Г</th><th scope=\"col\">Б</th><th scope=\"col\">А</th></tr></thead><tbody><tr><td>--•--</td><td>-•--•</td><td>-••-•</td><td>-•••</td><td>---•-</td><td>-•-••</td></tr></tbody></table></div><p>Расшифруйте сообщение. Определите, какие буквы в сообщении повторяются более одного раза, и запишите их в ответе:</p><p>---•--•-••-•--•-•-••-•--•</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "ат",
+          "та"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "2-task-3": {
+      "title": "Задание № 2 — задача 3",
+      "body": "<p>Ваня шифрует русские слова, записывая вместо каждой буквы её номер в алфавите (без пробелов). Номера букв даны в таблице.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">A</th><th scope=\"col\">Б</th><th scope=\"col\">В</th><th scope=\"col\">Г</th><th scope=\"col\">Д</th><th scope=\"col\">Е</th><th scope=\"col\">Ё</th><th scope=\"col\">Ж</th><th scope=\"col\">З</th><th scope=\"col\">И</th><th scope=\"col\">Й</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr></tbody></table></div><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">К</th><th scope=\"col\">Л</th><th scope=\"col\">М</th><th scope=\"col\">Н</th><th scope=\"col\">О</th><th scope=\"col\">П</th><th scope=\"col\">Р</th><th scope=\"col\">С</th><th scope=\"col\">Т</th><th scope=\"col\">У</th><th scope=\"col\">Ф</th></tr></thead><tbody><tr><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td></tr></tbody></table></div><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Х</th><th scope=\"col\">Ц</th><th scope=\"col\">Ч</th><th scope=\"col\">Ш</th><th scope=\"col\">Щ</th><th scope=\"col\">Ъ</th><th scope=\"col\">Ы</th><th scope=\"col\">Ь</th><th scope=\"col\">Э</th><th scope=\"col\">Ю</th><th scope=\"col\">Я</th></tr></thead><tbody><tr><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td><td>32</td><td>33</td></tr></tbody></table></div><p>Некоторые шифровки можно расшифровать несколькими способами. Например, 2212 может означать «БУБ», может — «ФК» и так далее. Ниже даны четыре шифровки:</p><p>121051</p><p>511710</p><p>203341</p><p>812030</p><p>Только одна из них расшифровывается единственным способом. Найдите её и расшифруйте. Получившееся слово запишите в качестве ответа.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "жать"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "2-task-4": {
+      "title": "Задание № 2 — задача 4",
+      "body": "<p>Ваня шифрует русские слова, записывая вместо каждой буквы её номер в алфавите (без пробелов). Номера букв даны в таблице.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">A</th><th scope=\"col\">Б</th><th scope=\"col\">В</th><th scope=\"col\">Г</th><th scope=\"col\">Д</th><th scope=\"col\">Е</th><th scope=\"col\">Ё</th><th scope=\"col\">Ж</th><th scope=\"col\">З</th><th scope=\"col\">И</th><th scope=\"col\">Й</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr></tbody></table></div><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">К</th><th scope=\"col\">Л</th><th scope=\"col\">М</th><th scope=\"col\">Н</th><th scope=\"col\">О</th><th scope=\"col\">П</th><th scope=\"col\">Р</th><th scope=\"col\">С</th><th scope=\"col\">Т</th><th scope=\"col\">У</th><th scope=\"col\">Ф</th></tr></thead><tbody><tr><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td></tr></tbody></table></div><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Х</th><th scope=\"col\">Ц</th><th scope=\"col\">Ч</th><th scope=\"col\">Ш</th><th scope=\"col\">Щ</th><th scope=\"col\">Ъ</th><th scope=\"col\">Ы</th><th scope=\"col\">Ь</th><th scope=\"col\">Э</th><th scope=\"col\">Ю</th><th scope=\"col\">Я</th></tr></thead><tbody><tr><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td><td>32</td><td>33</td></tr></tbody></table></div><p>Некоторые шифровки можно расшифровать несколькими способами. Например, 2212 может означать «БУБ», может — «ФК» и так далее. Ниже даны четыре шифровки:</p><p>3113</p><p>9212</p><p>6810</p><p>2641</p><p>Только одна из них расшифровывается единственным способом. Найдите её и расшифруйте. Получившееся слово запишите в качестве ответа.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "ежи"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "2-task-5": {
+      "title": "Задание № 2 — задача 5",
+      "body": "<p>Маша передает сообщение в космос, используя марсианский язык. Фрагмент кодовой таблицы представлен ниже:</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">К</th><th scope=\"col\">У</th><th scope=\"col\">Л</th><th scope=\"col\">И</th><th scope=\"col\">Г</th><th scope=\"col\">С</th></tr></thead><tbody><tr><td>๑⟰</td><td>~⟰</td><td>⟰๑</td><td>๑~⟰</td><td>⟰</td><td>~</td></tr></tbody></table></div><p>Расшифруйте сообщение, если известно, что буквы в нём не повторяются. В ответе запишите расшифрованное сообщение.</p><p>⟰~⟰~⟰๑๑~⟰</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "гусли"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "2-task-6": {
+      "title": "Задание № 2 — задача 6",
+      "body": "<p>Андрей решил зашифровать послание для своего друга Ивана, используя неравномерный двоичный код. Ниже представлены три зашифрованных сообщения:</p><p>1000001110</p><p>1000010</p><p>1000110</p><p>Некоторые сообщения могут быть расшифрованы несколькими способами. Найдите среди трех сообщений то, которое может быть расшифровано однозначно. В ответе запишите расшифрованное сообщение.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Д</th><th scope=\"col\">К</th><th scope=\"col\">Р</th><th scope=\"col\">В</th><th scope=\"col\">С</th><th scope=\"col\">М</th><th scope=\"col\">О</th></tr></thead><tbody><tr><td>1000</td><td>01</td><td>001</td><td>110</td><td>11</td><td>0</td><td>101</td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "дкм"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "2-task-7": {
+      "title": "Задание № 2 — задача 7",
+      "body": "<p>От разведчика было получено три сообщения. Из-за помех в связи только одно сообщение осталось неизменным и декодируется однозначно:</p><p>1010110</p><p>100000101</p><p>11110001</p><p>Используя кодовую таблицу, запишите расшифрованное сообщение, которое имеет однозначное декодирование. В ответе запишите последовательность заглавных букв — расшифрованное сообщение.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Е</th><th scope=\"col\">С</th><th scope=\"col\">И</th><th scope=\"col\">Н</th><th scope=\"col\">К</th><th scope=\"col\">П</th></tr></thead><tbody><tr><td>100</td><td>101</td><td>111</td><td>000</td><td>01</td><td>10</td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "иек"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "2-task-8": {
+      "title": "Задание № 2 — задача 8",
+      "body": "<p>Находясь в обсерватории, учёные заметили, что звёзды сошлись в некую последовательность:</p><p>★☆☆★☆☆☆★☆★☆☆☆★★★☆☆</p><p>Научные сотрудники предположили, что в этом может быть какой-то смысл, и предположили, что последовательности звёзд могут обозначать следующие буквы:</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Д</th><th scope=\"col\">З</th><th scope=\"col\">М</th><th scope=\"col\">Е</th><th scope=\"col\">В</th></tr></thead><tbody><tr><td>☆★</td><td>★☆☆</td><td>☆☆</td><td>☆★☆</td><td>☆☆★★</td></tr></tbody></table></div><p>Расшифруйте звёздную последовательность. Запишите в ответе одно число — количество символов в получившемся сообщении.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "6"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "2-task-9": {
+      "title": "Задание № 2 — задача 9",
+      "body": "<p>Плывя на корабле по морю, вы увидели разноцветные буйки, которые ограничили некоторое место на воде:</p><p>○◉○○◉○○○◉○◉○○○◉◉◉○○</p><p>Капитан вам сказал, что в их последовательности зашифровано некоторое слово. Капитан дал вам расшифровку некоторых букв:</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">К</th><th scope=\"col\">Н</th><th scope=\"col\">Е</th><th scope=\"col\">О</th><th scope=\"col\">А</th></tr></thead><tbody><tr><td>○◉</td><td>◉○○</td><td>○○</td><td>○◉○</td><td>○○◉◉</td></tr></tbody></table></div><p>Расшифруйте последовательность из буйков. Запишите в ответе расшифрованную последовательность.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "кенкоан"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "2-task-10": {
+      "title": "Задание № 2 — задача 10",
+      "body": "<p>Джеймс шифрует слова, записывая вместо каждой буквы её номер в алфавите (без пробелов). Номера букв даны в таблице.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">A</th><th scope=\"col\">B</th><th scope=\"col\">C</th><th scope=\"col\">D</th><th scope=\"col\">E</th><th scope=\"col\">F</th><th scope=\"col\">G</th><th scope=\"col\">H</th><th scope=\"col\">I</th><th scope=\"col\">J</th><th scope=\"col\">K</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr></tbody></table></div><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">L</th><th scope=\"col\">M</th><th scope=\"col\">N</th><th scope=\"col\">O</th><th scope=\"col\">P</th><th scope=\"col\">Q</th><th scope=\"col\">R</th><th scope=\"col\">S</th><th scope=\"col\">T</th><th scope=\"col\">U</th><th scope=\"col\">V</th></tr></thead><tbody><tr><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td></tr></tbody></table></div><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">W</th><th scope=\"col\">X</th><th scope=\"col\">Y</th><th scope=\"col\">Z</th></tr></thead><tbody><tr><td>23</td><td>24</td><td>25</td><td>26</td></tr></tbody></table></div><p>Некоторые шифровки можно расшифровать несколькими способами. Например, 1223 может означать «LW», может — «AVC» и так далее. Ниже даны четыре шифровки:</p><p>511260</p><p>220210</p><p>62031</p><p>101201</p><p>Только одна из них расшифровывается единственным способом. Найдите код, который расшифровывается единственным способом и не имеет повторяющихся букв. Расшифруйте подходящий код и запишите получившуюся комбинацию букв в качестве ответа (без разделителей).</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "FTCA"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "3-task-1": {
+      "title": "Задание № 3 — задача 1",
+      "body": "<p>Найдите такое наименьшее целое число X, для которого ложно высказывание:</p><p>(X ≤ 34) ИЛИ НЕ (X кратно 5)</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "35"
+        ]
+      }
+    },
+    "3-task-2": {
+      "title": "Задание № 3 — задача 2",
+      "body": "<p>Найдите такое наибольшее целое число X, для которого ложно высказывание:</p><p>НЕ ((X &lt; 77) И (X простое число)) ИЛИ НЕ (X ≤ 22)</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "19"
+        ]
+      }
+    },
+    "3-task-3": {
+      "title": "Задание № 3 — задача 3",
+      "body": "<p>Напишите наименьшее натуральное число x, для которого ложно высказывание:</p><p>НЕ (x &gt; 2) ИЛИ ((x &lt; 3) И (x &gt; 1))</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "3"
+        ]
+      }
+    },
+    "3-task-4": {
+      "title": "Задание № 3 — задача 4",
+      "body": "<p>Определите количество неотрицательных значений F, для которых ложно высказывание:</p><p>(F &gt; 50) ИЛИ (F не кратно 5) ИЛИ НЕ (F чётное)</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "6"
+        ]
+      }
+    },
+    "3-task-5": {
+      "title": "Задание № 3 — задача 5",
+      "body": "<p>Определите количество натуральных двузначных чисел X, для которых ложно логическое выражение:</p><p>НЕ (X чётное) И НЕ (X кратно 7)</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "51"
+        ]
+      }
+    },
+    "3-task-6": {
+      "title": "Задание № 3 — задача 6",
+      "body": "<p>Определите наибольшее целое число M, при котором логическое выражение истинно.</p><p>НЕ (M &gt; 777) И НЕ (M содержит одинаковые цифры) И (первая цифра числа M чётная)</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "698"
+        ]
+      }
+    },
+    "3-task-7": {
+      "title": "Задание № 3 — задача 7",
+      "body": "<p>Найдите количество натуральных чисел, больших 13, для которых истинно высказывание:</p><p>НЕ (Число &gt; 33) И НЕ (Число нечётное)</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "10"
+        ]
+      }
+    },
+    "3-task-8": {
+      "title": "Задание № 3 — задача 8",
+      "body": "<p>Найдите такое наибольшее целое число x, для которого истинно высказывание:</p><p>НЕ (x ≥ 64) И (сумма цифр числа x меньше 9)</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "62"
+        ]
+      }
+    },
+    "3-task-9": {
+      "title": "Задание № 3 — задача 9",
+      "body": "<p>Определите наименьшее натуральное число x, при котором истинно высказывание:</p><p>НЕ ((x &lt; 15) И (x ≥ 9)) И (НЕ (x &lt; 8) ИЛИ (x &gt; 5))</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "6"
+        ]
+      }
+    },
+    "3-task-10": {
+      "title": "Задание № 3 — задача 10",
+      "body": "<p>Определите количество двухзначных натуральных чисел x, для которых ложно высказывание:</p><p>НЕ ((x кратно 3) И НЕ (x кратно 7)) И (x ≥ 63)</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "64"
+        ]
+      }
+    },
+    "4-task-1": {
+      "title": "Задание № 4 — задача 1",
+      "body": "<p>Между городами A, B, C, D, E были построены дороги. Информация о длине дорог между городами изображена ниже в ячейках таблицы. Если в ячейке нет числа, то дорога между городскими пунктами отсутствует. Каждый пункт можно посетить только один раз.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">A</th><th scope=\"col\">B</th><th scope=\"col\">C</th><th scope=\"col\">D</th><th scope=\"col\">E</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td></td><td>10</td><td>15</td><td></td><td></td></tr><tr><th scope=\"row\">B</th><td>10</td><td></td><td>6</td><td></td><td>8</td></tr><tr><th scope=\"row\">C</th><td>15</td><td>6</td><td></td><td></td><td>2</td></tr><tr><th scope=\"row\">D</th><td></td><td></td><td></td><td></td><td>12</td></tr><tr><th scope=\"row\">E</th><td></td><td>8</td><td>2</td><td>12</td><td></td></tr></tbody></table></div><p>Определите длину кратчайшего пути между городами A и E.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "17"
+        ]
+      }
+    },
+    "4-task-2": {
+      "title": "Задание № 4 — задача 2",
+      "body": "<p>Тимофей строит схему протяженности дорог между населенными пунктами A, B, C, D, E, F. Пользуясь информацией, приведенной в таблице, найдите длину кратчайшего пути между населенными пунктами А и F, проходящего через C. Передвигаться можно только по дорогам, указанным в таблице. Каждый пункт можно посетить только один раз.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">A</th><th scope=\"col\">B</th><th scope=\"col\">C</th><th scope=\"col\">D</th><th scope=\"col\">E</th><th scope=\"col\">F</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td></td><td>1</td><td>9</td><td>15</td><td></td><td>7</td></tr><tr><th scope=\"row\">B</th><td>1</td><td></td><td>5</td><td>5</td><td></td><td>12</td></tr><tr><th scope=\"row\">C</th><td>9</td><td>5</td><td></td><td></td><td></td><td>10</td></tr><tr><th scope=\"row\">D</th><td>15</td><td>5</td><td></td><td></td><td>2</td><td></td></tr><tr><th scope=\"row\">E</th><td></td><td></td><td></td><td>2</td><td></td><td>3</td></tr><tr><th scope=\"row\">F</th><td>7</td><td>12</td><td>10</td><td></td><td>3</td><td></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "16"
+        ]
+      }
+    },
+    "4-task-3": {
+      "title": "Задание № 4 — задача 3",
+      "body": "<p>Между населёнными пунктами А, Б, В, Г, Д, Е построены дороги, протяженность которых (в километрах) приведена в таблице. Определите длину кратчайшего пути между пунктами А и Е, проходящего через пункт Д и не проходящего через пункт Б. Передвигаться можно только по дорогам, протяжённость которых указана в таблице.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">А</th><th scope=\"col\">Б</th><th scope=\"col\">В</th><th scope=\"col\">Г</th><th scope=\"col\">Д</th><th scope=\"col\">Е</th></tr></thead><tbody><tr><th scope=\"row\">А</th><td></td><td>3</td><td>5</td><td>9</td><td></td><td>17</td></tr><tr><th scope=\"row\">Б</th><td>3</td><td></td><td></td><td>4</td><td></td><td></td></tr><tr><th scope=\"row\">В</th><td>5</td><td></td><td></td><td>4</td><td></td><td></td></tr><tr><th scope=\"row\">Г</th><td>9</td><td>4</td><td>4</td><td></td><td>6</td><td>4</td></tr><tr><th scope=\"row\">Д</th><td></td><td></td><td></td><td>6</td><td></td><td>6</td></tr><tr><th scope=\"row\">Е</th><td>17</td><td></td><td></td><td>4</td><td>6</td><td></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "21"
+        ]
+      }
+    },
+    "4-task-4": {
+      "title": "Задание № 4 — задача 4",
+      "body": "<p>Мария строит схему протяженности дорог между населенными пунктами A, B, C, D, E, F. Протяженность дорог между этими населенными пунктами приведена в таблице. Отсутствие числа в таблице означает, что дороги между двумя пунктами нет. Пользуясь информацией, приведенной в таблице, найдите длину кратчайшего пути между пунктами А и F, проходящего через C. Каждый пункт можно посетить только один раз.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">A</th><th scope=\"col\">B</th><th scope=\"col\">C</th><th scope=\"col\">D</th><th scope=\"col\">E</th><th scope=\"col\">F</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td></td><td>1</td><td>10</td><td>17</td><td></td><td>7</td></tr><tr><th scope=\"row\">B</th><td>1</td><td></td><td>8</td><td>8</td><td></td><td>15</td></tr><tr><th scope=\"row\">C</th><td>10</td><td>8</td><td></td><td></td><td></td><td>13</td></tr><tr><th scope=\"row\">D</th><td>17</td><td>8</td><td></td><td></td><td>2</td><td></td></tr><tr><th scope=\"row\">E</th><td></td><td></td><td></td><td>2</td><td></td><td>3</td></tr><tr><th scope=\"row\">F</th><td>7</td><td>15</td><td>13</td><td></td><td>3</td><td></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "22"
+        ]
+      }
+    },
+    "4-task-5": {
+      "title": "Задание № 4 — задача 5",
+      "body": "<p>Оля (О) должна вернуть учебник Вике (В). Оля хочет доставить учебник быстрым способом, передавая его из рук в руки через друзей: Борю, Галю и Киру (сокращённо Б, Г, К). В таблице приведено время (в минутах), за которое учебник перейдёт из рук одного друга другому. Определите самое короткое время, за которое Оля может передать учебник Вике через друзей.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">О</th><th scope=\"col\">Б</th><th scope=\"col\">В</th><th scope=\"col\">Г</th><th scope=\"col\">К</th></tr></thead><tbody><tr><th scope=\"row\">О</th><td></td><td>2</td><td></td><td>6</td><td>8</td></tr><tr><th scope=\"row\">Б</th><td>2</td><td></td><td></td><td>3</td><td></td></tr><tr><th scope=\"row\">В</th><td></td><td></td><td></td><td>7</td><td>5</td></tr><tr><th scope=\"row\">Г</th><td>6</td><td>3</td><td>7</td><td></td><td>1</td></tr><tr><th scope=\"row\">К</th><td>8</td><td></td><td>5</td><td>1</td><td></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "11"
+        ]
+      }
+    },
+    "4-task-6": {
+      "title": "Задание № 4 — задача 6",
+      "body": "<p>Матвей строит схему метрополитена. Между станциями A, B, C, D, E, F построены железнодорожные пути, протяжённость которых (в километрах) приведена в таблице. Пользуясь информацией, приведенной в таблице, найдите длину кратчайшего пути между станциями A и F, проходящего через C. Передвигаться можно только по дорогам, протяжённость которых указана в таблице.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">A</th><th scope=\"col\">B</th><th scope=\"col\">C</th><th scope=\"col\">D</th><th scope=\"col\">E</th><th scope=\"col\">F</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td></td><td>2</td><td>5</td><td></td><td></td><td>1</td></tr><tr><th scope=\"row\">B</th><td>2</td><td></td><td>2</td><td>2</td><td></td><td></td></tr><tr><th scope=\"row\">C</th><td>5</td><td>2</td><td></td><td>3</td><td>2</td><td>9</td></tr><tr><th scope=\"row\">D</th><td></td><td>2</td><td>3</td><td></td><td>5</td><td>3</td></tr><tr><th scope=\"row\">E</th><td></td><td></td><td>2</td><td>5</td><td></td><td>4</td></tr><tr><th scope=\"row\">F</th><td>1</td><td></td><td>9</td><td>3</td><td>4</td><td></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "9"
+        ]
+      }
+    },
+    "4-task-7": {
+      "title": "Задание № 4 — задача 7",
+      "body": "<p>Протяженность дорог (в километрах) между населенными пунктами A, B, C, D, E, F приведена в таблице. Отсутствие числа в таблице означает, что дороги между двумя пунктами нет. Пользуясь информацией, приведенной в таблице, найдите длину кратчайшего пути между населенными пунктами D и E, при условии, что передвигаться можно только по указанным дорогам.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">A</th><th scope=\"col\">B</th><th scope=\"col\">C</th><th scope=\"col\">D</th><th scope=\"col\">E</th><th scope=\"col\">F</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td></td><td>7</td><td>9</td><td>4</td><td>6</td><td></td></tr><tr><th scope=\"row\">B</th><td>7</td><td></td><td>1</td><td>3</td><td>6</td><td>4</td></tr><tr><th scope=\"row\">C</th><td>9</td><td>1</td><td></td><td></td><td>3</td><td></td></tr><tr><th scope=\"row\">D</th><td>4</td><td>3</td><td></td><td></td><td></td><td>3</td></tr><tr><th scope=\"row\">E</th><td>6</td><td>6</td><td>3</td><td></td><td></td><td>5</td></tr><tr><th scope=\"row\">F</th><td></td><td>4</td><td></td><td>3</td><td>5</td><td></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "7"
+        ]
+      }
+    },
+    "4-task-8": {
+      "title": "Задание № 4 — задача 8",
+      "body": "<p>Населённые пункты A, B, C, D, E, F, H соединены дорогами, их длина приведена в табличке. Если число отсутствует в таблице, означает, что прямой пути между населенными пунктами нет.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">A</th><th scope=\"col\">B</th><th scope=\"col\">C</th><th scope=\"col\">D</th><th scope=\"col\">E</th><th scope=\"col\">F</th><th scope=\"col\">H</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td></td><td>5</td><td>11</td><td>16</td><td></td><td></td><td>35</td></tr><tr><th scope=\"row\">B</th><td>5</td><td></td><td>5</td><td>7</td><td></td><td></td><td></td></tr><tr><th scope=\"row\">C</th><td>11</td><td>5</td><td></td><td>3</td><td></td><td></td><td></td></tr><tr><th scope=\"row\">D</th><td>16</td><td>7</td><td>3</td><td></td><td>10</td><td>12</td><td>16</td></tr><tr><th scope=\"row\">E</th><td></td><td></td><td></td><td>10</td><td></td><td></td><td>8</td></tr><tr><th scope=\"row\">F</th><td></td><td></td><td></td><td>12</td><td></td><td></td><td>5</td></tr><tr><th scope=\"row\">H</th><td>35</td><td></td><td></td><td>16</td><td>8</td><td>5</td><td></td></tr></tbody></table></div><p>Найдите длину кратчайшего пути, соединяющего пункты А и H. Обязательно нужно учесть, что двигаться можно только по существующим дорогам. Каждый пункт можно посетить только один раз.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "28"
+        ]
+      }
+    },
+    "4-task-9": {
+      "title": "Задание № 4 — задача 9",
+      "body": "<p>В таблице приведено расстояние (в километрах), которое проедет таксист Аркадий, проезжая из одного пункта в другой. Определите длину кратчайшего пути из пункта А в пункт Г, при условии, что ехать ему можно только по дорогам, длина которых указана в таблице.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">А</th><th scope=\"col\">Б</th><th scope=\"col\">В</th><th scope=\"col\">Г</th><th scope=\"col\">Д</th></tr></thead><tbody><tr><th scope=\"row\">А</th><td></td><td>4</td><td>4</td><td></td><td>7</td></tr><tr><th scope=\"row\">Б</th><td>4</td><td></td><td></td><td>4</td><td>2</td></tr><tr><th scope=\"row\">В</th><td>4</td><td></td><td></td><td>4</td><td>5</td></tr><tr><th scope=\"row\">Г</th><td></td><td>4</td><td>4</td><td></td><td>1</td></tr><tr><th scope=\"row\">Д</th><td>7</td><td>2</td><td>5</td><td>1</td><td></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "7"
+        ]
+      }
+    },
+    "4-task-10": {
+      "title": "Задание № 4 — задача 10",
+      "body": "<p>Артемий строит схему протяженности дорог между населенными пунктами A, B, C, D, E, F. Протяженность дорог между этими населенными пунктами приведена в таблице. Отсутствие числа в таблице означает, что дороги между двумя пунктами нет. Пользуясь информацией, приведенной в таблице, найдите длину кратчайшего пути между населенными пунктами A и F. Каждый пункт можно посетить только один раз.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">A</th><th scope=\"col\">B</th><th scope=\"col\">C</th><th scope=\"col\">D</th><th scope=\"col\">E</th><th scope=\"col\">F</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td></td><td>1</td><td>5</td><td>8</td><td></td><td>18</td></tr><tr><th scope=\"row\">B</th><td>1</td><td></td><td></td><td>3</td><td>4</td><td>7</td></tr><tr><th scope=\"row\">C</th><td>5</td><td></td><td></td><td></td><td>10</td><td>8</td></tr><tr><th scope=\"row\">D</th><td>8</td><td>3</td><td></td><td></td><td></td><td>5</td></tr><tr><th scope=\"row\">E</th><td></td><td>4</td><td>10</td><td></td><td></td><td>6</td></tr><tr><th scope=\"row\">F</th><td>18</td><td>7</td><td>8</td><td>5</td><td>6</td><td></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "8"
+        ]
+      }
+    },
+    "5-task-1": {
+      "title": "Задание № 5 — задача 1",
+      "body": "<p>Исполнитель Байтик умеет выполнять две команды, которым присвоены номера:</p><ol><li>приписать слева к числу 2</li><li>разделить на 3</li></ol><p>Выполняя первую команду, исполнитель приписывает слева 2 к числу, выполняя вторую, уменьшает число в 3 раза. Исполнитель работает только с натуральными числами.</p><p>Составьте алгоритм, который преобразует число 1 в число 29, содержащий не более 5 команд. В ответе запишите только номера команд. Если таких алгоритмов более одного, запишите любой из них.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "12121"
+        ]
+      }
+    },
+    "5-task-2": {
+      "title": "Задание № 5 — задача 2",
+      "body": "<p>Исполнитель Умка умеет выполнять две команды, которым присвоены номера:</p><ol><li>возвести в квадрат</li><li>прибавить 4</li></ol><p>Выполняя первую команду, исполнитель возводит число во 2 степень, выполняя вторую, исполнитель увеличивает число на 4. Программой называется последовательность номеров команд, например, 1221 или 12122.</p><p>Составьте алгоритм, который преобразует число 3 в число 93, содержащий не более 5 команд. В ответе запишите только номера команд. Если таких алгоритмов более одного, запишите любой из них.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "11222"
+        ]
+      }
+    },
+    "5-task-3": {
+      "title": "Задание № 5 — задача 3",
+      "body": "<p>У исполнителя Байтик две команды, которым присвоены номера:</p><ol><li>раздели на 3</li><li>вычти 1</li></ol><p>Первая из них уменьшает число на экране в 3 раза, вторая уменьшает его на 1. Исполнитель работает только с натуральными числами.</p><p>Составьте алгоритм получения из числа 65 числа 4, содержащий не более 7 команд. В ответе запишите только номера команд. Если таких алгоритмов более одного, запишите любой из них.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "2211222"
+        ]
+      }
+    },
+    "5-task-4": {
+      "title": "Задание № 5 — задача 4",
+      "body": "<p>Исполнитель Умка умеет выполнять три команды:</p><ol><li>прибавить 7</li><li>умножить на 2</li><li>разделить на b</li></ol><p>b – это неизвестное натуральное число, b &gt; 1. Выполняя первую команду, исполнитель прибавляет число 7, выполняя вторую команду, исполнитель умножает число на 2, выполняя третью команду, исполнитель делит число на b.</p><p>Программой называется последовательность команд, например, 1321 или 12131. Известно, что программа 32312 преобразует число 64 в число 30. Найдите значение b.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "4"
+        ]
+      }
+    },
+    "5-task-5": {
+      "title": "Задание № 5 — задача 5",
+      "body": "<p>У исполнителя Умка две команды, которым присвоены номера:</p><ol><li>вычесть 4</li><li>приписать 2</li></ol><p>Первая из них уменьшает число на экране на 4, а вторая приписывает к нему справа 2. Программой называется последовательность номеров команд, например, 1221 или 12122.</p><p>Составьте алгоритм получения из числа 9 числа 4, содержащий не более 5 команд. В ответе запишите только номера команд. Если таких алгоритмов более одного, запишите любой из них.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "11211"
+        ]
+      }
+    },
+    "5-task-6": {
+      "title": "Задание № 5 — задача 6",
+      "body": "<p>Исполнитель Байтик умеет выполнять две команды, которым присвоены номера:</p><ol><li>прибавить 13</li><li>извлечь квадратный корень</li></ol><p>Выполняя первую команду, исполнитель увеличивает число на экране на 13, выполняя вторую, извлекает из него квадратный корень. Исполнитель работает только с натуральными числами.</p><p>Составьте алгоритм, который преобразует число 81 в число 17, содержащий не более 5 команд. В ответе запишите только номера команд. Если таких алгоритмов более одного, запишите любой из них.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "22121"
+        ]
+      }
+    },
+    "5-task-7": {
+      "title": "Задание № 5 — задача 7",
+      "body": "<p>Исполнитель Умник умеет выполнять три команды:</p><ol><li>прибавить х</li><li>возвести в квадрат</li><li>разделить на 2</li></ol><p>x – это неизвестное натуральное число, x &gt; 1. Выполняя первую команду, исполнитель увеличивает число на х; выполняя вторую команду, исполнитель возводит число во вторую степень; выполняя третью команду, исполнитель уменьшает число в 2 раза. Программой называется последовательность команд, например, 1321 или 12131.</p><p>Известно, что программа 12133 преобразует число 4 в число 38. Найдите значение x.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "8"
+        ]
+      }
+    },
+    "5-task-8": {
+      "title": "Задание № 5 — задача 8",
+      "body": "<p>Исполнитель Умка умеет выполнять две команды, которым присвоены номера:</p><ol><li>умножить на 4</li><li>прибавить 5</li></ol><p>Выполняя первую команду, исполнитель увеличивает число в 4 раза, выполняя вторую команду, исполнитель увеличивает число на 5. Программой называется последовательность номеров команд, например, 1221 или 12122.</p><p>Напишите программу, состоящую не более чем из 5 команд, которая преобразует число -3 в число 133. В ответе запишите только номера команд. Если таких алгоритмов более одного, запишите любой из них.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "21112"
+        ]
+      }
+    },
+    "5-task-9": {
+      "title": "Задание № 5 — задача 9",
+      "body": "<p>Исполнитель Байтик умеет выполнять две команды, которым присвоены номера:</p><ol><li>умножь на 3</li><li>вычти 2</li></ol><p>Выполняя первую команду, исполнитель увеличивает число в 3 раза, выполняя вторую команду, уменьшает число на 2. Исполнитель работает только с натуральными числами.</p><p>Составьте алгоритм, который преобразует число 5 в число 19, содержащий не более 5 команд. В ответе запишите последовательность команд.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "21212"
+        ]
+      }
+    },
+    "5-task-10": {
+      "title": "Задание № 5* — задача 10",
+      "body": "<p>Исполнитель Умка умеет выполнять две команды, которым присвоены номера:</p><ol><li>прибавить 6</li><li>умножить на х</li></ol><p>x – это неизвестное натуральное число, x &gt; 1. Выполняя первую команду, исполнитель увеличивает число на 6, выполняя вторую команду, исполнитель увеличивает число в x раз. Известно, что программа 12211 для исполнителя Умка преобразует число 4 в число 102.</p><p>Другой исполнитель Умник умеет выполнять две команды:</p><ol><li>вычесть х</li><li>умножить на 4</li></ol><p>Выполняя первую команду, исполнитель вычитает число х; выполняя вторую команду, исполнитель увеличивает число в 4 раза. Вычислите результат выполнения программы 12211 из числа 7 для исполнителя Умник.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "58"
+        ]
+      },
+      "starred": true
+    },
+    "6-task-1": {
+      "title": "Задание № 6 — задача 1",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-1-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-1-2.webp\" width=\"1097\" height=\"803\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 9 запусков. В качестве переменных s и k пользователь вводил следующие значения. Первое значение — переменная s, второе значение — переменная k.</p><p>(52; 26); (71; 35); (51; 27); (50; 40); (18; 20); (49; 31); (63; 27); (12; 29); (52; 40).</p><p>Определите количество запусков, при которых программа выведет «НЕТ».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "4"
+        ]
+      }
+    },
+    "6-task-2": {
+      "title": "Задание № 6 — задача 2",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-2-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-2-2.webp\" width=\"1097\" height=\"805\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 9 запусков. В качестве переменных s и n пользователь вводил следующие значения. Первое значение – переменная s, второе значение – переменная n.</p><p>(25; 16); (90; 8); (80; 9); (3; 5); (2; 9); (18; 9); (9; 3); (8; 10); (18; 20).</p><p>Определите количество целых значений параметра A, при которых для указанных входных данных программа напечатает «НЕТ» пять раз.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "10"
+        ]
+      }
+    },
+    "6-task-3": {
+      "title": "Задание № 6 — задача 3",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-3-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-3-2.webp\" width=\"1097\" height=\"362\" loading=\"lazy\" alt=\"Код программы\"></a></figure><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-3-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-3-3.webp\" width=\"1097\" height=\"460\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 10 запусков. В качестве переменных s и t пользователь вводил следующие значения. Первое значение – переменная s, второе значение – переменная t.</p><p>(1, 3); (2, 3); (3, 4); (4, 5); (-1, -2); (-1, -3); (-5, -5); (-2, 2); (-3, 3); (-4, 4).</p><p>Определите количество запусков, при которых программа выведет «НЕТ».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "1"
+        ]
+      }
+    },
+    "6-task-4": {
+      "title": "Задание № 6 — задача 4",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-4-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-4-2.webp\" width=\"1097\" height=\"361\" loading=\"lazy\" alt=\"Код программы\"></a></figure><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-4-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-4-3.webp\" width=\"1097\" height=\"460\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 9 запусков. В качестве переменных s и n пользователь вводил следующие значения. Первое значение – переменная s, второе значение – переменная n.</p><p>(-1, 8); (-1, -4); (0, 0); (-14, -16); (16, -17); (-18, 9); (-19, -20); (-4, -4); (-1, 13).</p><p>Определите, при каком наименьшем целом значении параметра A, программа напечатает «ДА» четыре раза.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "-4"
+        ]
+      }
+    },
+    "6-task-5": {
+      "title": "Задание № 6 — задача 5",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-5-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-5-2.webp\" width=\"1097\" height=\"803\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 9 запусков. В качестве переменных s и t пользователь вводил следующие значения. Первое значение – переменная s, второе значение – переменная t.</p><p>(1, 3); (2, 3); (3, 7); (8, 4); (6, 4); (1, 2); (10, 5); (2, 4); (6, 8).</p><p>Определите количество запусков, при которых программа выведет «ДА».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "4"
+        ]
+      }
+    },
+    "6-task-6": {
+      "title": "Задание № 6 — задача 6",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-6-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-6-2.webp\" width=\"1097\" height=\"803\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 9 запусков. В качестве переменных s и n пользователь вводил следующие значения. Первое значение – переменная s, второе значение – переменная n.</p><p>(21; 1); (40; 17); (90; 1); (89; 7); (22; 1); (199; 3); (9; 15); (8; 9); (18; 3).</p><p>Определите, при каком наименьшем целом значении параметра A, программа напечатает «НЕТ» шесть раз.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "1"
+        ]
+      }
+    },
+    "6-task-7": {
+      "title": "Задание № 6 — задача 7",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-7-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-7-2.webp\" width=\"1097\" height=\"803\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 9 запусков. В качестве переменных k и n пользователь вводил следующие значения. Первое значение – переменная k, второе значение – переменная n.</p><p>(4, 5); (7, 7); (5, 6); (4, 2); (4, 6); (6, 4); (7, 5); (3, 4); (5, 5).</p><p>Определите количество запусков, при которых программа выведет «ДА».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "6"
+        ]
+      }
+    },
+    "6-task-8": {
+      "title": "Задание № 6 — задача 8",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-8-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-8-2.webp\" width=\"1097\" height=\"390\" loading=\"lazy\" alt=\"Код программы\"></a></figure><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-8-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-8-3.webp\" width=\"1097\" height=\"493\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 9 запусков программы, при которых в качестве значений переменных s и t вводились следующие пары чисел. Первое значение – переменная s, второе значение – переменная t.</p><p>(-9, 11); (2, 7); (5, 12); (2, -2); (7, -9); (12, 6); (9, -1); (7, 11); (11, -5).</p><p>Определите наибольшее целое значение параметра А, при котором для указанных входных данных программа напечатает «НЕТ» пять раз.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "8"
+        ]
+      }
+    },
+    "6-task-9": {
+      "title": "Задание № 6 — задача 9",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-9-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-9-2.webp\" width=\"1196\" height=\"803\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 9 запусков. В качестве переменных k и n пользователь вводил следующие значения. Первое значение – переменная k, второе значение – переменная n.</p><p>(45, 45); (45, 47); (78, 32); (73, 85); (-80, -5); (25, 47); (37, 25); (50, 47); (22, 68).</p><p>Определите количество запусков, при которых программа выведет «ДА».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "6"
+        ]
+      }
+    },
+    "6-task-10": {
+      "title": "Задание № 6 — задача 10",
+      "body": "<p>Дана программа на четырёх языках программирования.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-10-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-10-2.webp\" width=\"1097\" height=\"362\" loading=\"lazy\" alt=\"Код программы\"></a></figure><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/6-task-10-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Код программы\"><img src=\"preparation/assets/oge/6-task-10-3.webp\" width=\"1097\" height=\"460\" loading=\"lazy\" alt=\"Код программы\"></a></figure><p>Было проведено 9 запусков. В качестве переменных s и n пользователь вводил следующие значения. Первое значение – переменная s, второе значение – переменная n.</p><p>(14, -16); (2, 10); (3, 17); (-20, -9); (-6, -14); (-10, 17); (15, 11); (18, 16); (-7, -13).</p><p>Укажите количество целых значений параметра A, при которых программа напечатает «ДА» четыре раза.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "3"
+        ]
+      }
+    },
+    "7-task-1": {
+      "title": "Задание № 7 — задача 1",
+      "body": "<p>Вениамин создал документ и сохранил его на компьютере с расширением hw и именем txt. Затем он отправил его на сервер umsc.http, доступ к которому выполняется по протоколу com. Запишите в ответе последовательность русских букв, которая отображает адрес файла в сети.</p><p>А) /</p><p>Б) com</p><p>В) hw</p><p>Г) ://</p><p>Д) umsc.</p><p>Е) http</p><p>Ж) txt.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "бгдеажв"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "7-task-2": {
+      "title": "Задание № 7 — задача 2",
+      "body": "<p>Артём создал документ и сохранил его на компьютере под именем site с расширением ru. Затем он загрузил этот файл на сервер files.com, который доступен по протоколу ftp. В ответе запишите адрес данного файла в сети.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "ftp://files.com/site.ru"
+        ]
+      }
+    },
+    "7-task-3": {
+      "title": "Задание № 7 — задача 3",
+      "body": "<p>Лера сохранила файл на компьютере с именем ru и расширением docx. Созданный файл она прикрепила на сервере variant.ru в каталоге variant1. Доступ к серверу выполняется по протоколу http. Запишите в ответе последовательность русских заглавных букв, которая отображает адрес этого файла в сети. Буквы в ответе могут повторяться или не использоваться.</p><p>А) variant1</p><p>Б) .ru</p><p>В) variant</p><p>Г) ://</p><p>Д) /</p><p>Е) docx</p><p>Ж) http</p><p>З) ru.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "жгвбдадзе"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "7-task-4": {
+      "title": "Задание № 7 — задача 4",
+      "body": "<p>Боря решил 15 задание из КИМа и файл сохранил на компьютере с именем z15 и расширением pas. Затем он отправил его на проверку учителю на сервер disk.yandex.ru, доступ к которому выполняется по протоколу https. Запишите в ответе последовательность русских заглавных букв, которая отображает адрес этого файла в сети. Буквы в ответе могут повторяться.</p><p>А) z15</p><p>Б) https</p><p>В) .ru</p><p>Г) disk.yandex</p><p>Д) .pas</p><p>Е) /</p><p>Ж) ://</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "бжгвеад"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "7-task-5": {
+      "title": "Задание № 7 — задача 5",
+      "body": "<p>Дина сохранила файл на компьютере C:\\\\Уроки\\Расписание.rtf. Созданный файл вместе с каталогом «Уроки» она прикрепила на сервере uroki.net, доступ к которому выполняется по протоколу http. Запишите в ответе последовательность русских строчных букв, которая отображает адрес этого файла в сети. Буквы в ответе могут повторяться.</p><p>А) Расписание</p><p>Б) .net</p><p>В) Уроки</p><p>Г) .rtf</p><p>Д) uroki</p><p>Е) http</p><p>Ж) /</p><p>З) ://</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "ездбжвжаг"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "7-task-6": {
+      "title": "Задание № 7 — задача 6",
+      "body": "<p>Коля отправил файл Бах.mp3 на сервер muzik.рф. Доступ к файлу выполняется по протоколу http. Запишите в ответе последовательность русских заглавных букв, которая отображает адрес этого файла в сети. Буквы в ответе могут повторяться.</p><p>А) Бах</p><p>Б) /</p><p>В) ://</p><p>Г) muzik</p><p>Д) .mp3</p><p>Е) http</p><p>Ж) .рф</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "евгжбад"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "7-task-7": {
+      "title": "Задание № 7 — задача 7",
+      "body": "<p>Паша создал рисунок и сохранил его на компьютере с именем ris и расширением tiff. Затем он отправил его на сервер ya.ru, доступ к которому выполняется по протоколу http. Запишите в ответе последовательность русских заглавных букв, которая отображает адрес этого файла в сети.</p><p>А) ://</p><p>Б) ya</p><p>В) /</p><p>Г) http</p><p>Д) ris</p><p>Е) .ru</p><p>Ж) .tiff</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "габевдж"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "7-task-8": {
+      "title": "Задание № 7 — задача 8",
+      "body": "<p>Алина создала изображение и сохранила его на компьютере с именем Мем и расширением png. Затем она отправила его на сервер files.ru, доступ к которому выполняется по протоколу ftp. Запишите в ответе последовательность русских заглавных букв, которая отображает адрес этого файла в сети.</p><p>А) .png</p><p>Б) files</p><p>В) ftp</p><p>Г) Мем</p><p>Д) ://</p><p>Е) .ru</p><p>Ж) /</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "вдбежга"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "7-task-9": {
+      "title": "Задание № 7 — задача 9",
+      "body": "<p>Костя отправил на сервер hits.edu файл edu.gif. Доступ к файлу выполняется по протоколу http. Запишите в ответе последовательность русских заглавных букв, которая отображает адрес этого файла в сети. Буквы в ответе могут повторяться.</p><p>А) hits</p><p>Б) edu</p><p>В) .edu</p><p>Г) http</p><p>Д) .gif</p><p>Е) /</p><p>Ж) ://</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "гжавебд"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "7-task-10": {
+      "title": "Задание № 7 — задача 10",
+      "body": "<p>Петя отправил файл Pixel.jpeg на сервер gif.edu. Доступ к файлу выполняется по протоколу http. Запишите в ответе последовательность русских строчных букв, которая отображает адрес этого файла в сети. Буквы в ответе могут повторяться.</p><p>А) /</p><p>Б) Pixel</p><p>В) gif</p><p>Г) .edu</p><p>Д) http</p><p>Е) .jpeg</p><p>Ж) ://</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "джвгабе"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "8-task-1": {
+      "title": "Задание № 8 — задача 1",
+      "body": "<p>Данир составляет логические запросы. По этим запросам специальная поисковая система находит определенное количество страниц. В языке запросов для обозначения операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>Все данные представлены в таблице ниже.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц</th></tr></thead><tbody><tr><th scope=\"row\">Дейл &amp; (Рокки | Гаечка)</th><td>488</td></tr><tr><th scope=\"row\">Рокки &amp; Гаечка &amp; Дейл</th><td>165</td></tr><tr><th scope=\"row\">Дейл &amp; Гаечка</th><td>256</td></tr></tbody></table></div><p>Определите количество страниц, которое выдаст поисковая система по запросу «Дейл &amp; Рокки».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "397"
+        ]
+      }
+    },
+    "8-task-2": {
+      "title": "Задание № 8 — задача 2",
+      "body": "<p>Владислав составляет логические запросы. По этим запросам специальная поисковая система находит определенное количество страниц. В языке запросов для обозначения операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>Все данные представлены в таблице ниже.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц</th></tr></thead><tbody><tr><th scope=\"row\">Роза &amp; Лилия</th><td>764</td></tr><tr><th scope=\"row\">Лилия &amp; (Лаванда | Роза)</th><td>821</td></tr><tr><th scope=\"row\">Роза &amp; Лилия &amp; Лаванда</th><td>418</td></tr></tbody></table></div><p>Определите количество страниц, которое выдаст поисковая система по запросу «Лилия &amp; Лаванда».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "475"
+        ]
+      }
+    },
+    "8-task-3": {
+      "title": "Задание № 8 — задача 3",
+      "body": "<p>Дмитрий составляет логические запросы. По этим запросам специальная поисковая система находит определенное количество страниц. В языке запросов для обозначения операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>Все данные представлены в таблице ниже.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц</th></tr></thead><tbody><tr><th scope=\"row\">Англия | Испания</th><td>869</td></tr><tr><th scope=\"row\">Франция | Испания</th><td>787</td></tr><tr><th scope=\"row\">Франция | Испания | Англия</th><td>1030</td></tr><tr><th scope=\"row\">Франция &amp; Испания</th><td>77</td></tr></tbody></table></div><p>Определите количество страниц, которое выдаст поисковая система по запросу «(Англия | Испания) &amp; (Франция | Испания)».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "626"
+        ]
+      }
+    },
+    "8-task-4": {
+      "title": "Задание № 8 — задача 4",
+      "body": "<p>Софья составляет логические запросы. В языке запросов для обозначения операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>В таблице ниже приведены запросы и количество страниц, которые нашел поисковый сервер по этим запросам в некотором сегменте сети Интернет.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц (тыс.)</th></tr></thead><tbody><tr><th scope=\"row\">Футбол</th><td>715</td></tr><tr><th scope=\"row\">Гольф</th><td>657</td></tr><tr><th scope=\"row\">Поло</th><td>790</td></tr><tr><th scope=\"row\">Поло | Гольф</th><td>1083</td></tr><tr><th scope=\"row\">Футбол &amp; Поло</th><td>271</td></tr><tr><th scope=\"row\">Футбол &amp; Гольф</th><td>204</td></tr><tr><th scope=\"row\">Гольф &amp; (Футбол | Поло)</th><td>372</td></tr></tbody></table></div><p>Определите количество страниц (в тысячах), которое выдаст поисковая система по запросу «Футбол | Гольф | Поло».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "1519"
+        ]
+      }
+    },
+    "8-task-5": {
+      "title": "Задание № 8 — задача 5",
+      "body": "<p>Роберт составляет логические запросы. По этим запросам специальная поисковая система находит определенное количество страниц. В языке запросов для обозначения операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>Все данные представлены в таблице ниже.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц (тыс.)</th></tr></thead><tbody><tr><th scope=\"row\">Шапка</th><td>85</td></tr><tr><th scope=\"row\">Кепка | Шляпа | Шапка</th><td>175</td></tr><tr><th scope=\"row\">Кепка</th><td>80</td></tr><tr><th scope=\"row\">Кепка &amp; Шапка</th><td>20</td></tr><tr><th scope=\"row\">Кепка &amp; Шляпа</th><td>35</td></tr><tr><th scope=\"row\">Шляпа &amp; Шапка</th><td>15</td></tr><tr><th scope=\"row\">Кепка &amp; Шляпа &amp; Шапка</th><td>5</td></tr></tbody></table></div><p>Определите количество страниц (в тысячах), которое выдаст поисковая система по запросу «Шляпа».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "75"
+        ]
+      }
+    },
+    "8-task-6": {
+      "title": "Задание № 8 — задача 6",
+      "body": "<p>Даниил составляет логические запросы. По этим запросам специальная поисковая система находит определенное количество страниц. В языке запросов для обозначения операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>Все данные представлены в таблице ниже.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц (тыс.)</th></tr></thead><tbody><tr><th scope=\"row\">Крылов</th><td>205</td></tr><tr><th scope=\"row\">Толстой</th><td>160</td></tr><tr><th scope=\"row\">Лермонтов</th><td>144</td></tr><tr><th scope=\"row\">Крылов | Толстой | Лермонтов</th><td>366</td></tr><tr><th scope=\"row\">Крылов &amp; Толстой</th><td>52</td></tr><tr><th scope=\"row\">Крылов &amp; Лермонтов</th><td>0</td></tr></tbody></table></div><p>Определите количество страниц (в тысячах), которое выдаст поисковая система по запросу «Толстой &amp; Лермонтов».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "91"
+        ]
+      }
+    },
+    "8-task-7": {
+      "title": "Задание № 8 — задача 7",
+      "body": "<p>В языке запросов некоторого поискового сервера для обозначения логической операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>В таблице ниже приведены запросы и количество страниц, которые нашел поисковый сервер по этим запросам в некотором сегменте сети Интернет.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц</th></tr></thead><tbody><tr><th scope=\"row\">Горло &amp; Нос</th><td>320</td></tr><tr><th scope=\"row\">Нос</th><td>870</td></tr><tr><th scope=\"row\">Ухо | Горло | Нос</th><td>1700</td></tr><tr><th scope=\"row\">Ухо &amp; Нос</th><td>0</td></tr><tr><th scope=\"row\">Ухо &amp; Горло</th><td>17</td></tr><tr><th scope=\"row\">Горло</th><td>414</td></tr></tbody></table></div><p>Определите количество страниц, которое выдаст поисковая система по запросу «Ухо».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "753"
+        ]
+      }
+    },
+    "8-task-8": {
+      "title": "Задание № 8 — задача 8",
+      "body": "<p>В языке запросов некоторого поискового сервера для обозначения логической операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>В таблице ниже приведены запросы и количество страниц, которые нашел поисковый сервер по этим запросам в некотором сегменте сети Интернет.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц (тыс.)</th></tr></thead><tbody><tr><th scope=\"row\">Баллада</th><td>96</td></tr><tr><th scope=\"row\">Былина</th><td>105</td></tr><tr><th scope=\"row\">Поэма</th><td>90</td></tr><tr><th scope=\"row\">Баллада &amp; Былина</th><td>34</td></tr><tr><th scope=\"row\">Поэма &amp; Былина &amp; Баллада</th><td>7</td></tr><tr><th scope=\"row\">Былина &amp; Поэма</th><td>38</td></tr><tr><th scope=\"row\">Поэма | Былина | Баллада</th><td>136</td></tr></tbody></table></div><p>Определите количество страниц (в тысячах), которое выдаст поисковая система по запросу «Поэма &amp; Баллада».</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "90"
+        ]
+      }
+    },
+    "8-task-9": {
+      "title": "Задание № 8 — задача 9",
+      "body": "<p>В языке запросов некоторого поискового сервера для обозначения логической операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>В таблице ниже приведены запросы и количество страниц, которые нашел поисковый сервер по этим запросам в некотором сегменте сети Интернет.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц</th></tr></thead><tbody><tr><th scope=\"row\">Багет</th><td>120</td></tr><tr><th scope=\"row\">Башня</th><td>160</td></tr><tr><th scope=\"row\">Мода</th><td>280</td></tr></tbody></table></div><p>Определите количество страниц, которое выдаст поисковая система по запросу «(Багет | Мода) &amp; Башня», если по запросу Багет &amp; Башня было найдено 20 сайтов, по запросу Башня &amp; Мода – 80 сайтов, а по запросу Багет | Мода – 400 сайтов.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "100"
+        ]
+      }
+    },
+    "8-task-10": {
+      "title": "Задание № 8 — задача 10",
+      "body": "<p>В языке запросов некоторого поискового сервера для обозначения логической операции «ИЛИ» используется символ «|», а для обозначения операции «И» — символ «&amp;».</p><p>В таблице ниже приведены запросы и количество страниц, которые нашел поисковый сервер по этим запросам в некотором сегменте сети Интернет.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Запрос</th><th scope=\"col\">Количество страниц (тыс.)</th></tr></thead><tbody><tr><th scope=\"row\">Мышь</th><td>77</td></tr><tr><th scope=\"row\">Экран</th><td>25</td></tr><tr><th scope=\"row\">Колонки</th><td>90</td></tr></tbody></table></div><p>Определите количество страниц (в тысячах), которое выдаст поисковая система по запросу «(Мышь | Экран) &amp; Колонки», если по запросу Мышь &amp; Экран было найдено 25 сайтов, а по запросу Мышь &amp; Колонки – 60 сайтов.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "60"
+        ]
+      }
+    },
+    "9-task-1": {
+      "title": "Задание № 9 — задача 1",
+      "body": "<p>На рисунке — схема дорог, связывающих города. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Сколько существует различных путей из города А в город К, проходящих через город Ж?</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-1-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-1-2.webp\" width=\"823\" height=\"402\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "24"
+        ]
+      }
+    },
+    "9-task-2": {
+      "title": "Задание № 9 — задача 2",
+      "body": "<p>На рисунке ниже представлена схема дорог, связывающая некоторые города А, Б, В, Г, Д, Е, Ж, З, И. По каждой из дорог можно передвигаться только в направлении стрелки. Определите количество путей из города А в город К.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-2-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-2-2.webp\" width=\"757\" height=\"454\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "5"
+        ]
+      }
+    },
+    "9-task-3": {
+      "title": "Задание № 9 — задача 3",
+      "body": "<p>На рисунке — схема дорог, связывающих города. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Сколько существует различных путей из города А в город К, проходящих через город З?</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-3-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-3-2.webp\" width=\"809\" height=\"389\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "32"
+        ]
+      }
+    },
+    "9-task-4": {
+      "title": "Задание № 9 — задача 4",
+      "body": "<p>На рисунке — схема дорог, связывающих города. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Сколько существует различных путей из города А в город К?</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-4-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-4-2.webp\" width=\"807\" height=\"440\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "23"
+        ]
+      }
+    },
+    "9-task-5": {
+      "title": "Задание № 9 — задача 5",
+      "body": "<p>На рисунке — схема дорог, связывающих города. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Сколько существует различных путей из города А в город Л, проходящих либо через город Е, либо через город З?</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-5-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-5-2.webp\" width=\"829\" height=\"409\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "18"
+        ]
+      }
+    },
+    "9-task-6": {
+      "title": "Задание № 9 — задача 6",
+      "body": "<p>На рисунке — схема дорог, связывающих города. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Определите, сколько существует различных путей из города А в город Л.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-6-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-6-2.webp\" width=\"872\" height=\"429\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "20"
+        ]
+      }
+    },
+    "9-task-7": {
+      "title": "Задание № 9 — задача 7",
+      "body": "<p>На рисунке — схема дорог, связывающих города. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Сколько существует различных путей из города А в город К, проходящих через город Ж?</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-7-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-7-2.webp\" width=\"870\" height=\"424\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "28"
+        ]
+      }
+    },
+    "9-task-8": {
+      "title": "Задание № 9 — задача 8",
+      "body": "<p>На рисунке — схема дорог, связывающих города. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Сколько существует различных путей из города А в город К, не проходящих через город Г?</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-8-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-8-2.webp\" width=\"759\" height=\"435\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "14"
+        ]
+      }
+    },
+    "9-task-9": {
+      "title": "Задание № 9 — задача 9",
+      "body": "<p>На рисунке – схема дорог, связывающих города. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Сколько существует различных путей из города А в город Л?</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-9-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-9-2.webp\" width=\"815\" height=\"429\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "22"
+        ]
+      }
+    },
+    "9-task-10": {
+      "title": "Задание № 9 — задача 10",
+      "body": "<p>На рисунке — схема дорог, связывающих города. По каждой дороге можно двигаться только в одном направлении, указанном стрелкой. Сколько существует различных путей, ведущих из города А в город О?</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/9-task-10-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема дорог\"><img src=\"preparation/assets/oge/9-task-10-2.webp\" width=\"1072\" height=\"405\" loading=\"lazy\" alt=\"Схема дорог\"></a></figure>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "242"
+        ]
+      }
+    },
+    "10-task-1": {
+      "title": "Задание № 10 — задача 1",
+      "body": "<p>Среди приведённых чисел 355<sub>8</sub>, D7<sub>16</sub>, 11100101<sub>2</sub>, записанных в разных системах счисления, найдите максимальное число и запишите его в десятичной системе счисления.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "237"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "10-task-2": {
+      "title": "Задание № 10 — задача 2",
+      "body": "<p>Вычислите значение арифметического выражения:</p><p>1111011<sub>2</sub> + 220<sub>8</sub> – A4<sub>16</sub></p><p>В ответе запишите десятичное число, основание системы счисления указывать не нужно.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "103"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "10-task-3": {
+      "title": "Задание № 10 — задача 3",
+      "body": "<p>Найдите количество целых чисел x, значения которых принадлежат диапазону чисел 7B<sub>16</sub> &lt; x ≤ 10101001<sub>2</sub>. В ответе запишите количество чисел.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "46"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "10-task-4": {
+      "title": "Задание № 10 — задача 4",
+      "body": "<p>Переведите число 495 из десятичной системы счисления в двоичную. В ответе запишите полученное число, основание системы счисления указывать не нужно.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "111101111"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "10-task-5": {
+      "title": "Задание № 10 — задача 5",
+      "body": "<p>Переведите число 253<sub>8</sub> из восьмеричной системы счисления в шестнадцатеричную. В ответе укажите полученное число в шестнадцатеричной системе счисления.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "АВ",
+          "AB"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "10-task-6": {
+      "title": "Задание № 10 — задача 6",
+      "body": "<p>Переведите число 730 из десятичной системы счисления в двоичную. В ответе укажите одно число — количество значащих нулей полученного числа.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "4"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "10-task-7": {
+      "title": "Задание № 10 — задача 7",
+      "body": "<p>Вычислите значение арифметического выражения:</p><p>1101001111<sub>2</sub> – 753<sub>8</sub> + 11E<sub>16</sub></p><p>В ответе запишите десятичное число, основание системы счисления указывать не нужно.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "642"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "10-task-8": {
+      "title": "Задание № 10 — задача 8",
+      "body": "<p>Переведите число 10011000<sub>2</sub> из двоичной системы счисления в десятичную. В ответе запишите десятичное число, основание системы счисления указывать не нужно.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "152"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "10-task-9": {
+      "title": "Задание № 10 — задача 9",
+      "body": "<p>Вычислите значение арифметического выражения:</p><p>1100100<sub>2</sub> * (2024<sub>5</sub> – AA4<sub>16</sub>) / 173<sub>8</sub></p><p>В ответе запишите десятичное число, основание системы счисления указывать не нужно.</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "-2000"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "10-task-10": {
+      "title": "Задание № 10 — задача 10",
+      "body": "<p>Число 334<sub>s</sub> записали в системе счисления с основанием s (s – натуральное число). Определите наибольшее возможное значение s, для которого 334<sub>s</sub> &lt; C3<sub>16</sub>. Для этого значения s запишите в ответе представление данного числа в десятичной системе счисления (без основания).</p>",
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "172"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-1": {
+      "title": "Задание № 11 — задача 1",
+      "body": "<p>В одном из произведений каталога Num-12 упоминается героиня, которая гремела красотой перед своими подругами. С помощью поисковых средств операционной системы и текстового редактора выясните имя этой героини.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "Наина"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-2": {
+      "title": "Задание № 11 — задача 2",
+      "body": "<p>В одном из произведений каталога Num-12 упоминается неуклюжая героиня, наездница и вдова, которая ищет мужа. С помощью поисковых средств операционной системы и текстового редактора выясните фамилию этой героини.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "Ласова"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-3": {
+      "title": "Задание № 11 — задача 3",
+      "body": "<p>В одном из произведений Гончарова, текст которого приведён в подкаталоге Гончаров подкаталога Проза каталога Num-12, упоминается слово «hepatis». С помощью поисковых средств операционной системы и текстового редактора выясните фамилию человека, у которого был hepatis.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "Обломов"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-4": {
+      "title": "Задание № 11 — задача 4",
+      "body": "<p>В одном из произведений Некрасова, текст которого приведён в подкаталоге Некрасов подкаталога Поэзия каталога Num-12, упоминается «слезки Богородицы». С помощью поисковых средств операционной системы и текстового редактора выясните имя человека, фигурирующего в названии главы, где упоминается это слово.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "Яков"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-5": {
+      "title": "Задание № 11 — задача 5",
+      "body": "<p>В одном из произведений Блока, текст которого приведён в подкаталоге Блок подкаталога Поэзия каталога Num-12, упоминаются богатыри. С помощью поисковых средств операционной системы и текстового редактора выясните название этого стихотворения. В ответе запишите одно слово – искомое название стихотворения.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "сны"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-6": {
+      "title": "Задание № 11 — задача 6",
+      "body": "<p>В одном из произведений Лермонтова, текст которого приведён в подкаталоге Лермонтов подкаталога Поэзия каталога Num-12, упоминается имя «Елена». С помощью поисковых средств операционной системы и текстового редактора выясните, о какой стране мечтал герой этого стихотворения.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "Франция"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-7": {
+      "title": "Задание № 11 — задача 7",
+      "body": "<p>В одном из произведений А.С. Грибоедова, текст которого приведён в подкаталоге Грибоедов подкаталога Проза каталога Num-12, герой в конце просит карету. С помощью поисковых средств операционной системы и текстового редактора выясните фамилию персонажа, который её просил.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "Чацкий"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-8": {
+      "title": "Задание № 11 — задача 8",
+      "body": "<p>С помощью текстового редактора и поисковых средств операционной системы определите, в каком произведении Ф. М. Достоевского встречается Петр Петрович. Если название произведения состоит из двух и более слов, в качестве ответа запишите первое слово названия.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "преступление"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-9": {
+      "title": "Задание № 11 — задача 9",
+      "body": "<p>В одном из произведений М.Ю. Лермонтова, текст которого приведен в подкаталоге Лермонтов каталога Num-12, упоминается персонаж юнкер Грушницкий. С помощью поисковых средств операционной системы и текстового редактора выясните цвет его волос (в ответе запишите цвет в именительном падеже, во множественном числе).</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "черные",
+          "чёрные"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "11-task-10": {
+      "title": "Задание № 11 — задача 10",
+      "body": "<p>Откройте каталог Проза. С помощью текстового редактора и поисковых средств операционной системы определите, в каком произведении встречается персонаж Иван Иванович Ерошкин. В ответе запишите название произведения.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "шинель"
+        ],
+        "ignoreCase": true
+      }
+    },
+    "12-task-1": {
+      "title": "Задание № 12 — задача 1",
+      "body": "<p>Сколько файлов с расширением .pdf содержится в подкаталогах каталога Num-12? В ответе укажите только число.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "44"
+        ]
+      }
+    },
+    "12-task-2": {
+      "title": "Задание № 12 — задача 2",
+      "body": "<p>Сколько файлов c расширением pdf объёмом менее 1 048 576 байт каждый содержится в каталоге Num-12? Для выполнения задания скачайте файлы по ссылке. В ответе укажите только число.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "31"
+        ]
+      }
+    },
+    "12-task-3": {
+      "title": "Задание № 12 — задача 3",
+      "body": "<p>Сколько файлов с расширением .docx или .doc содержится в подкаталогах каталога Num-12, название которых начинается с русской буквы «в»? В ответе укажите только число.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "1"
+        ]
+      }
+    },
+    "12-task-4": {
+      "title": "Задание № 12 — задача 4",
+      "body": "<p>Сколько файлов с расширением .doc содержится в подкаталогах каталога Num-12? В ответе укажите только число.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "3"
+        ]
+      }
+    },
+    "12-task-5": {
+      "title": "Задание № 12 — задача 5",
+      "body": "<p>Сколько файлов c расширением .jpg объёмом не более 1 Мбайт каждый содержится в подкаталогах каталога Num-12? В ответе укажите только число.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "10"
+        ]
+      }
+    },
+    "12-task-6": {
+      "title": "Задание № 12 — задача 6",
+      "body": "<p>Сколько файлов, название которых заканчивается на русскую букву «и» или «у», а расширение состоит из трёх букв и оканчивается на английскую букву «t», содержится в каталоге Num-12?</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "9"
+        ]
+      }
+    },
+    "12-task-7": {
+      "title": "Задание № 12 — задача 7",
+      "body": "<p>Сколько файлов с расширением .rtf и с расширением .pdf содержится в подкаталогах Поэзия каталога Num-12? В ответе укажите только число.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "22"
+        ]
+      }
+    },
+    "12-task-8": {
+      "title": "Задание № 12 — задача 8",
+      "body": "<p>Сколько файлов c расширением htm, каждый объёмом от 5120 байт до 20 480 байт включительно, содержится в подкаталогах каталога Num-12?</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "4"
+        ]
+      }
+    },
+    "12-task-9": {
+      "title": "Задание № 12 — задача 9",
+      "body": "<p>Определите количество файлов в архиве Num-12, которые имеют расширение .pdf и объём не более 2 Мбайта каждый. В ответе запишите число – количество таких файлов.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "38"
+        ]
+      }
+    },
+    "12-task-10": {
+      "title": "Задание № 12 — задача 10",
+      "body": "<p>Сколько файлов объёмом более 300 Кбайт каждый содержится в подкаталоге Каталог 2 каталога Num-12? В ответе укажите только число.</p>",
+      "files": [
+        {
+          "name": "Открыть папку Num-12",
+          "path": "https://drive.google.com/drive/folders/1FXQd3Zk2aAJEIE5XzXrqvLodBNJMTWSC"
+        }
+      ],
+      "answer": {
+        "type": "short",
+        "accepted": [
+          "19"
+        ]
+      }
+    },
+    "13-1-task-1": {
+      "title": "Задание № 13.1 — задача 1",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Капибара». В презентации должны содержаться краткие иллюстрированные сведения о внешнем виде, ареале обитания, образе жизни и рационе капибар. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-1-7.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-1-7.webp\" width=\"1122\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/1ij3p9tp-BNwrY6RGFjSo5zZ6vsVv50wG"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-1-task-2": {
+      "title": "Задание № 13.1 — задача 2",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Тигры». В презентации должны содержаться краткие иллюстрированные сведения об истории изучения, внешнем виде и распространении тигров. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-2-7.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-2-7.webp\" width=\"1122\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/1Zi8GUZlwSURCqXHpy7QB3-n-ORNnHaQd"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-1-task-3": {
+      "title": "Задание № 13.1 — задача 3",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Пантера». В презентации должны содержаться краткие иллюстрированные сведения о внешнем описании, питании и ареале пантер. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-3-6.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-3-6.webp\" width=\"1122\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/1KthpwMnAUXWCBpQmXkS5cOGyQWGfLK1K"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-1-task-4": {
+      "title": "Задание № 13.1 — задача 4",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Фиалка». В презентации должны содержаться краткие иллюстрированные сведения о внешнем виде, сортах и особенностях развития фиалок. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-4-6.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-4-6.webp\" width=\"1122\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/1cmtcEOKR_nWBvhkoMJ4o6z6YEy8EAkcA"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-1-task-5": {
+      "title": "Задание № 13.1 — задача 5",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Тополь». В презентации должны содержаться краткие иллюстрированные сведения о внешнем описании, видах тополей. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-5-6.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-5-6.webp\" width=\"1122\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/1EV9JxHpmhLfe4bQvVngs-jdher_hlnE5"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-1-task-6": {
+      "title": "Задание № 13.1 — задача 6",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Дикие кошки». В презентации должны содержаться краткие иллюстрированные сведения о внешнем описании, питании и ареале диких кошек. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-6-6.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-6-6.webp\" width=\"1122\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/1jyTWdeH3rCMYgZe09pF4mRUwUm3ZqiPT"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-1-task-7": {
+      "title": "Задание № 13.1 — задача 7",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Морская камбала». В презентации должны содержаться краткие иллюстрированные сведения об ареале и описание морской камбалы. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-7-6.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-7-6.webp\" width=\"1122\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/1tzX9vgwQRgFX9csD2EGpRwYiZBGE_Zlc"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-1-task-8": {
+      "title": "Задание № 13.1 — задача 8",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Грач». В презентации должны содержаться краткие иллюстрированные сведения о внешнем виде, ареале обитания, образе жизни и рационе грачей. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-8-6.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-8-6.webp\" width=\"1122\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/1Js_CYsV-uhE927kc95HFi1JK5xVAeszu"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-1-task-9": {
+      "title": "Задание № 13.1 — задача 9",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Тунцы». В презентации должны содержаться краткие иллюстрированные сведения о внешнем виде, биологии и взаимодействии с человеком у тунцов. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-9-6.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-9-6.webp\" width=\"1121\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/1u0QGYyq13ADb1r4csjWcCtUpsSx4d-QF"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-1-task-10": {
+      "title": "Задание № 13.1 — задача 10",
+      "body": "<p>Используя информацию и иллюстративный материал, содержащийся в каталоге Num-13, создайте презентацию из трёх слайдов на тему «Белки». В презентации должны содержаться краткие иллюстрированные сведения о внешнем виде, ареале обитания, образе жизни и рационе белок. Все слайды должны быть выполнены в едином стиле, каждый слайд должен быть озаглавлен.</p><p>Презентацию сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в формате *.odp.</p><p>Требования к оформлению работы</p><p>Ровно три слайда без анимации. Параметры слайда: экран (16:9), ориентация альбомная.</p><p>Содержание, структура, форматирование шрифта и размещение изображений на слайдах:</p><p>первый слайд – титульный слайд с названием презентации и информацией об авторе (идентификационный номер или КИМ);</p><p>второй слайд – основная информация в соответствии с заданием;</p><p>третий слайд – дополнительная информация по теме презентации.</p><p>На макетах слайдов существенным является наличие всех объектов, включая заголовки, их взаимное расположение. Выравнивание объектов, ориентация изображений выполняются произвольно в соответствии с замыслом автора работы и служат наилучшему раскрытию темы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-1-task-10-6.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Макеты слайдов\"><img src=\"preparation/assets/oge/13-1-task-10-6.webp\" width=\"1121\" height=\"244\" loading=\"lazy\" alt=\"Макеты слайдов\"></a></figure><p>В презентации должен использоваться единый тип шрифта.</p><p>Размер шрифта для названия презентации на титульном слайде – 40 пунктов, для подзаголовка на титульном слайде и заголовков слайдов – 24 пункта, для подзаголовков на втором и третьем слайдах и для основного текстов – 20 пунктов.</p><p>Текст не должен перекрывать основные изображения и сливаться с фоном.</p>",
+      "files": [
+        {
+          "name": "Открыть материалы для презентации",
+          "path": "https://drive.google.com/drive/folders/18LDsmXRy2x5YnNeWYSfOXs7G_WgsTk3c"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Проверьте содержание и число слайдов, положение объектов по макетам, единый стиль, размеры шрифта и формат файла.</p>"
+      }
+    },
+    "13-2-task-1": {
+      "title": "Задание № 13.2 — задача 1",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть набран шрифтом размером 14 пунктов обычного начертания. Отступ первой строки абзацев основного текста – 1 см. Расстояние между строками текста не менее одинарного, но не более полуторного междустрочного интервала. Основной текст выровнен по ширине. Текст в ячейке первой строки таблицы выровнен по центру вертикали, в остальных ячейках – по левому краю. Ширина таблицы совпадает с шириной основного текста. Интервалы между заголовком текста, абзацами текста и таблицей не менее 12 пунктов, но не более 24 пунктов.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размеров страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца.</p><p>Текст сохраните в файле, имя которого Вам сообщат организаторы. Файл ответа необходимо сохранить в одном из следующих форматов: *.odt, или *.doc, или *.docx.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-1-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-1-1.webp\" width=\"858\" height=\"745\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "13-2-task-2": {
+      "title": "Задание № 13.2 — задача 2",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, точно воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть набран шрифтом размером 14 пунктов обычного начертания. Отступ первой строки первого абзаца основного текста – 1,25 см. Расстояние между строками текста не менее высоты одинарного, но не более полуторного междустрочного интервала. Основной текст выровнен по ширине; заголовок и текст в ячейках второго столбца таблицы – по центру. Текст в ячейках первого столбца таблицы, кроме заголовка, выровнен по левому краю. В основном тексте и таблице есть слова, выделенные полужирным шрифтом и курсивом или подчёркиванием. Ширина таблицы меньше ширины основного текста. Таблица выровнена на странице по центру горизонтали. Интервалы между заголовком текста, абзацами текста и таблицей не менее 12 пунктов, но не более 24 пунктов.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размеров страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца.</p><p>Текст сохраните в файле, имя которого Вам сообщат организаторы. Файл ответа необходимо сохранить в одном из следующих форматов: *.odt, или *.doc, или *.docx.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-2-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-2-1.webp\" width=\"783\" height=\"838\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "13-2-task-3": {
+      "title": "Задание № 13.2 — задача 3",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, точно воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть написан шрифтом размером 13 пунктов. Междустрочный интервал больше одинарного, но не более полуторного. Основной текст выровнен по ширине, и первая строка абзаца имеет отступ в 1,5 см. Расстояние от основного текста до заголовка – 13 пт. В тексте есть слова, выделенные жирным шрифтом, курсивом и подчёркиванием. Ширина таблицы должна быть меньше основного текста. Текст основных ячеек таблицы должен быть выровнен по центру вертикали.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размера страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца. Текст сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в одном из следующих форматов: *.odt, или *.doc, или *.docx.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-3-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-3-1.webp\" width=\"1011\" height=\"660\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "13-2-task-4": {
+      "title": "Задание № 13.2 — задача 4",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, точно воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть написан шрифтом размером 14 пунктов. Основной текст выровнен по ширине, и первая строка абзаца имеет отступ в 1 см. В тексте есть слова, выделенные жирным шрифтом, курсивом и подчеркиванием. Таблица выровнена на странице по центру горизонтали. Интервалы между заголовком текста, абзацами текста и таблицей не менее 12 пунктов, но не более 24 пунктов.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размера страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца. Текст сохраните в файле, имя которого Вам сообщат организаторы экзамена. Файл ответа необходимо сохранить в одном из следующих форматов: *.odt, или *.doc, или *.docx.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-4-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-4-1.webp\" width=\"936\" height=\"476\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "13-2-task-5": {
+      "title": "Задание № 13.2 — задача 5",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, точно воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть написан шрифтом размером 14 пунктов. Основной текст выровнен по ширине, и первая строка абзаца имеет отступ в 1,2 см. В тексте есть слова, выделенные жирным шрифтом, курсивом и подчёркиванием. Расстояние между строками текста не менее высоты одинарного, но не более полуторного междустрочного интервала. Заголовок и текст в ячейках второго столбца таблицы выровнены по центру. Текст в ячейках первого столбца таблицы, кроме заголовка, выровнен по левому краю. Ширина таблицы меньше ширины основного текста. Таблица выровнена на странице по центру горизонтали. Интервалы между заголовком текста, абзацами текста и таблицей не менее 12 пунктов, но не более 24 пунктов.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размера страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца. Файл ответа необходимо сохранить в одном из следующих форматов: *.odt, или *.doc, или *.docx.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-5-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-5-1.webp\" width=\"1030\" height=\"539\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "13-2-task-6": {
+      "title": "Задание № 13.2 — задача 6",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, точно воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть написан шрифтом размером 14 пунктов. Основной текст выровнен по ширине, и первая строка абзаца имеет отступ в 1 см. В тексте есть слова, выделенные жирным шрифтом, курсивом и подчёркиванием. Расстояние между строками текста не менее высоты одинарного, но не более полуторного междустрочного интервала. Заголовок и текст в ячейках второго столбца таблицы выровнены по центру вертикали и горизонтали. Текст в ячейках первого столбца таблицы, кроме заголовка, выровнен по левому краю. Ширина таблицы меньше ширины основного текста. Таблица выровнена на странице по центру горизонтали. Интервалы между заголовком текста, абзацами текста и таблицей не менее 12 пунктов, но не более 24 пунктов.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размера страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца. Файл ответа необходимо сохранить в одном из следующих форматов: *.odt, или *.doc, или *.docx.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-6-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-6-1.webp\" width=\"928\" height=\"486\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "13-2-task-7": {
+      "title": "Задание № 13.2 — задача 7",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, точно воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть написан шрифтом размером 14 пунктов. Основной текст выровнен по ширине, и первая строка абзаца имеет отступ в 2 см. В тексте есть слова, выделенные жирным шрифтом, курсивом и подчёркиванием. Расстояние между строками текста не менее высоты одинарного, но не более полуторного междустрочного интервала. Заголовок и текст в ячейках второго столбца таблицы выровнены по центру вертикали и горизонтали. Текст в ячейках первого столбца таблицы, кроме заголовка, выровнен по левому краю. Ширина таблицы меньше ширины основного текста. Таблица выровнена на странице по центру горизонтали. Интервалы между заголовком текста, абзацами текста и таблицей не менее 12 пунктов, но не более 24 пунктов.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размера страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца. Файл ответа необходимо сохранить в одном из следующих форматов: *.odt, или *.doc, или *.docx.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-7-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-7-1.webp\" width=\"923\" height=\"412\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "13-2-task-8": {
+      "title": "Задание № 13.2 — задача 8",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, точно воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть написан шрифтом размером 15 пунктов. Основной текст выровнен по ширине, и первая строка абзаца имеет отступ в 0,75 см. В тексте есть слова, выделенные жирным шрифтом, курсивом и подчёркиванием. Расстояние между строками текста не менее высоты одинарного, но не более полуторного междустрочного интервала. Заголовок и текст в ячейках второго столбца таблицы выровнены по центру вертикали и горизонтали. Текст в ячейках первого столбца таблицы, кроме заголовка, выровнен по левому краю. Ширина таблицы меньше ширины основного текста. Таблица выровнена на странице по центру горизонтали. Интервалы между заголовком текста, абзацами текста и таблицей ровно 16 пт.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размера страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца. Файл ответа необходимо сохранить в одном из следующих форматов: *.odt, или *.doc, или *.docx.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-8-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-8-1.webp\" width=\"945\" height=\"414\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "13-2-task-9": {
+      "title": "Задание № 13.2 — задача 9",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, точно воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть набран шрифтом размером 16 пунктов обычного начертания. Отступ первой строки абзацев основного текста – 2 см. Расстояние между строками текста не менее одинарного, но не более полуторного междустрочного интервала. Основной текст выровнен по ширине; заголовок текста, текст в ячейках первой и седьмой строк таблицы, первого столбца таблицы – по центру; в ячейках второго столбца –выравнивание по левому краю. Во всех ячейках таблицы применено вертикальное выравнивание по центру. Ширина таблицы меньше ширины основного текста. Таблица выровнена на странице по центру горизонтали. Интервалы между заголовком текста, абзацами текста и таблицей более 18 пунктов, но менее 21 пункта.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размеров страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца.</p><p>Текст сохраните в файле, имя которого Вам сообщат организаторы. Файл ответа необходимо сохранить в одном из следующих форматов: *.odt, или *.doc, или *.docx.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-9-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-9-1.webp\" width=\"1004\" height=\"686\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "13-2-task-10": {
+      "title": "Задание № 13.2 — задача 10",
+      "body": "<p>Создайте в текстовом редакторе документ и напишите в нём следующий текст, точно воспроизведя всё оформление текста, имеющееся в образце.</p><p>Данный текст должен быть написан шрифтом размером 14 пунктов. Основной текст выровнен по ширине, и первая строка абзаца имеет отступ в 1 см. В тексте есть слова, выделенные жирным шрифтом, курсивом и подчеркиванием. Междустрочный интервал не менее одинарного, но не более полуторного. Интервал между текстом и таблицей 0 пт.</p><p>При этом допустимо, чтобы ширина Вашего текста отличалась от ширины текста в примере, поскольку ширина текста зависит от размера страницы и полей. В этом случае разбиение текста на строки должно соответствовать стандартной ширине абзаца. Текст сохраните в файле, имя которого Вам сообщат организаторы экзамена.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/13-2-task-10-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Образец оформления документа\"><img src=\"preparation/assets/oge/13-2-task-10-1.webp\" width=\"908\" height=\"438\" loading=\"lazy\" alt=\"Образец оформления документа\"></a></figure>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сравните текст, таблицу и оформление с образцом. Проверьте размер шрифта, выравнивание, отступы и интервалы по условию.</p>"
+      }
+    },
+    "14-task-1": {
+      "title": "Задание № 14 — задача 1",
+      "body": "<p>Электронная таблица TAB_0 содержит информацию о результатах спортивных соревнований: ученик, пол, год рождения, результаты бега на 1000 м и на 30 м, прыжок в длину. На фрагменте ниже приведены первые строки данной таблицы:</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-1-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-1-1.webp\" width=\"830\" height=\"308\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, ответьте на два вопроса и выполните задание:</p><ol><li>Сколько девочек 2002 года рождения получили результат в прыжке в длину более 180 см? Ответ запишите в ячейку H2.</li><li>Определите средний показатель в прыжках в длину у тех детей, которые имеют показатель выше общего среднего показателя. Ответ запишите в ячейку H3. В ответе укажи только целую часть, без учета округления.</li><li>Постройте круговую диаграмму, отображающую соотношение средних показателей девочек по бегу на 1000 м и 30 м. Левый верхний угол диаграммы разместите вблизи ячейки G6.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_0.xlsx",
+          "path": "preparation/assets/oge/TAB_0.xlsx"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>6</li><li>201</li><li>4,361:4,708</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "14-task-2": {
+      "title": "Задание № 14 — задача 2",
+      "body": "<p>В электронную таблицу TAB_1 занесли результаты анонимного тестирования. Все участники набирали баллы для левой и правой руки.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-2-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-2-1.webp\" width=\"989\" height=\"191\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, ответьте на два вопроса и выполните задание:</p><ol><li>Каков средний показатель для правой руки у мужчин? Ответ на этот вопрос с точностью до одного знака после запятой запишите в ячейку G2 таблицы.</li><li>У скольких женщин показатель для левой руки больше показателя для правой руки? Ответ на этот вопрос запишите в ячейку G3 таблицы.</li><li>Постройте круговую диаграмму, отображающую соотношение количества пенсионеров, студентов и служащих. Разместите диаграмму вблизи ячейки G6.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_1.xls",
+          "path": "preparation/assets/oge/TAB_1.xls"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>53,5</li><li>164</li><li>297:507:196</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "14-task-3": {
+      "title": "Задание № 14 — задача 3",
+      "body": "<p>В электронную таблицу TAB_1 занесли результаты анонимного тестирования. Все участники набирали баллы для левой и правой руки.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-3-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-3-1.webp\" width=\"989\" height=\"191\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, ответьте на два вопроса и выполните задание:</p><ol><li>У скольких участников тестирования разница между показателями для левой и правой руки по модулю больше или равна 5? Ответ на этот вопрос запишите в ячейку H2 таблицы.</li><li>Какова разница между максимальным и минимальным показателями для правой руки? Ответ на этот вопрос запишите в ячейку H3 таблицы.</li><li>На сколько баллов отличается средний показатель для левой руки у студентов от среднего показателя для левой руки среди всех участников? Ответ запишите в H4 с точностью не менее двух знаков после запятой.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_1.xls",
+          "path": "preparation/assets/oge/TAB_1.xls"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>809</li><li>49</li><li>0,38</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "14-task-4": {
+      "title": "Задание № 14 — задача 4",
+      "body": "<p>Электронная таблица TAB_3 содержит данные о проверке знаний учеников по некоторым предметам. На фрагменте ниже приведены первые строки данной таблицы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-4-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-4-1.webp\" width=\"749\" height=\"220\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, выполните три задания:</p><ol><li>Найдите максимальный номер ученика, который набрал по предмету менее 34 баллов. Ответ запишите в ячейку H2.</li><li>Определите средний балл у учеников, школы которых имеют двузначный номер. Ответ запишите в ячейку H3 с точностью не менее двух знаков после запятой.</li><li>Постройте круговую диаграмму, отображающую соотношение учеников, набравших 80, 100 и 150 баллов. Левый верхний угол диаграммы разместите вблизи ячейки G6.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_3.xlsx",
+          "path": "preparation/assets/oge/TAB_3.xlsx"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>490</li><li>127,35</li><li>15:32:14</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "14-task-5": {
+      "title": "Задание № 14 — задача 5",
+      "body": "<p>Электронная таблица TAB_0 содержит информацию о результатах спортивных соревнований: ученик, пол, год рождения, результаты бега на 1000 м и на 30 м, прыжок в длину. На фрагменте ниже приведены первые строки данной таблицы:</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-5-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-5-1.webp\" width=\"830\" height=\"308\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, ответьте на два вопроса и выполните задание:</p><ol><li>Сколько учеников получили результат в беге на 1000 м ниже среднего показателя? Ответ запишите в ячейку H2.</li><li>Определите средний показатель в беге на 30 м у мальчиков. Ответ запишите в ячейку H3. В ответе укажите только целую часть, без учета округления.</li><li>Постройте круговую диаграмму, отображающую соотношение количества девочек 2001, 2002, 2003 годов рождения. Левый верхний угол диаграммы разместите вблизи ячейки G6.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_0.xlsx",
+          "path": "preparation/assets/oge/TAB_0.xlsx"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>20</li><li>5</li><li>9:7:4</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "14-task-6": {
+      "title": "Задание № 14 — задача 6",
+      "body": "<p>Электронная таблица TAB_3 содержит данные о проверке знаний учеников по некоторым предметам. На фрагменте ниже приведены первые строки данной таблицы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-6-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-6-1.webp\" width=\"749\" height=\"219\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, выполните три задания:</p><ol><li>Найдите количество учеников, которые сдавали Информатику и номера школ которых являются однозначными числами. Ответ запишите в ячейку H2.</li><li>Определите средний балл у учеников, которые сдавали математику или информатику. Ответ запишите в ячейку H3. В ответе укажи только целую часть, без учета округления.</li><li>Постройте круговую диаграмму, отображающую соотношение учеников из школ с номерами 1, 5 и 20. Левый верхний угол диаграммы разместите вблизи ячейки G6.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_3.xlsx",
+          "path": "preparation/assets/oge/TAB_3.xlsx"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>5</li><li>130</li><li>1:1:16</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "14-task-7": {
+      "title": "Задание № 14 — задача 7",
+      "body": "<p>Электронная таблица TAB_2 содержит данные о проверке знаний учеников по предметам, физика, биология и химия. На фрагменте ниже приведены первые строки данной таблицы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-7-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-7-1.webp\" width=\"889\" height=\"211\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, ответьте на два вопроса и выполните задание:</p><ol><li>Найдите количество учеников из 29 школы, которые набрали по физике больше 220 баллов. Ответ запишите в ячейку H2.</li><li>Определите средний балл учеников по биологии из 90 школы. Ответ запишите в ячейку H3. В ответе укажи только целую часть, без учёта округления.</li><li>Постройте круговую диаграмму, отображающую соотношение учеников, набравших ровно 90, 100 и 200 баллов по биологии. Левый верхний угол диаграммы разместите вблизи ячейки G6.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_2.xlsx",
+          "path": "preparation/assets/oge/TAB_2.xlsx"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>1</li><li>101</li><li>10:32:25</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "14-task-8": {
+      "title": "Задание № 14 — задача 8",
+      "body": "<p>Электронная таблица TAB_2 содержит данные о проверке знаний учеников по предметам, физика, биология и химия. На фрагменте ниже приведены первые строки данной таблицы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-8-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-8-1.webp\" width=\"889\" height=\"212\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, ответьте на два вопроса и выполните задание:</p><ol><li>Найдите количество учеников из 24 школы, которые набрали по физике больше баллов, чем по химии? Ответ запишите в ячейку H2.</li><li>Определите средний балл учеников по физике из 26 школы. Ответ запишите в ячейку H3. В ответе укажи только целую часть, без учета округления.</li><li>Постройте круговую диаграмму, отображающую соотношение количества учеников из 90, 34 и 22 школ. Левый верхний угол диаграммы разместите вблизи ячейки G6.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_2.xlsx",
+          "path": "preparation/assets/oge/TAB_2.xlsx"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>4</li><li>126</li><li>6:10:3</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "14-task-9": {
+      "title": "Задание № 14 — задача 9",
+      "body": "<p>Электронная таблица TAB_2 содержит данные о проверке знаний учеников по предметам, физика, биология и химия. На фрагменте ниже приведены первые строки данной таблицы.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-9-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-9-1.webp\" width=\"889\" height=\"212\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, ответьте на два вопроса и выполните задание:</p><ol><li>Найдите количество учеников из 40 школы, которые в сумме по химии и биологии набрали больше 300 баллов? Ответ запишите в ячейку H2.</li><li>Определите средний балл учеников по биологии из 9 школы и 99 школы. Ответ запишите в ячейку H3 с точностью не менее двух знаков после запятой.</li><li>Постройте круговую диаграмму, отображающую соотношение учеников, набравших максимальное количество баллов (300) по биологии, химии и физике. Левый верхний угол диаграммы разместите вблизи ячейки G6.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_2.xlsx",
+          "path": "preparation/assets/oge/TAB_2.xlsx"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>4</li><li>151,14</li><li>29:2:0</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "14-task-10": {
+      "title": "Задание № 14 — задача 10",
+      "body": "<p>Электронная таблица TAB_4 содержит данные о содержании минеральных веществ в различных блюдах разной массы порции: наименование блюда, масса порции, минеральные вещества – кальций, фосфор, магний, железо. На фрагменте ниже приведены первые строки данной таблицы.</p><p>Столбец А содержит название блюда. Столбец B содержит массу порции. Столбцы C, D, E, F содержат количество мг в порции минеральных веществ: кальция, фосфора, магния, железа соответственно. В таблице содержится информация о 100 наименованиях блюд.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/14-task-10-1.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Первые строки электронной таблицы\"><img src=\"preparation/assets/oge/14-task-10-1.webp\" width=\"835\" height=\"302\" loading=\"lazy\" alt=\"Первые строки электронной таблицы\"></a></figure><p>На основании данных, содержащихся в таблице, выполните три задания:</p><ol><li>Сколько блюд содержат более 1 мг кальция в 1 г порции? Ответ запишите в ячейку H2.</li><li>Определите среднее количество минерального вещества фосфора в порциях более 100 г. Ответ запишите в ячейку H3. В ответе укажи только целую часть, без учета округления.</li><li>Постройте круговую диаграмму, отображающую соотношение количества блюд, содержащих более 50 мг кальция, фосфора, магния. Левый верхний угол диаграммы разместите вблизи ячейки G6.</li></ol>",
+      "files": [
+        {
+          "name": "TAB_4.xlsx",
+          "path": "preparation/assets/oge/TAB_4.xlsx"
+        }
+      ],
+      "answer": {
+        "type": "manual",
+        "criteria": "<ol><li>11</li><li>80</li><li>31:52:4</li></ol><p>Сверьте размещение результатов и вид диаграммы с условием.</p>"
+      }
+    },
+    "15-task-1": {
+      "title": "Задание № 15 — задача 1",
+      "body": "<p>На бесконечном поле есть горизонтальная и вертикальная стены. Правый конец горизонтальной стены соединен с верхним концом вертикальной стены. Длины стен неизвестны. В каждой стене есть ровно один проход, точное место прохода и его ширина неизвестны. Робот находится в клетке, расположенной непосредственно под горизонтальной стеной у её левого конца.</p><p>Напишите для Робота алгоритм, закрашивающий все клетки, расположенные непосредственно ниже горизонтальной стены и левее вертикальной стены. Проходы должны остаться незакрашенными.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-1-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-1-3.webp\" width=\"860\" height=\"362\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Конечное расположение Робота может быть произвольным. Алгоритм должен решать задачу для любого допустимого расположения стен и любого расположения и размера прохода внутри стены. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "15-task-2": {
+      "title": "Задание № 15 — задача 2",
+      "body": "<p>На бесконечном поле есть горизонтальная и вертикальная стены. Левый конец горизонтальной стены соединён с нижним концом вертикальной стены. Длины стен неизвестны. В каждой стене есть ровно один проход, точное место прохода и его ширина неизвестны. Робот находится в клетке, расположенной непосредственно рядом с вертикальной стеной слева от неё и у её верхнего конца.</p><p>Напишите для Робота алгоритм, закрашивающий все клетки, расположенные непосредственно левее верхней части вертикальной стены над проходом, правее нижней её части под проходом, выше левой части горизонтальной стены до прохода и ниже правой её части после прохода. Проходы оставить незакрашенными.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-2-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-2-3.webp\" width=\"858\" height=\"362\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Конечное расположение Робота может быть произвольным. Алгоритм должен решать задачу для любого допустимого расположения стен и любого расположения и размера прохода внутри стены. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "15-task-3": {
+      "title": "Задание № 15 — задача 3",
+      "body": "<p>На бесконечном поле имеются две горизонтальных стены, соединенных лестницей. Верхняя стена бесконечно продолжается влево, нижняя – вправо. Количество ступеней лестницы неизвестно. Высота каждой ступени 2 клетки, ширина – 3 клетки. Робот находится на нижней горизонтальной стене, правее лестницы.</p><p>Напишите для Робота алгоритм, закрашивающий клетки, расположенные рядом с вертикальной частью каждой ступени. Требуется закрасить только клетки, удовлетворяющие данному условию.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-3-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-3-3.webp\" width=\"1376\" height=\"361\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Конечное расположение Робота может быть произвольным. Алгоритм должен решать задачу для любого допустимого количества ступеней внутри прямоугольного поля. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "15-task-4": {
+      "title": "Задание № 15 — задача 4",
+      "body": "<p>На бесконечном поле имеются 4 стены, расположенные в форме прямоугольника. Длины стен неизвестны. Робот находится в клетке, расположенной в левом верхнем углу прямоугольника.</p><p>Напишите для Робота алгоритм, закрашивающий все клетки, расположенные с внутренней стороны верхней и нижней стен. Конечное расположение Робота может быть произвольным. Алгоритм должен решать задачу для любого допустимого расположения стен и любого расположения и размера прохода внутри стены.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-4-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-4-3.webp\" width=\"713\" height=\"414\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Конечное расположение Робота может быть произвольным. Алгоритм должен решать задачу для любого допустимого расположения стен внутри прямоугольного поля. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "15-task-5": {
+      "title": "Задание № 15 — задача 5",
+      "body": "<p>На бесконечном поле есть две горизонтальные стены (их длины неизвестны), соединённые лестницей размером 1 x 1 клетка. Сначала лестница идёт вниз слева направо, потом поднимается вверх. Количество ступеней неизвестно. Робот находится в клетке, расположенной над правым концом левой горизонтальной стены, перед спуском.</p><p>Напишите для Робота алгоритм, закрашивающий все клетки, расположенные непосредственно над лестницей (см. пример).</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-5-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-5-3.webp\" width=\"1186\" height=\"323\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Конечное расположение Робота может быть произвольным. Алгоритм должен решать задачу для любого допустимого количества ступеней внутри прямоугольного поля. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "15-task-6": {
+      "title": "Задание № 15 — задача 6",
+      "body": "<p>На бесконечном поле есть вертикальный коридор шириной в 1 клетку неизвестной длины. Робот находится в самой нижней клетке внутри этого коридора. Напишите для Робота алгоритм, закрашивающий все клетки внутри коридора и возвращающий Робота в исходную позицию.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-6-2.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-6-2.webp\" width=\"701\" height=\"347\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Алгоритм должен решать задачу для любой допустимой длины данного прохода. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "15-task-7": {
+      "title": "Задание № 15 — задача 7",
+      "body": "<p>На бесконечном поле есть вертикальная стена и три примыкающих справа горизонтальных стены одинаковой длины (по форме буквы Е). Длины стен неизвестны. Робот находится в клетке, расположенной слева от нижнего конца вертикальной стены.</p><p>Напишите для Робота алгоритм, закрашивающий все клетки, параллельные вертикальной стене, расположенные на одну клетку правее горизонтальных стен.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-7-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-7-3.webp\" width=\"814\" height=\"362\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Конечное расположение Робота может быть произвольным. Алгоритм должен решать задачу для любого допустимого расположения стен внутри прямоугольного поля. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "15-task-8": {
+      "title": "Задание № 15 — задача 8",
+      "body": "<p>На бесконечном поле имеются две одинаковые вертикальные стены и одна горизонтальная, соединяющая верхние концы стен (по форме буквы П). Длины стен неизвестны. Робот находится в одной из клеток, расположенных между вертикальных стен.</p><p>Напишите для Робота алгоритм, закрашивающий все клетки, расположенные выше горизонтальной стены непосредственно над ней.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-8-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-8-3.webp\" width=\"829\" height=\"409\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Конечное расположение Робота может быть произвольным. Алгоритм должен решать задачу для любого допустимого расположения стен внутри прямоугольного поля. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "15-task-9": {
+      "title": "Задание № 15 — задача 9",
+      "body": "<p>На бесконечном поле имеется лестница. Высота каждой ступени — одна клетка, ширина — три клетки. Сначала лестница слева направо поднимается вверх, затем спускается вниз. Робот находится в левой клетке нижней ступеньки лестницы. Количество ступеней неизвестно.</p><p>Напишите для Робота алгоритм, закрашивающий все клетки, расположенные непосредственно над ступенями лестницы. Требуется закрасить только клетки, удовлетворяющие данному условию.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-9-3.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-9-3.webp\" width=\"1406\" height=\"321\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Конечное расположение Робота может быть произвольным. Алгоритм должен решать задачу для любого допустимого количества ступеней внутри прямоугольного поля. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "15-task-10": {
+      "title": "Задание № 15 — задача 10",
+      "body": "<p>На бесконечном поле имеется стена, состоящая из 5 последовательных отрезков, расположенных змейкой: вправо, вниз, влево, вниз, вправо. Длины отрезков неизвестны. Робот находится в клетке, расположенной снизу от левого края первой горизонтальной стены.</p><p>Напишите для Робота алгоритм, закрашивающий все клетки, расположенные ниже первого и левее второго отрезков стены и левее четвёртого и ниже пятого отрезков, и угловую клетку. В завершение алгоритма, Робот должен возвращаться в исходную позицию.</p><figure class=\"preparation-figure\"><a href=\"preparation/assets/oge/15-task-10-4.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Открыть крупнее: Схема стен и положения Робота\"><img src=\"preparation/assets/oge/15-task-10-4.webp\" width=\"722\" height=\"414\" loading=\"lazy\" alt=\"Схема стен и положения Робота\"></a></figure><p>Алгоритм должен решать задачу для любого допустимого расположения стен внутри прямоугольного поля. При исполнении алгоритма Робот не должен разрушиться, выполнение алгоритма должно завершиться.</p><p>Алгоритм может быть выполнен в среде формального исполнителя или записан в текстовом редакторе. Сохраните алгоритм в формате программы Кумир или в текстовом файле. Название файла и каталог для сохранения Вам сообщат организаторы экзамена.</p>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Запустите алгоритм на полях с разной допустимой геометрией. Робот должен закрасить ровно указанные клетки, завершить работу без столкновений и выполнить требование к конечной позиции.</p>"
+      }
+    },
+    "16-task-1": {
+      "title": "Задание № 16 — задача 1",
+      "body": "<p>Напишите программу, которая в последовательности натуральных чисел определяет количество трёхзначных чисел, кратных 3, но не кратных 7. Программа получает на вход количество чисел, а затем сами числа. Программа должна вывести одно число – количество трёхзначных чисел, кратных 3, но не кратных 7.</p><p>Количество чисел не превышает 1000. Введённые числа по модулю не превышают 30 000.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>4\n333\n441\n216\n500</pre></td><td><pre>2</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      }
+    },
+    "16-task-2": {
+      "title": "Задание № 16 — задача 2",
+      "body": "<p>Напишите программу, которая в последовательности натуральных чисел определяет разницу между средним арифметическим двузначных чисел, кратных 3 или оканчивающихся на 3, и их количеством. Программа получает на вход количество чисел, а затем сами числа. Программа должна вывести одно число – разницу среднего арифметического и количества двузначных чисел, кратных 3 или оканчивающихся на 3.</p><p>Количество чисел не превышает 1000. Введённые числа по модулю не превышают 30 000.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>5\n30\n33\n36\n12\n11</pre></td><td><pre>23.75</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      }
+    },
+    "16-task-3": {
+      "title": "Задание № 16 — задача 3",
+      "body": "<p>Напишите программу, которая в последовательности натуральных чисел находит среднее арифметическое чисел, кратных 7, или сообщает, что таких чисел нет (выводит «НЕТ»). Программа получает на вход натуральные числа, количество введённых чисел неизвестно, последовательность чисел заканчивается числом 0 (0 – признак окончания ввода, не входит в последовательность).</p><p>Количество чисел не превышает 100. Введённые числа не превышают 300.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>7\n84\n21\n55\n0</pre></td><td><pre>37.33</pre></td></tr><tr><td><pre>111\n11\n0</pre></td><td><pre>НЕТ</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      }
+    },
+    "16-task-4": {
+      "title": "Задание № 16 — задача 4",
+      "body": "<p>На выполнение ОГЭ по информатике отводится 2 часа и 30 минут. Программа получает на вход количество участников экзамена (1 ≤ N ≤ 100), затем для каждого участника вводится два числа: часы и минуты, за которые участник фактически закончил экзамен. Определите сколько участников успели закончить экзамен не более, чем за 1 час и 28 минут.</p><p>Программа принимает время участников в виде двух натуральных чисел, разделённых пробелом. Программа должна вывести одно число – количество участников, которые выполняли экзамен не дольше, чем 1 час и 28 минут.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>4\n1 55\n0 8\n2 29\n1 28</pre></td><td><pre>2</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      }
+    },
+    "16-task-5": {
+      "title": "Задание № 16 — задача 5",
+      "body": "<p>Напишите программу, которая в последовательности целых чисел определяет минимальное число, оканчивающееся на 2. Программа получает на вход количество чисел в последовательности, а затем сами числа. В последовательности всегда имеется число, оканчивающееся на 2.</p><p>Количество чисел не превышает 1000. Введённые числа по модулю не превышают 30 000.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>4\n12\n0\n-2\n2</pre></td><td><pre>-2</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      }
+    },
+    "16-task-6": {
+      "title": "Задание № 16 — задача 6",
+      "body": "<p>Напишите программу, которая для последовательности натуральных чисел определяет количество идущих непрерывно друг за другом от начала последовательности членов, которые в сумме дают минимальное число, превосходящее 840. Программа получает на вход количество чисел в последовательности, а затем сами числа. Сумма всех членов последовательности превосходит 840.</p><p>Количество чисел не превышает 1000. Введённые числа не превышают 30 000.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>7\n300\n500\n12\n400\n200\n100\n714</pre></td><td><pre>4</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      }
+    },
+    "16-task-7": {
+      "title": "Задание № 16 — задача 7",
+      "body": "<p>Напишите программу, которая в последовательности натуральных чисел определяет количество двузначных чисел, кратных 7 или оканчивающихся на 7. Программа получает на вход натуральные числа, количество введённых чисел неизвестно, последовательность чисел заканчивается числом 0 (0 – признак окончания ввода, не входит в последовательность). Программа должна вывести одно число – количество двузначных чисел, кратных 7 или оканчивающихся на 7.</p><p>Количество чисел не превышает 1000. Введённые числа не превышают 30 000.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>125\n97\n42\n15\n4\n0</pre></td><td><pre>2</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      }
+    },
+    "16-task-8": {
+      "title": "Задание № 16 — задача 8",
+      "body": "<p>На выполнение ОГЭ по информатике отводится 2 часа и 30 минут. Программа получает на вход количество участников экзамена (1 ≤ N ≤ 100), затем для каждого участника вводится два числа: часы и минуты, за которые участник фактически закончил экзамен. Определите среднее время выполнения экзамена данными участниками (без учёта округления, не считая дробную часть).</p><p>Программа принимает время участников в виде двух натуральных чисел, разделённых пробелом. Программа должна вывести два натуральных числа (часы и минуты) – среднее время выполнения экзамена участниками.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>4\n1 55\n0 8\n2 29\n1 28</pre></td><td><pre>1 30</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      }
+    },
+    "16-task-9": {
+      "title": "Задание № 16* — задача 9",
+      "body": "<p>Напишите программу, которая в последовательности натуральных чисел определяет сумму чисел, которые имеют нечётное количество единиц в системе счисления с основанием 7. Программа получает на вход количество чисел в последовательности, а затем сами (десятичные) числа.</p><p>В последовательности всегда имеется число, которое имеет нечётное количество единиц в семеричной системе счисления. Количество чисел не превышает 1000. Введённые числа не превышают 30 000.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>5\n57\n8\n466\n102\n49</pre></td><td><pre>572</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      },
+      "starred": true
+    },
+    "16-task-10": {
+      "title": "Задание № 16* — задача 10",
+      "body": "<p>Напишите программу, которая в последовательности натуральных чисел определяет порядковый номер наименьшего числа, имеющего наибольшее количество цифр 7 в своём восьмеричном представлении. Нумерация членов в последовательности начинается с единицы. Программа получает на вход количество чисел, а затем сами числа. Известно, что в последовательности найдётся хотя бы одно число, имеющее хотя бы одну цифру 7 в своём восьмеричном представлении.</p><p>Количество чисел не превышает 1000. Введённые числа не превышают 30 000.</p><div class=\"preparation-table\" tabindex=\"0\" role=\"region\" aria-label=\"Таблица к заданию\"><table><thead><tr><th scope=\"col\">Входные данные</th><th scope=\"col\">Выходные данные</th></tr></thead><tbody><tr><td><pre>4\n7\n127\n63\n55</pre></td><td><pre>3</pre></td></tr></tbody></table></div>",
+      "answer": {
+        "type": "manual",
+        "criteria": "<p>Сверьте вывод с примерами в условии и проверьте программу на граничных значениях.</p>"
+      },
+      "starred": true
+    }
+  },
   "variants": []
 }
