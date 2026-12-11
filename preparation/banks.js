@@ -3,7 +3,7 @@
 const preparation = (() => {
   const banks = [
     { title: 'ЕГЭ', grade: '11', path: '/ege', description: 'Задания по номерам и тренировочный вариант' },
-    { title: 'ОГЭ', grade: '9', path: '/oge', file: 'oge', description: 'Задания по номерам и тренировочные варианты' },
+    { title: 'ОГЭ', grade: '9', path: '/oge', file: 'oge', description: 'Задания по номерам' },
     { title: 'ВПР за 7 класс', grade: '7', path: '/vpr/7', file: 'vpr-7', description: 'Задания по темам и тренировочные работы' },
     { title: 'ВПР за 8 класс', grade: '8', path: '/vpr/8', file: 'vpr-8', description: 'Задания по темам и тренировочные работы' }
   ];
@@ -61,6 +61,12 @@ const preparation = (() => {
 
   function bankPage(bank, data, showVariants) {
     const { path, title, file } = bank;
+    if (file === 'oge' && !showVariants && data.sections.length) {
+      const numbers = data.sections.map(section => `<a class="exam" href="#${path}/sections/${section.id}">
+        <b>${safe(section.number.padStart(2, '0'))}</b><span class="exam-label"><span class="exam-name">${safe(section.title)}</span>
+        <small class="exam-count">${exerciseCountLabel(section.taskIds.length, false)}</small></span>${icon('arrow')}</a>`).join('');
+      return `${crumb([catalogCrumb, [title]])}<h1>Задания ОГЭ</h1><div class="exam-grid preparation-number-grid">${numbers}</div>`;
+    }
     const list = showVariants ? data.variants : data.sections;
     const mode = file === 'oge' ? 'По номерам' : 'По темам';
     const tab = (href, label, active) => `<a href="#${href}"${active ? ' aria-current="page"' : ''}>${label}</a>`;
@@ -93,9 +99,10 @@ const preparation = (() => {
 
   function taskCard(task, { inputId, label, inVariant = false }) {
     const { answer } = task;
-    const attachments = (task.files ?? []).map(({ name, path }) =>
-      `<a class="exercise-download" href="${safe(path)}" download="${safe(name)}">${icon('download')}<span>${safe(name)}</span></a>`
-    ).join('');
+    const attachments = (task.files ?? []).map(({ name, path }) => {
+      const attributes = path.startsWith('https://') ? 'target="_blank" rel="noopener"' : `download="${safe(name)}"`;
+      return `<a class="exercise-download" href="${safe(path)}" ${attributes}>${icon('download')}<span>${safe(name)}</span></a>`;
+    }).join('');
     const answerField = answer.type === 'short' ? `<div class="preparation-answer">
       <label for="${inputId}">Ответ</label><input id="${inputId}" name="${inputId}" autocomplete="off">
       <output for="${inputId}"></output></div>` : '';
@@ -106,14 +113,50 @@ const preparation = (() => {
       ${answerField}${answerDetails(answer, inVariant)}</article>`;
   }
 
+  function ogeNavigation(bank, data, section, id) {
+    const index = section.taskIds.indexOf(id);
+    const url = taskId => `#${bank.path}/tasks/${taskId}`;
+    const step = (taskId, direction, label) => taskId ?
+      `<a class="exercise-step ${direction}" href="${url(taskId)}" aria-label="${label}">${icon('arrow')}</a>` : '';
+    const choices = section.taskIds.map((taskId, position) =>
+      `<a href="${url(taskId)}" aria-label="Задача ${position + 1}"${position === index ? ' aria-current="page"' : ''}>${position + 1}</a>`
+    ).join('');
+    const controls = `<div class="exercise-controls">
+      <details class="exercise-selector"><summary>Задача ${index + 1} из ${section.taskIds.length}</summary>
+      <div class="exercise-index" aria-label="Выбор задачи">${choices}</div></details>
+      <div class="exercise-steps" aria-label="Соседние задачи">
+        ${step(section.taskIds[index - 1], 'previous', 'Предыдущая задача')}
+        ${step(section.taskIds[index + 1], 'next', 'Следующая задача')}
+      </div></div>`;
+    const sectionIndex = data.sections.indexOf(section);
+    const numberLink = (neighbor, direction) => {
+      if (!neighbor) return '';
+      const label = `Задание № ${safe(neighbor.number)}`;
+      return `<a class="${direction}" href="#${bank.path}/sections/${neighbor.id}">
+        ${direction === 'previous' ? `${icon('arrow')} ${label}` : `${label} ${icon('arrow')}`}</a>`;
+    };
+    const pager = `<nav class="exam-pager" aria-label="Соседние номера ОГЭ">
+      ${numberLink(data.sections[sectionIndex - 1], 'previous')}${numberLink(data.sections[sectionIndex + 1], 'next')}</nav>`;
+    return { controls, pager };
+  }
+
   function taskPage(bank, data, id) {
     const task = data.tasks[id];
     const section = data.sections.find(item => item.taskIds.includes(id));
     const trail = [catalogCrumb, [bank.title, `#${bank.path}`]];
-    if (section) trail.push([safe(section.title), `#${bank.path}/sections/${section.id}`]);
+    const isOgeTask = bank.file === 'oge' && section;
+    if (section && !isOgeTask) trail.push([safe(section.title), `#${bank.path}/sections/${section.id}`]);
     const card = taskCard(task, { inputId: 'practice-answer', label: 'Условие' });
     const content = task.answer.type === 'short' ? `<form data-task="${id}">${card}
       <button class="preparation-button" type="submit">Проверить ответ</button></form>` : card;
+    if (isOgeTask) {
+      const label = `Задание № ${safe(section.number)}`;
+      const mark = task.starred ? '*' : '';
+      const { controls, pager } = ogeNavigation(bank, data, section, id);
+      return `${crumb([...trail, [label]])}<div class="exam-task">
+        <div class="exam-task-heading"><p class="exam-subject">${label}${mark}</p><h1>${safe(section.title)}</h1></div>
+        ${controls}${content}${pager}</div>`;
+    }
     return `${crumb([...trail, [safe(task.title)]])}<div class="exam-task"><h1>${safe(task.title)}</h1>${content}</div>`;
   }
 
@@ -136,7 +179,10 @@ const preparation = (() => {
       if (collection === 'tasks' && Object.hasOwn(data.tasks, id)) return taskPage(bank, data, id);
       if (collection === 'sections') {
         const section = data.sections.find(item => item.id === id);
-        if (section) return sectionPage(bank, data, section);
+        if (section) {
+          if (bank.file === 'oge' && section.taskIds.length) return taskPage(bank, data, section.taskIds[0]);
+          return sectionPage(bank, data, section);
+        }
       }
       if (collection === 'variants') {
         const variant = data.variants.find(item => item.id === id);
@@ -147,13 +193,14 @@ const preparation = (() => {
       <a class="return" href="#${bank.path}">Вернуться к банку</a>`;
   }
 
-  function normalize(value) {
-    return value.trim().replace(/\s+/gu, ' ');
+  function normalize(value, ignoreCase) {
+    const trimmed = value.trim().replace(/\s+/gu, ' ');
+    return ignoreCase ? trimmed.toLocaleLowerCase('ru') : trimmed;
   }
 
   function check(input, answer) {
-    const value = normalize(input.value);
-    const correct = value !== '' && answer.accepted.some(expected => normalize(expected) === value);
+    const value = normalize(input.value, answer.ignoreCase);
+    const correct = value !== '' && answer.accepted.some(expected => normalize(expected, answer.ignoreCase) === value);
     input.parentElement.querySelector('output').textContent = correct ? 'Верно' : value ? 'Неверно' : 'Ответ пропущен';
     return correct;
   }
