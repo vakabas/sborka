@@ -1,0 +1,86 @@
+.preparation-class-link {
+  margin-bottom: 24px;
+}
+
+.preparation-class-link .portal {
+  min-height: 0;
+  width: fit-content;
+  max-width: 100%;
+  padding: 12px 18px;
+}
+
+.preparation-class-link .portal strong {
+  font-size: 1.1rem;
+}
+
+.preparation-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.preparation-tabs a {
+  border: 1px solid var(--line);
+}
+
+.preparation-variant {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+
+.preparation-variant .exercise-card {
+  width: 100%;
+  min-width: 0;
+}
+
+.preparation-answer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.preparation-answer input {
+  width: min(100%, 16rem);
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--muted);
+  border-radius: 8px;
+  background: #181b1e;
+  color: inherit;
+  font: inherit;
+}
+
+.preparation-button {
+  margin-top: 14px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1px solid #ffc09f;
+  border-radius: 8px;
+  background: #ffc09f;
+  color: #251b17;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.preparation-result:empty {
+  margin: 0;
+}
+
+@media (max-width: 440px) {
+  .header {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-block: 12px 8px;
+  }
+
+  .header nav {
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+  }
+}
