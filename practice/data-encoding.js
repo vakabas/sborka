@@ -123,7 +123,7 @@ const dataEncodingBank = (() => {
     sections: {
       text: {title: textTitle, tasks: textTasks},
       raster: {title: rasterTitle, tasks: raster, iconName: 'grid'},
-      sound: {title: soundTitle, tasks: sound}
+      sound: {title: soundTitle, tasks: sound, iconName: 'music'}
     }
   });
 })();

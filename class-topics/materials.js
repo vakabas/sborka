@@ -56,8 +56,8 @@ const classMaterials = {
       title: 'Кодирование данных',
       slides: 'files/class-10/05c-data-encoding.ppt',
       practice: '#/class/10/practice/data-encoding',
-      questions: [],
-      reports: []
+      groups: dataEncodingTopicGroups,
+      letteredReports: true
     },
     {
       id: 'logic',
