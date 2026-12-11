@@ -1,0 +1,81 @@
+.slides-page > .topic-links { margin-bottom: 20px; }
+.slides-viewer {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+}
+.slides-toolbar, .slides-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.slides-toolbar { gap: 8px 18px; padding: 10px; }
+.slides-tools-end { margin-inline-start: auto; }
+.slides-toolbar :is(button, input, a) {
+  box-sizing: border-box;
+  display: inline-grid;
+  place-items: center;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #2c3035;
+  color: var(--text);
+  font: inherit;
+  font-size: .85rem;
+  line-height: 1.2;
+}
+.slides-toolbar button { cursor: pointer; }
+.slides-toolbar :is(button, a):hover { background: #353a40; }
+.slides-toolbar :disabled { opacity: .46; cursor: default; }
+.slides-toolbar input { width: 3.2em; text-align: center; }
+.slides-toolbar [data-slide-count] { padding-inline: 3px; white-space: nowrap; }
+.slides-frame {
+  position: relative;
+  height: clamp(18rem, 66vh, 48rem);
+  border-top: 1px solid var(--line);
+  border-radius: 0 0 13px 13px;
+  background: #111417;
+}
+.slides-scroll {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  scrollbar-gutter: stable;
+  border-radius: inherit;
+}
+.slides-scroll:focus-visible { outline-offset: -3px; }
+.slides-scroll .pdfViewer.removePageBorders .page { margin: 0 auto 10px; }
+.slides-status, .slides-error {
+  position: relative;
+  padding: 16px;
+  background: var(--panel);
+  color: var(--text);
+}
+.slides-error a { text-decoration: underline; }
+.slides-dialog {
+  position: fixed;
+  inset: 0;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  background: var(--panel);
+  color: var(--text);
+}
+.slides-dialog .slides-viewer, .slides-viewer:fullscreen { height: 100%; border-radius: 0; }
+.slides-dialog .slides-frame, .slides-viewer:fullscreen .slides-frame { height: auto; border-radius: 0; }
+@media (max-width: 530px) {
+  .slides-tools-end { margin-inline-start: 0; }
+  .slides-toolbar :is(button, input, a) { min-height: 44px; }
+}
+@media (max-width: 350px) {
+  body:has(.slides-page) .header > nav a { padding-inline: 4px; }
+}

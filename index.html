@@ -226,6 +226,7 @@ main{padding-block:52px 72px}h1,h2,p{margin:0}h1{font-size:clamp(2.35rem,4.35vw,
   </style>
   <link rel="stylesheet" href="practice/bank.css">
   <link rel="stylesheet" href="class-topics/topics.css">
+  <link rel="stylesheet" href="class-topics/slides.css">
   <link rel="stylesheet" href="trainers/turtle.css">
   <link rel="stylesheet" href="trainers/ege-variant.css">
 </head>
@@ -556,6 +557,7 @@ function render(focus=false){
   else if(route==='/train/turtle'){html=crumb([['Тренажёры','#/train'],['Черепашка']])+turtleTrainer.page();tab='train';title='Черепашка';}
   else html='<h1>Страница не найдена</h1><a class="return" href="#/">Вернуться на главную</a>';
   main.innerHTML=html;document.title=title==='Главная'?'Сборка':title+' — Сборка';
+  classTopics.mount(main);
   if(route==='/train/turtle') turtleTrainer.mount(main);
   if(egeVariant.matches(route)) egeVariant.mount(main);
   document.querySelectorAll('header nav a[data-nav]').forEach(el=>{if(el.dataset.nav===tab)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
