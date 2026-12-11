@@ -1,10 +1,24 @@
-.variant-launchers, .variant-facts, .variant-actions, .variant-review-head {
+.variant-facts, .variant-actions, .variant-review-head {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
 }
-.variant-launchers { margin-top: 21px; }
+.variant-launchers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 650px;
+  margin-top: 21px;
+}
+.variant-group-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #ffc09f;
+  font-size: .88rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
 .variant-launch {
   display: inline-flex;
   align-items: center;
@@ -32,6 +46,7 @@
   background: #fff3db;
 }
 .variant-launch > .icon, .variant-primary .icon { width: 18px; height: 18px; }
+.variant-launch > .icon { margin-left: auto; }
 
 .variant-wrap { max-width: 910px; }
 .variant-wrap h1 { font-size: clamp(2.15rem, 5vw, 3.8rem); margin-bottom: 24px; }
@@ -170,8 +185,8 @@
 @media (max-width: 480px) {
   .variant-toolbar { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
   .variant-toolbar button { grid-column: 1 / -1; justify-self: start; }
-  .variant-launchers > a { width: 100%; }
-  .variant-launch > .icon { margin-left: auto; }
+  .variant-launch { padding: 10px 12px; }
+  .variant-launch-icon, .variant-launch > .icon { display: none; }
   .variant-share { grid-template-columns: minmax(0, 1fr); }
   .variant-share button { justify-self: start; }
   .variant-row summary, .variant-mark { gap: 7px; padding: 12px 9px; }
