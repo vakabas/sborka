@@ -74,5 +74,6 @@
   overflow-wrap: anywhere;
 }
 .topic-entries li + li { margin-top: 12px; }
+.topic-entries--lettered { list-style-type: exercise-letters; }
 .topic-entry-groups { display: grid; gap: 20px; }
 .topic-entry-groups h3 { margin: 0 0 10px; font-size: 1.05rem; }

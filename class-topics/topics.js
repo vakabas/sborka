@@ -50,8 +50,8 @@ const classTopics = (() => {
     </section>`;
   }
 
-  function entryList(entries, tag) {
-    return `<${tag} class="topic-entries">${entries.map(entry => `<li>${safe(entry)}</li>`).join('')}</${tag}>`;
+  function entryList(entries, tag, lettered) {
+    return `<${tag} class="topic-entries${lettered ? ' topic-entries--lettered' : ''}">${entries.map(entry => `<li>${safe(entry)}</li>`).join('')}</${tag}>`;
   }
 
   function page(route) {
@@ -66,11 +66,12 @@ const classTopics = (() => {
     const {label, empty, iconName = section, field = section} = sections[section];
     const entries = topic[field] ?? [];
     const groups = topic.groups?.[section];
-    const tag = section === 'reports' ? 'ul' : 'ol';
-    let content = entries.length ? entryList(entries, tag) : `<p class="empty">${empty}</p>`;
+    const lettered = section === 'reports' && topic.letteredReports;
+    const tag = section === 'reports' && !lettered ? 'ul' : 'ol';
+    let content = entries.length ? entryList(entries, tag, lettered) : `<p class="empty">${empty}</p>`;
     if (groups?.length) {
       content = `<div class="topic-entry-groups">${groups.map(({title, items}) =>
-        `<section><h3>${safe(title)}</h3>${entryList(items, tag)}</section>`
+        `<section><h3>${safe(title)}</h3>${entryList(items, tag, lettered)}</section>`
       ).join('')}</div>`;
     }
     return {
