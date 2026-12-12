@@ -43,7 +43,7 @@ const preparation = (() => {
 
   function load(bank) {
     if (!requests.has(bank.file)) {
-      const request = fetch(`preparation/${bank.file}.json`).then(response => {
+      const request = fetch(`preparation/${bank.file}.json${bank.file === "oge" ? "?v=2" : ""}`).then(response => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json();
       }).catch(error => {
@@ -98,7 +98,7 @@ const preparation = (() => {
       <summary>Критерии самопроверки</summary><div class="exercise-content">${answer.criteria}</div></details>`;
   }
 
-  function taskCard(task, { inputId, label, inVariant = false }) {
+  function taskCard(bank, task, { inputId, label, inVariant = false }) {
     const { answer } = task;
     const attachments = (task.files ?? []).map(({ name, path }) => {
       const attributes = path.startsWith('https://') ? 'target="_blank" rel="noopener"' : `download="${safe(name)}"`;
@@ -111,7 +111,7 @@ const preparation = (() => {
       <h2>${safe(label)}</h2>${task.source ? `<p class="exercise-meta">${safe(task.source)}</p>` : ''}
       <div class="exercise-content">${task.body}</div>
       ${attachments ? `<div class="exercise-files" aria-label="Вложения к заданию">${attachments}</div>` : ''}
-      ${answerField}${answerDetails(answer, inVariant)}</article>`;
+      ${answerField}${bank.file === 'oge' ? '' : answerDetails(answer, inVariant)}</article>`;
   }
 
   function ogeNavigation(bank, data, section, id) {
@@ -149,7 +149,7 @@ const preparation = (() => {
     const trail = [catalogCrumb, [bank.title, `#${bank.path}`]];
     const isOgeTask = bank.file === 'oge' && section;
     if (section && !isOgeTask) trail.push([safe(section.title), `#${bank.path}/sections/${section.id}`]);
-    const card = taskCard(task, { inputId: 'practice-answer', label: 'Условие' });
+    const card = taskCard(bank, task, { inputId: 'practice-answer', label: 'Условие' });
     const content = task.answer.type === 'short' ? `<form data-task="${id}">${card}
       <button class="preparation-button" type="submit">Проверить ответ</button></form>` : card;
     if (isOgeTask) {
@@ -164,7 +164,7 @@ const preparation = (() => {
   }
 
   function variantPage(bank, data, variant) {
-    const cards = variant.items.map(({ taskId, number }, index) => taskCard(data.tasks[taskId], {
+    const cards = variant.items.map(({ taskId, number }, index) => taskCard(bank, data.tasks[taskId], {
       inputId: `answer-${index}`, label: `Задание № ${number ?? index + 1}`, inVariant: true
     })).join('');
     return `${crumb([catalogCrumb, [bank.title, `#${bank.path}`], ['Варианты', `#${bank.path}/variants`], [safe(variant.title)]])}
@@ -201,39 +201,57 @@ const preparation = (() => {
     return ignoreCase ? trimmed.toLocaleLowerCase('ru') : trimmed;
   }
 
-  function check(input, answer) {
+  async function matchesOge(value, id, hashes) {
+    const encoder = new TextEncoder();
+    const key = await crypto.subtle.importKey('raw', encoder.encode(value), 'PBKDF2', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({
+      name: 'PBKDF2', hash: 'SHA-256', iterations: 100000, salt: encoder.encode('oge:' + id)
+    }, key, 256);
+    const digest = Array.from(new Uint8Array(bits), byte => byte.toString(16).padStart(2, '0')).join('');
+    return hashes.includes(digest);
+  }
+
+  async function check(input, answer, id) {
     const value = normalize(input.value, answer.ignoreCase);
-    const correct = value !== '' && answer.accepted.some(expected => normalize(expected, answer.ignoreCase) === value);
+    const correct = value !== '' && (answer.hashes
+      ? await matchesOge(value, id, answer.hashes)
+      : answer.accepted.some(expected => normalize(expected, answer.ignoreCase) === value));
+    if (normalize(input.value, answer.ignoreCase) !== value) return false;
     input.parentElement.querySelector('output').textContent = correct ? 'Верно' : value ? 'Неверно' : 'Ответ пропущен';
     return correct;
   }
 
-  function bind(target, data) {
+  function bind(bank, target, data) {
     const form = target.querySelector('form');
     if (!form) return;
-    form.addEventListener('submit', event => {
+    form.addEventListener('submit', async event => {
       event.preventDefault();
       if (form.dataset.task) {
-        check(form.elements.namedItem('practice-answer'), data.tasks[form.dataset.task].answer);
+        const input = form.elements.namedItem('practice-answer');
+        try {
+          await check(input, data.tasks[form.dataset.task].answer, form.dataset.task);
+        } catch {
+          input.parentElement.querySelector('output').textContent = 'Проверка недоступна. Откройте сайт по HTTPS.';
+        }
         return;
       }
       const variant = data.variants.find(item => item.id === form.dataset.variant);
       let scored = 0;
       let maximum = 0;
       let manual = 0;
-      variant.items.forEach(({ taskId, points = 1 }, index) => {
+      for (const [index, { taskId, points = 1 }] of variant.items.entries()) {
         const { answer } = data.tasks[taskId];
         if (answer.type === 'short') {
           maximum += points;
-          if (check(form.elements.namedItem(`answer-${index}`), answer)) scored += points;
+          if (await check(form.elements.namedItem(`answer-${index}`), answer, taskId)) scored += points;
         } else {
           manual++;
         }
-      });
+      }
       form.querySelectorAll('.exercise-answer').forEach(details => { details.hidden = false; });
       const result = form.querySelector('.preparation-result');
       const scoreText = maximum ? `Автоматическая проверка: ${scored} из ${maximum} баллов.` : '';
-      result.textContent = [scoreText, manual ? `Задания для самопроверки: ${manual}. Сверьтесь с критериями.` : ''].filter(Boolean).join(' ');
+      result.textContent = [scoreText, manual ? `Задания для самопроверки: ${manual}. ${bank.file === 'oge' ? 'Покажите работу учителю.' : 'Сверьтесь с критериями.'}` : ''].filter(Boolean).join(' ');
       result.focus();
     });
   }
@@ -246,7 +264,7 @@ const preparation = (() => {
       const data = await load(bank);
       if (!root.contains(target)) return;
       target.innerHTML = view(bank, data, route);
-      bind(target, data);
+      bind(bank, target, data);
       const title = target.querySelector('h1').textContent;
       document.title = `${title} — Сборка`;
     } catch (error) {
